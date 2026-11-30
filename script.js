@@ -17,7 +17,7 @@ const projects = [
     ],
     format: "vertical",
     description: "",
-    thumbnail: "images/thumbnails/stissinghouse_craftfeast.jpg",
+    thumbnail: "images/optimized/thumbnails/stissinghouse_craftfeast.jpg",
     credits: [
         { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
         { role: "Creative Direction", names: ["Katie Pierce", "Stissing House"] }
@@ -29,7 +29,7 @@ const projects = [
     category: "Social Campaign",
     type: "vimeo",
     vimeo: "1226664744",
-    thumbnail: "images/thumbnails/nike.jpg",
+    thumbnail: "images/optimized/thumbnails/nike.jpg",
     format: "vertical",
     description: "",
     credits: [
@@ -43,7 +43,7 @@ const projects = [
     category: "Performance Documentation",
     type: "vimeo",
     vimeo: "1007644295",
-    thumbnail: "images/thumbnails/stormking_girlgroup.jpg",
+    thumbnail: "images/optimized/thumbnails/stormking_girlgroup.jpg",
     format: "wide",
     description: "Girl Group — Arlene Shechet x Annie-B Parson",
     credits: [
@@ -73,7 +73,7 @@ const projects = [
         "images/TBDC_6.jpg",
         "images/TBDC_7.jpg"
     ],
-    thumbnail: "images/thumbnails/trishabrown.jpg",
+    thumbnail: "images/optimized/thumbnails/trishabrown.jpg",
     description: "",
     credits: [
         { role: "Photography", names: ["Jeremy Jacob"] },
@@ -86,7 +86,7 @@ const projects = [
     category: "Social Film",
     type: "vimeo",
     vimeo: "1226060926",
-    thumbnail: "images/thumbnails/talbottandarding.jpg",
+    thumbnail: "images/optimized/thumbnails/talbottandarding.jpg",
     format: "vertical",
     description: "A series of short-form films created for Talbott & Arding in Hudson, New York.",
     credits: [
@@ -101,13 +101,13 @@ const projects = [
     category: "Branding & Web Design",
     type: "carousel",
     images: [
-        "images/MOPS1.jpg",
-        "images/MOPS2.jpg",
-        "images/MOPS3.jpg",
-        "images/MOPS4.jpg",
-        "images/MOPS5.jpg"
+        "images/optimized/MOPS1.jpg",
+        "images/optimized/MOPS2.jpg",
+        "images/optimized/MOPS3.jpg",
+        "images/optimized/MOPS4.jpg",
+        "images/optimized/MOPS5.jpg"
     ],
-    thumbnail: "images/thumbnails/mops.jpg",
+    thumbnail: "images/optimized/thumbnails/mops.jpg",
     description: "",
     credits: [
         { role: "Photography", names: ["Jeremy Jacob"] }
@@ -121,7 +121,7 @@ const projects = [
     vimeo: "1226955261",
     hash: "c019cba0b1",
     format: "vertical",
-    thumbnail: "images/thumbnails/stissinghouse_oysters.jpg",
+    thumbnail: "images/optimized/thumbnails/stissinghouse_oysters.jpg",
     description: "A series of short-form films created for Stissing House in Pine Plains, New York.",
     credits: [
         { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
@@ -135,7 +135,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1227036895",
     format: "vertical",
-    thumbnail: "images/thumbnails/colehaan.jpg",
+    thumbnail: "images/optimized/thumbnails/colehaan.jpg",
     description: "Cole Haan - Urban Jungle",
     credits: []
 },
@@ -146,7 +146,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1135735488",
     hash: "f8b1225c5d",
-    thumbnail: "images/thumbnails/stissinghouse_toffee.jpg",
+    thumbnail: "images/optimized/thumbnails/stissinghouse_toffee.jpg",
     format: "vertical",
     description: "A series of short-form stories created for Stissing House in Pine Plains, New York.",
     credits: [
@@ -160,13 +160,13 @@ const projects = [
     category: "Photography",
     type: "carousel",
     images: [
-        "images/MF_1.jpg",
-        "images/MF_2.jpg",
-        "images/MF_3.jpg",
-        "images/MF_4.jpg",
-        "images/MF_5.jpg",
-        "images/MF_6.jpg",
-        "images/MF_7.jpg"
+        "images/optimized/MF_1.jpg",
+        "images/optimized/MF_2.jpg",
+        "images/optimized/MF_3.jpg",
+        "images/optimized/MF_4.jpg",
+        "images/optimized/MF_5.jpg",
+        "images/optimized/MF_6.jpg",
+        "images/optimized/MF_7.jpg"
     ],
     description: "",
     credits: [
@@ -180,7 +180,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1122967020",
     format: "wide",
-    thumbnail: "images/thumbnails/stormking_growth.jpg",
+    thumbnail: "images/optimized/thumbnails/stormking_growth.jpg",
     description: "Growth: The Watch",
     credits: [
         { role: "Direction, Cinematography, Editing, and Post-Production", names: ["Jeremy Jacob"] },
@@ -208,7 +208,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1229121057",
     hash: "3f29c53761",
-    thumbnail: "images/thumbnails/bard.jpg",
+    thumbnail: "images/optimized/thumbnails/bard.jpg",
     format: "wide",
     description: "",
     credits: [
@@ -312,43 +312,43 @@ const projects = [
     category: "Prop Styling",
     type: "carousel",
     images: [
-        "images/MDWL_1.jpg",
-        "images/MDWL_2.jpg",
+        "images/optimized/MDWL_1.jpg",
+        "images/optimized/MDWL_2.jpg",
         "images/MDWL_3.jpg",
-        "images/MDWL_4.jpg",
-        "images/MDWL_5.jpg",
-        "images/MDWL_6.jpg",
-        "images/MDWL_7.jpg",
+        "images/optimized/MDWL_4.jpg",
+        "images/optimized/MDWL_5.jpg",
+        "images/optimized/MDWL_6.jpg",
+        "images/optimized/MDWL_7.jpg",
         "images/MDWL_8.jpg",
         "images/MDWL_9.jpg",
-        "images/MDWL_10.jpg",
-        "images/MDWL_11.jpg",
-        "images/MDWL_12.jpg",
+        "images/optimized/MDWL_10.jpg",
+        "images/optimized/MDWL_11.jpg",
+        "images/optimized/MDWL_12.jpg",
         "images/MDWL_13.jpg",
         "images/MDWL_14.jpg",
-        "images/MDWL_15.jpg",
-        "images/MDWL_16.jpg",
+        "images/optimized/MDWL_15.jpg",
+        "images/optimized/MDWL_16.jpg",
         "images/MDWL_17.jpg",
-        "images/MDWL_18.jpg",
-        "images/MDWL_19.jpg",
-        "images/MDWL_20.jpg",
-        "images/MDWL_21.jpg",
-        "images/MDWL_22.jpg",
-        "images/MDWL_23.jpg",
-        "images/MDWL_24.jpg",
+        "images/optimized/MDWL_18.jpg",
+        "images/optimized/MDWL_19.jpg",
+        "images/optimized/MDWL_20.jpg",
+        "images/optimized/MDWL_21.jpg",
+        "images/optimized/MDWL_22.jpg",
+        "images/optimized/MDWL_23.jpg",
+        "images/optimized/MDWL_24.jpg",
         "images/MDWL_25.jpg",
-        "images/MDWL_26.jpg",
+        "images/optimized/MDWL_26.jpg",
         "images/MDWL_27.jpg",
-        "images/MDWL_28.jpg",
+        "images/optimized/MDWL_28.jpg",
         "images/MDWL_29.jpg",
-        "images/MDWL_30.jpg",
-        "images/MDWL_31.jpg",
-        "images/MDWL_32.jpg",
-        "images/MDWL_33.jpg",
-        "images/MDWL_34.jpg"
+        "images/optimized/MDWL_30.jpg",
+        "images/optimized/MDWL_31.jpg",
+        "images/optimized/MDWL_32.jpg",
+        "images/optimized/MDWL_33.jpg",
+        "images/optimized/MDWL_34.jpg"
     ],
     description: "",
-                thumbnail: "images/thumbnails/MDWL_1.jpg",
+                thumbnail: "images/optimized/thumbnails/MDWL_1.jpg",
 
     credits: [
         { role: "Prop Styling & Set Design", names: ["Jeremy Jacob"] }
@@ -377,7 +377,7 @@ const projects = [
         hash: "520804b73a",
     format: "wide",
     description: "Works & Process at the Guggenheim",
-            thumbnail: "images/thumbnails/goodnight.jpg",
+            thumbnail: "images/optimized/thumbnails/goodnight.jpg",
 
     credits: [
     { role: "A Film by", names: ["Jeremy Jacob"] },
@@ -394,7 +394,7 @@ const projects = [
     type: "vimeo",
     vimeo: "816869534",
     format: "vertical",
-        thumbnail: "images/thumbnails/garygraham.jpg",
+        thumbnail: "images/optimized/thumbnails/garygraham.jpg",
 
     description: "",
     credits: []
@@ -407,7 +407,7 @@ const projects = [
     vimeo: "1110256553",
     hash: "6b6b1e879b",
     format: "vertical",
-            thumbnail: "images/thumbnails/stissinghouse_fishpie.jpg",
+            thumbnail: "images/optimized/thumbnails/stissinghouse_fishpie.jpg",
 
     description: "A series of short-form stories created for Stissing House in Pine Plains, New York.",
     credits: [
@@ -441,7 +441,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1052327824",
     format: "wide",
-        thumbnail: "images/thumbnails/romberworks_hamlet.jpg",
+        thumbnail: "images/optimized/thumbnails/romberworks_hamlet.jpg",
     description: "Custom Cabinetry project behind-the-scenes for Romber Works in Clermont, New York.",
     credits: [
         { role: "Creative Direction & Creator", names: ["Jeremy Jacob", "A Doll's House Pictures"] }
@@ -454,7 +454,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1227036896",
     format: "vertical",
-        thumbnail: "images/thumbnails/colehaan2.jpg",
+        thumbnail: "images/optimized/thumbnails/colehaan2.jpg",
 
     description: "Cole Haan - His & Hers",
     credits: []
@@ -467,7 +467,7 @@ const projects = [
     vimeo: "1135779851",
     hash: "ce3e333307",
     format: "vertical",
-        thumbnail: "images/thumbnails/stissinghouse_duck.jpg",
+        thumbnail: "images/optimized/thumbnails/stissinghouse_duck.jpg",
 
     description: "A series of short-form stories created for Stissing House in Pine Plains, New York.",
     credits: [
@@ -482,7 +482,7 @@ const projects = [
     type: "vimeo",
     vimeo: "875550517",
     format: "wide",
-        thumbnail: "images/thumbnails/rodelinda.jpg",
+        thumbnail: "images/optimized/thumbnails/rodelinda.jpg",
     description: "Hudson Hall",
     credits: [
     { role: "Direction & Production", names: ["R.B. Schlather"] },
@@ -531,7 +531,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1227003478",
     format: "wide",
-        thumbnail: "images/thumbnails/anna.jpg",
+        thumbnail: "images/optimized/thumbnails/anna.jpg",
     description: "",
     credits: [
         { role: "Directed, Edited, Music, and Produced by", names: ["Jeremy Jacob"] },
@@ -547,7 +547,7 @@ const projects = [
     vimeo: "1077279366",
     hash: "ad0af898cb",
     format: "wide",
-        thumbnail: "images/thumbnails/pastoral.jpg",
+        thumbnail: "images/optimized/thumbnails/pastoral.jpg",
 
     description: "Fisher Center at Bard",
     credits: [
@@ -597,7 +597,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1227036894",
     format: "vertical",
-        thumbnail: "images/thumbnails/colehaan_dog.jpg",
+        thumbnail: "images/optimized/thumbnails/colehaan_dog.jpg",
 
     description: "Cole Haan - Puppy Love",
     credits: []
@@ -609,7 +609,7 @@ const projects = [
     type: "vimeo",
     vimeo: "939996147",
     format: "wide",
-    thumbnail: "images/thumbnails/illinoise.jpg",
+    thumbnail: "images/optimized/thumbnails/illinoise.jpg",
     description: "Chicago Shakespeare Theater, Park Avenue Armory & Fisher Center at Bard",
     credits: [
         { role: "Campaign Direction, Photography, Editing and Titles by", names: ["Jeremy Jacob"] },
@@ -635,7 +635,7 @@ const projects = [
     vimeo: "1226973263",
     hash: "ab87885cfa",
     format: "vertical",
-        thumbnail: "images/thumbnails/stissinghouse_squash.jpg",
+        thumbnail: "images/optimized/thumbnails/stissinghouse_squash.jpg",
 
     description: "A series of short-form stories created for Stissing House in Pine Plains, New York.",
     credits: [
@@ -659,6 +659,9 @@ const portfolioProjects = projects;
 let currentProjectIndex = -1;
 let activePlayer = null;
 let activePlayers = [];
+let activeProjectTransition = null;
+let transitionVideoPlaying = false;
+let projectTransitionToken = 0;
 let carouselIndex = 0;
 let carouselTouchX = 0;
 let carouselTouchY = 0;
@@ -836,6 +839,106 @@ function buildHero() {
    PORTFOLIO CARDS
 ============================================================ */
 
+let cardPreviewTimer = null;
+let pendingPreviewCard = null;
+let activePreviewCard = null;
+let activePreviewFrame = null;
+
+function stopCardPreview(card = activePreviewCard) {
+    if (!card) return;
+
+    if (card === pendingPreviewCard) {
+        window.clearTimeout(cardPreviewTimer);
+        pendingPreviewCard = null;
+    }
+
+    if (card !== activePreviewCard) return;
+
+    activePreviewFrame?.remove();
+    card.classList.remove("is-previewing");
+    activePreviewCard = null;
+    activePreviewFrame = null;
+}
+
+function startCardPreview(card, project) {
+    const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const video = project.type === "vimeo"
+        ? { vimeo: project.vimeo, hash: project.hash }
+        : project.type === "triple-vimeo"
+            ? project.videos?.[0]
+            : null;
+
+    if (!canHover || reduceMotion || !video?.vimeo || !window.Vimeo?.Player) return;
+
+    window.clearTimeout(cardPreviewTimer);
+    pendingPreviewCard = null;
+    stopCardPreview();
+
+    pendingPreviewCard = card;
+    cardPreviewTimer = window.setTimeout(() => {
+        pendingPreviewCard = null;
+        if (!card.matches(":hover") && !card.matches(":focus")) return;
+
+        const hash = video.hash
+            ? `?h=${encodeURIComponent(video.hash)}&`
+            : "?";
+        const iframe = document.createElement("iframe");
+        const isVertical = project.format === "vertical" || project.type === "triple-vimeo";
+        iframe.className = `card-video-preview${isVertical ? " is-vertical" : ""}`;
+        iframe.src = `https://player.vimeo.com/video/${encodeURIComponent(video.vimeo)}${hash}background=1&autoplay=0&loop=1&muted=1&autopause=1&controls=0&title=0&byline=0&portrait=0&playsinline=1&dnt=1`;
+        iframe.title = `${project.title} video preview`;
+        iframe.setAttribute("aria-hidden", "true");
+        iframe.tabIndex = -1;
+        iframe.allow = "autoplay";
+
+        const media = card.querySelector(".card-media");
+        if (!media) return;
+
+        media.append(iframe);
+        card.classList.add("is-previewing");
+        activePreviewCard = card;
+        activePreviewFrame = iframe;
+
+        const player = new Vimeo.Player(iframe);
+        player.on("playing", () => {
+            if (iframe.isConnected && activePreviewFrame === iframe) {
+                iframe.classList.add("is-playing");
+            }
+        });
+        player.ready()
+            .then(() => player.disableTextTrack().catch(() => {}))
+            .then(() => player.setMuted(true))
+            .then(() => iframe.isConnected ? player.play() : undefined)
+            .catch(() => {});
+    }, 240);
+}
+
+function renderResponsiveImage(source, alt, options = {}) {
+    const safeSource = escapeHTML(source);
+    const relative = source.replace(/^images\/optimized\//, "").replace(/^images\//, "");
+    const mobileSource = `images/optimized/mobile/${relative}`;
+    const responsiveSource = source.startsWith("images/")
+        ? `<source media="(max-width: 700px)" srcset="${escapeHTML(mobileSource)}">`
+        : "";
+    const className = options.className
+        ? ` class="${escapeHTML(options.className)}"`
+        : "";
+    const loading = options.loading || "lazy";
+    const draggable = options.draggable === false ? ' draggable="false"' : "";
+
+    return `
+        <picture class="responsive-picture">
+            ${responsiveSource}
+            <img${className}
+                 src="${safeSource}"
+                 alt="${escapeHTML(alt)}"
+                 loading="${escapeHTML(loading)}"
+                 decoding="async"${draggable}>
+        </picture>
+    `;
+}
+
 function createCard(project, index, number) {
     const card = document.createElement("button");
     const thumb = getThumbnail(project);
@@ -875,10 +978,10 @@ function createCard(project, index, number) {
         <div class="card-media">
             ${
                 thumb
-                    ? `<img src="${escapeHTML(thumb)}"
-                            alt="${escapeHTML(project.title)}"
-                            loading="lazy"
-                            decoding="async">`
+                    ? renderResponsiveImage(thumb, project.title, {
+                          className: "card-thumbnail",
+                          loading: "lazy"
+                      })
                     : ""
             }
 
@@ -892,8 +995,18 @@ function createCard(project, index, number) {
     `;
 
     card.addEventListener("click", () => {
-        selectProject(index);
+        stopCardPreview(card);
+        selectProject(index, card);
     });
+
+    card.addEventListener("pointerenter", event => {
+        if (event.pointerType === "mouse" || event.pointerType === "pen") {
+            startCardPreview(card, project);
+        }
+    });
+    card.addEventListener("pointerleave", () => stopCardPreview(card));
+    card.addEventListener("focus", () => startCardPreview(card, project));
+    card.addEventListener("blur", () => stopCardPreview(card));
 
     return card;
 }
@@ -975,6 +1088,39 @@ function buildPortfolio() {
     });
 }
 
+function initializeScrollReveals() {
+    if (
+        !("IntersectionObserver" in window) ||
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) return;
+
+    const elements = $$([
+        ".intro-band",
+        ".featuredproject",
+        ".section-heading",
+        ".category-browser",
+        ".project-card",
+        ".studio-note"
+    ].join(","));
+
+    elements.forEach((element, index) => {
+        element.classList.add("scroll-reveal");
+        if (element.matches(".project-card")) {
+            element.style.setProperty("--reveal-delay", `${(index % 4) * 45}ms`);
+        }
+    });
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+        });
+    }, { threshold: 0.12, rootMargin: "0px 0px -4% 0px" });
+
+    elements.forEach(element => observer.observe(element));
+}
+
 
 /* ============================================================
    CATEGORY FILTERS
@@ -991,6 +1137,8 @@ function applyFilter(filter) {
             card.dataset.group === filter;
 
         card.hidden = !visible;
+
+        if (!visible) stopCardPreview(card);
 
         if (visible) {
             visibleCount += 1;
@@ -1181,6 +1329,7 @@ async function initializeSingleVimeo() {
     if (!iframe) return;
 
     const wrapper = iframe.closest(".vimeo-wrap");
+    const transitionToken = projectTransitionToken;
 
     const apiAvailable = await loadVimeoAPI();
 
@@ -1196,12 +1345,15 @@ async function initializeSingleVimeo() {
 
         if (controls) controls.hidden = true;
 
+        clearProjectTransitionPoster(transitionToken);
+
         return;
     }
 
     const player = new Vimeo.Player(iframe);
 
     activePlayer = player;
+    player.on("playing", () => clearProjectTransitionPoster(transitionToken));
 
     const play = $(".vimeo-play", wrapper);
     const overlay = $(".vimeo-click-overlay", wrapper);
@@ -1212,6 +1364,7 @@ async function initializeSingleVimeo() {
 
     try {
         await player.ready();
+        await player.disableTextTrack().catch(() => {});
     } catch (_) {
         if (player === activePlayer) {
             activePlayer = null;
@@ -1380,6 +1533,7 @@ function renderTriple(project) {
 
 async function initializeTripleVimeo() {
     const iframes = $$(".triple-project-vimeo", projectElement);
+    const transitionToken = projectTransitionToken;
 
     if (!iframes.length) return;
 
@@ -1396,6 +1550,8 @@ async function initializeTripleVimeo() {
             if (controls) controls.hidden = true;
         });
 
+        clearProjectTransitionPoster(transitionToken);
+
         return;
     }
 
@@ -1407,6 +1563,7 @@ async function initializeTripleVimeo() {
         const player = new Vimeo.Player(iframe);
 
         activePlayers.push(player);
+        player.on("playing", () => clearProjectTransitionPoster(transitionToken));
 
         const play = $(".vimeo-play", wrapper);
         const overlay = $(".vimeo-click-overlay", wrapper);
@@ -1441,6 +1598,7 @@ async function initializeTripleVimeo() {
 
         try {
             await player.ready();
+            await player.disableTextTrack().catch(() => {});
         } catch (_) {
             continue;
         }
@@ -1544,14 +1702,15 @@ function renderCarousel(project) {
 </button>
 
                     <div class="carousel-image-wrap">
-                        ${images.map((image, index) => `
-                            <img
-                                class="carousel-image${index === 0 ? " active" : ""}"
-                                src="${escapeHTML(image)}"
-                                alt="${escapeHTML(project.title)} — ${index + 1} of ${images.length}"
-                                loading="${index < 2 ? "eager" : "lazy"}"
-                                draggable="false">
-                        `).join("")}
+                        ${images.map((image, index) => renderResponsiveImage(
+                            image,
+                            `${project.title} — ${index + 1} of ${images.length}`,
+                            {
+                                className: `carousel-image${index === 0 ? " active" : ""}`,
+                                loading: index < 2 ? "eager" : "lazy",
+                                draggable: false
+                            }
+                        )).join("")}
                     </div>
 
                    <button
@@ -1689,8 +1848,10 @@ async function renderProject(project) {
     } else if (project.type === "image") {
         projectElement.innerHTML = `
             <div class="project-media image-project">
-                <img src="${escapeHTML(project.image)}"
-                     alt="${escapeHTML(project.title)}">
+                ${renderResponsiveImage(project.image, project.title, {
+                    className: "project-image",
+                    loading: "eager"
+                })}
             </div>
             ${renderProjectInfo(project)}
         `;
@@ -1707,16 +1868,136 @@ async function renderProject(project) {
     }
 }
 
+function clearProjectTransitionPoster(token = projectTransitionToken) {
+    if (token !== projectTransitionToken) return;
+
+    transitionVideoPlaying = true;
+
+    const poster = activeProjectTransition;
+    if (!poster?.classList.contains("project-transition-poster")) return;
+    if (poster.classList.contains("is-dismissing")) return;
+
+    poster.classList.add("is-dismissing");
+    const fade = poster.animate(
+        [{ opacity: 1 }, { opacity: 0 }],
+        { duration: 180, easing: "ease-out", fill: "forwards" }
+    );
+
+    fade.onfinish = () => {
+        if (token !== projectTransitionToken || activeProjectTransition !== poster) return;
+        poster.remove();
+        activeProjectTransition = null;
+    };
+}
+
+function clearProjectTransition() {
+    projectTransitionToken += 1;
+    activeProjectTransition?.remove();
+    activeProjectTransition = null;
+    transitionVideoPlaying = false;
+}
+
+function animateProjectCardIntoDetail(card, project) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const source = $(".card-media img", card);
+    const sourceUrl = source?.currentSrc || source?.src;
+    if (!sourceUrl) return;
+
+    const start = source.getBoundingClientRect();
+    if (!start.width || !start.height) return;
+
+    const flight = document.createElement("div");
+    flight.className = "project-opening-flight";
+    flight.setAttribute("aria-hidden", "true");
+    flight.style.top = `${start.top}px`;
+    flight.style.left = `${start.left}px`;
+    flight.style.width = `${start.width}px`;
+    flight.style.height = `${start.height}px`;
+
+    const image = document.createElement("img");
+    image.src = sourceUrl;
+    image.alt = "";
+    image.draggable = false;
+    flight.append(image);
+    document.body.append(flight);
+    activeProjectTransition = flight;
+
+    requestAnimationFrame(() => {
+        if (activeProjectTransition !== flight) return;
+
+        const target = $(
+            ".triple-vimeo-wrap, .vimeo-wrap, .carousel-image.active, .project-image, .project-media",
+            projectElement
+        );
+        const end = target?.getBoundingClientRect();
+
+        if (!target || !end?.width || !end.height) {
+            flight.remove();
+            activeProjectTransition = null;
+            return;
+        }
+
+        const isVideo = target.matches(".vimeo-wrap, .triple-vimeo-wrap");
+        const frames = [
+            {
+                top: `${start.top}px`,
+                left: `${start.left}px`,
+                width: `${start.width}px`,
+                height: `${start.height}px`,
+                opacity: 1,
+                offset: 0
+            },
+            {
+                top: `${end.top}px`,
+                left: `${end.left}px`,
+                width: `${end.width}px`,
+                height: `${end.height}px`,
+                opacity: 1,
+                offset: isVideo ? 1 : .84
+            }
+        ];
+
+        if (!isVideo) frames.push({ opacity: 0, offset: 1 });
+
+        const animation = flight.animate(frames, {
+            duration: isVideo ? 560 : 660,
+            easing: "cubic-bezier(.22,.61,.36,1)",
+            fill: "forwards"
+        });
+
+        animation.onfinish = () => {
+            if (activeProjectTransition !== flight) {
+                flight.remove();
+                return;
+            }
+
+            if (!isVideo) {
+                flight.remove();
+                activeProjectTransition = null;
+                return;
+            }
+
+            flight.className = "project-transition-poster";
+            flight.removeAttribute("style");
+            target.append(flight);
+
+            if (transitionVideoPlaying) clearProjectTransitionPoster();
+        };
+    });
+}
+
 
 /* ============================================================
    OPEN / CLOSE PROJECT DETAIL
 ============================================================ */
 
-function selectProject(index) {
+function selectProject(index, sourceCard = null) {
     if (index < 0 || index >= projects.length) return;
     if (!detailView || !projectElement) return;
 
     currentProjectIndex = index;
+    clearProjectTransition();
 
     const project = projects[index];
 
@@ -1743,6 +2024,8 @@ function selectProject(index) {
 
     renderProject(project);
 
+    if (sourceCard) animateProjectCardIntoDetail(sourceCard, project);
+
     detailView.scrollTop = 0;
 
     try {
@@ -1756,6 +2039,7 @@ function selectProject(index) {
 
 function closeDetail() {
     closePlayers();
+    clearProjectTransition();
 
     if (!detailView) return;
 
@@ -1928,6 +2212,7 @@ function initializeSite() {
 
     // Portfolio grid and project archive.
     buildPortfolio();
+    initializeScrollReveals();
 
     const currentYear = $("#currentYear");
 

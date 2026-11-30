@@ -74,6 +74,30 @@ a {
   min-height: 100vh;
 }
 
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity .55s ease,
+    transform .7s cubic-bezier(.2, .7, .2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal,
+  .scroll-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    transition-delay: 0ms;
+  }
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -847,6 +871,12 @@ a {
   background: #22221f;
 }
 
+.card-media .responsive-picture {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
 .card-media img {
   display: block;
   width: 100%;
@@ -857,6 +887,44 @@ a {
     opacity .4s;
 }
 
+.card-video-preview {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease;
+}
+
+.card-video-preview.is-playing {
+  opacity: 1;
+}
+
+.card-video-preview.is-vertical {
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  left: 50%;
+  width: 100%;
+  height: 316%;
+  transform: translate(-50%, -50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-video-preview {
+    transition: none;
+  }
+}
+
+.project-card:hover.is-previewing .card-media img,
+.project-card:focus.is-previewing .card-media img {
+  opacity: 1;
+  transform: scale(1.035);
+}
+
 .project-card:hover .card-media img {
   opacity: .76;
   transform: scale(1.035);
@@ -864,6 +932,7 @@ a {
 
 .card-overlay {
   position: absolute;
+  z-index: 2;
   inset: 0;
   border: 1px solid rgba(255, 255, 255, .08);
   pointer-events: none;
@@ -871,6 +940,7 @@ a {
 
 .card-play {
   position: absolute;
+  z-index: 3;
   right: 14px;
   bottom: 12px;
   width: 30px;
@@ -886,6 +956,16 @@ a {
 }
 
 .project-card:hover .card-play {
+  opacity: 1;
+  transform: none;
+}
+
+.project-card:focus-visible {
+  outline: 1px solid var(--ink);
+  outline-offset: 5px;
+}
+
+.project-card:focus-visible .card-play {
   opacity: 1;
   transform: none;
 }
@@ -1219,6 +1299,41 @@ body.detail-open .detail-view {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
+}
+
+.project-opening-flight {
+  position: fixed;
+  z-index: 100010;
+  overflow: hidden;
+  pointer-events: none;
+  margin: 0;
+}
+
+.project-opening-flight img,
+.project-transition-poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-transition-poster {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.project-transition-poster.is-dismissing {
+  opacity: 0;
+  transition: opacity .18s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-opening-flight {
+    display: none;
+  }
 }
 
 .detail-topbar {
@@ -1646,6 +1761,12 @@ body.detail-open .detail-bottom .detail-step:focus-visible {
   align-items: center;
 }
 
+.carousel-image-wrap .responsive-picture {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
 .carousel-image {
   position: absolute;
   inset: 0;
@@ -1758,6 +1879,11 @@ body.detail-open .detail-bottom .detail-step:focus-visible {
   max-height: 80vh;
   margin-inline: auto;
   object-fit: contain;
+}
+
+.image-project .responsive-picture {
+  display: block;
+  max-width: 100%;
 }
 
 .project-text {
@@ -2142,7 +2268,6 @@ body.detail-open .detail-bottom .detail-step:focus-visible {
     font-size: clamp(76px, 19vw, 112px);
     line-height: .73;
     letter-spacing: -.065em;
-    animation: none;
   }
 
   .studio-hero .hero-title-sub {
@@ -2152,7 +2277,6 @@ body.detail-open .detail-bottom .detail-step:focus-visible {
     font: 400 clamp(25px, 7.5vw, 43px)/1 var(--sans);
     letter-spacing: .24em;
     white-space: nowrap;
-    animation: none;
   }
 
   .studio-hero .hero-bottom {

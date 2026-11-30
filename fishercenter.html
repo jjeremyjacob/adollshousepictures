@@ -14,12 +14,12 @@
   <meta property="og:title" content="Fisher Center at Bard — A Doll's House Pictures">
   <meta property="og:description" content="Discover the performances, artists, and ideas at Fisher Center at Bard. Explore the people, creativity, and experiences that bring audiences together.">
   <meta property="og:url" content="https://www.adollshousepictures.com/fishercenter">
-  <meta property="og:image" content="https://www.adollshousepictures.com/images/fcshareimage.jpg">
+  <meta property="og:image" content="https://www.adollshousepictures.com/images/optimized/fcshareimage.jpg">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Fisher Center at Bard — A Doll's House Pictures">
   <meta name="twitter:description" content="Discover performances, artists, and new perspectives at Fisher Center at Bard.">
-  <meta name="twitter:image" content="https://www.adollshousepictures.com/images/fcshareimage.jpg">
+  <meta name="twitter:image" content="https://www.adollshousepictures.com/images/optimized/fcshareimage.jpg">
 
   <link rel="preconnect" href="https://player.vimeo.com">
   <link rel="preconnect" href="https://i.vimeocdn.com">
@@ -107,7 +107,7 @@
       position: absolute;
       z-index: 2;
       inset: 0;
-      background-image: url("images/fishercenterhero.jpg");
+      background-image: url("images/optimized/fishercenterhero.jpg");
       background-size: cover;
       background-position: center;
       opacity: 1;
@@ -1296,6 +1296,7 @@
         /* PLAYER */
 
         const player = new Vimeo.Player(iframe);
+        player.ready().then(() => player.disableTextTrack()).catch(() => {});
 
         const playButton = controls.querySelector(".play-toggle");
         const soundButton = controls.querySelector(".sound-toggle");
@@ -1530,6 +1531,7 @@
       if (heroVideo && heroIframe) {
 
         const heroPlayer = new Vimeo.Player(heroIframe);
+        heroPlayer.ready().then(() => heroPlayer.disableTextTrack()).catch(() => {});
 
         let heroRevealed = false;
 

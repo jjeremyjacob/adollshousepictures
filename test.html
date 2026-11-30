@@ -1,0 +1,589 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>A Doll's House Pictures — Field Notes</title>
+
+<meta name="description" content="An independent creative studio working across film, photography, motion, and design.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://player.vimeo.com/api/player.js" defer></script>
+
+<style>
+:root {
+    --paper: #e9e2d2;
+    --olive: #292b0f;
+    --ink: #e9e2d2;
+    --mono: "Courier Prime", "Courier New", monospace;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background: var(--olive);
+}
+
+body {
+    margin: 0;
+    background: var(--olive);
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 400;
+    overflow-x: hidden;
+}
+
+/* VIDEO BACKGROUND */
+
+.video-background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    background: var(--olive);
+    pointer-events: none;
+}
+
+.video-background iframe {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100vw;
+    height: 56.25vw;
+    min-width: 177.78vh;
+    min-height: 100vh;
+    transform: translate(-50%, -50%);
+    border: 0;
+    opacity: .65;
+}
+
+.video-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(27, 29, 12, .62),
+            rgba(27, 29, 12, .34) 45%,
+            rgba(27, 29, 12, .72)
+        );
+    pointer-events: none;
+}
+
+/* PAGE */
+
+.page {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+/* HEADER */
+
+header {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 4vw;
+    font-size: 11px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+header a {
+    color: var(--paper);
+    text-decoration: none;
+}
+
+header nav {
+    display: flex;
+    gap: 30px;
+}
+
+header a:hover {
+    opacity: .55;
+}
+
+/* INTRO */
+
+.intro {
+    min-height: 70vh;
+    padding: 13vh 8vw 8vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    margin-bottom: 35px;
+}
+
+.intro h1 {
+    font-size: clamp(38px, 7vw, 100px);
+    font-weight: 400;
+    line-height: .94;
+    letter-spacing: -.065em;
+    max-width: 1050px;
+    margin: 0;
+}
+
+.intro-copy {
+    max-width: 480px;
+    margin: 45px 0 0 auto;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+/* COMPOSITIONS */
+
+.composition {
+    position: relative;
+    width: 100%;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12vh 5vw;
+    overflow: hidden;
+}
+
+.composition pre {
+    margin: 0;
+    color: var(--paper);
+    font-family: var(--mono);
+    font-size: clamp(9px, 1.15vw, 15px);
+    font-weight: 400;
+    line-height: 1.35;
+    white-space: pre;
+    text-align: left;
+    text-shadow: 0 1px 12px rgba(0,0,0,.18);
+}
+
+.composition-label {
+    position: absolute;
+    top: 35px;
+    left: 4vw;
+    font-size: 10px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+/* COMPOSITION ONE */
+
+.composition-one {
+    min-height: 100vh;
+}
+
+.composition-one pre {
+    transform: rotate(-4deg);
+}
+
+/* COMPOSITION TWO */
+
+.composition-two {
+    min-height: 100vh;
+}
+
+.composition-two pre {
+    transform: rotate(3deg);
+}
+
+/* COMPOSITION THREE */
+
+.composition-three {
+    min-height: 110vh;
+}
+
+.composition-three pre {
+    transform: rotate(-2deg);
+}
+
+/* COMPOSITION FOUR */
+
+.composition-four {
+    min-height: 100vh;
+}
+
+.composition-four pre {
+    transform: rotate(2deg);
+}
+
+/* COMPOSITION FIVE */
+
+.composition-five {
+    min-height: 100vh;
+}
+
+.composition-five pre {
+    transform: rotate(-3deg);
+}
+
+/* TEXT SECTIONS */
+
+.statement {
+    min-height: 75vh;
+    padding: 15vh 9vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.statement p {
+    max-width: 950px;
+    font-size: clamp(22px, 3.7vw, 54px);
+    line-height: 1.2;
+    letter-spacing: -.045em;
+    margin: 0;
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 35px 4vw;
+    font-size: 10px;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    header {
+        padding: 20px 6vw;
+        font-size: 9px;
+    }
+
+    header nav {
+        gap: 15px;
+    }
+
+    .intro {
+        min-height: 75vh;
+        padding: 12vh 7vw;
+    }
+
+    .intro h1 {
+        font-size: 13vw;
+    }
+
+    .intro-copy {
+        margin-top: 35px;
+        font-size: 12px;
+    }
+
+    .composition {
+        min-height: 70vh;
+        padding: 10vh 3vw;
+        justify-content: flex-start;
+    }
+
+    .composition pre {
+        font-size: 7px;
+        line-height: 1.35;
+        transform: none;
+    }
+
+    .composition-label {
+        left: 6vw;
+        top: 25px;
+    }
+
+    .composition-one,
+    .composition-two,
+    .composition-three,
+    .composition-four,
+    .composition-five {
+        min-height: 75vh;
+    }
+
+    .statement {
+        min-height: 65vh;
+        padding: 12vh 7vw;
+    }
+
+    .statement p {
+        font-size: 8vw;
+    }
+
+    footer {
+        padding: 25px 6vw;
+        font-size: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="video-background">
+    <iframe
+        src="https://player.vimeo.com/video/853944778?h=21e405ad8a&background=1&autoplay=1&loop=1&muted=1&controls=0&title=0&byline=0&portrait=0"
+        allow="autoplay; fullscreen; picture-in-picture"
+        title="Background film">
+    </iframe>
+</div>
+
+<div class="video-overlay"></div>
+
+<div class="page">
+
+<header>
+    <a href="/">A DOLL'S HOUSE PICTURES</a>
+    <nav>
+        <a href="/">INDEX</a>
+        <a href="#notes">NOTES</a>
+        <a href="#about">ABOUT</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="intro">
+    <div class="eyebrow">New York / Hudson Valley — 2026</div>
+
+    <h1>
+        A way of<br>
+        seeing things<br>
+        differently.
+    </h1>
+
+    <p class="intro-copy">
+        An independent creative studio working across film,
+        photography, motion, and design. Drawn to the stories
+        beneath the surface, the unexpected connections,
+        the images that linger.
+    </p>
+</section>
+
+<div id="notes">
+
+<section class="composition composition-one">
+    <div class="composition-label">01 — Observation</div>
+<pre>
+                         t h e
+                    s t o r i e s
+               b e n e a t h   t h e
+          s u r f a c e   a r e   o f t e n
+       t h e   o n e s   w e   d o   n o t
+    i m m e d i a t e l y   s e e
+
+             t h e   u n s e e n
+          t h e   u n s a i d
+       t h e   u n e x p e c t e d
+
+                 s t o r i e s
+              s t o r i e s
+           s t o r i e s
+        s t o r i e s
+     s t o r i e s
+  s t o r i e s
+
+       beneath
+          the
+            surface
+               of
+                  things
+</pre>
+</section>
+
+<section class="statement">
+    <p>
+        We are interested in the space between what is seen
+        and what is understood. The detail that changes the
+        whole. The image that stays with you.
+    </p>
+</section>
+
+<section class="composition composition-two">
+    <div class="composition-label">02 — Connection</div>
+<pre>
+             c o n n e c t i o n
+
+    i                 m                 a
+       d           e       a           g
+          e     t               h     e
+             h                       s
+          a     p                 e
+       b           e           t
+    s                 w                 e
+                         e
+                         e
+                         n
+
+     o b s e r v a t i o n
+          i n v e n t i o n
+               i n t u i t i o n
+
+          t h e   i n t e r s e c t i o n
+
+     where one idea
+          becomes
+               another
+</pre>
+</section>
+
+<section class="statement">
+    <p>
+        Our practice moves between observation and invention,
+        the intimate and the expansive, the carefully composed
+        and the beautifully unplanned.
+    </p>
+</section>
+
+<section class="composition composition-three">
+    <div class="composition-label">03 — Perspective</div>
+<pre>
+             a   f r e s h   p e r s p e c t i v e
+
+       s e e i n g
+          t h i n g s
+             d i f f e r e n t l y
+
+   t h e       w a y       w e       l o o k
+
+          i s   a l w a y s   c h a n g i n g
+
+
+       o b s e r v e
+              o b s e r v e
+                     o b s e r v e
+
+         t h e   s m a l l e s t   d e t a i l
+
+             .       .       .
+
+        c a n   c h a n g e   e v e r y t h i n g
+
+
+     i m a g e
+          i m a g e
+               i m a g e
+                    i m a g e
+
+                         i m a g i n a t i o n
+</pre>
+</section>
+
+<section class="statement">
+    <p>
+        We develop ideas, shape identities, and craft stories
+        through film, photography, motion, and design.
+    </p>
+</section>
+
+<section class="composition composition-four">
+    <div class="composition-label">04 — Practice</div>
+<pre>
+     f i l m
+
+          p h o t o g r a p h y
+
+                m o t i o n
+
+                      d e s i g n
+
+
+        f i l m       f i l m       f i l m
+           p h o t o g r a p h y
+              m o t i o n
+                 d e s i g n
+
+
+   f     r     o     m
+
+       f i r s t
+           i n s t i n c t
+
+               t o
+
+           f i n a l
+               i m a g e
+
+
+     t h e   p r o c e s s
+          i s   t h e   p r a c t i c e
+</pre>
+</section>
+
+<section class="composition composition-five">
+    <div class="composition-label">05 — Collaboration</div>
+<pre>
+       i n d e p e n d e n t
+                i n
+                   s p i r i t
+
+     c o l l a b o r a t i v e
+                b y
+                   n a t u r e
+
+
+           b r a n d s
+                a r t i s t s
+                     c u l t u r e
+
+
+       d i f f e r e n t   p e r s p e c t i v e s
+          d i f f e r e n t   v o i c e s
+             d i f f e r e n t   i d e a s
+
+
+                   t o g e t h e r
+
+             m a k e   s o m e t h i n g
+                  m e a n i n g f u l
+</pre>
+</section>
+
+</div>
+
+<section class="statement" id="about">
+    <p>
+        Independent in spirit. Collaborative by nature.
+        Thoughtful, image-led work with a point of view.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <span>A Doll's House Pictures</span>
+    <span>New York / Hudson Valley</span>
+    <span>2026</span>
+</footer>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const iframe = document.querySelector(".video-background iframe");
+    if (!iframe || !window.Vimeo?.Player) return;
+
+    const player = new Vimeo.Player(iframe);
+    player.ready().then(() => player.disableTextTrack()).catch(() => {});
+});
+</script>
+
+</body>
+</html>

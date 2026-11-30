@@ -124,7 +124,7 @@
       position: absolute;
       z-index: 2;
       inset: 0;
-      background-image: url("images/stormkinghero.jpg");
+      background-image: url("images/optimized/stormkinghero.jpg");
       background-size: cover;
       background-position: center center;
       background-repeat: no-repeat;
@@ -1346,6 +1346,7 @@
       if (heroFrame && heroIframe && window.Vimeo) {
 
         const heroPlayer = new Vimeo.Player(heroIframe);
+        heroPlayer.ready().then(() => heroPlayer.disableTextTrack()).catch(() => {});
 
         heroPlayer.on("playing", () => {
           heroFrame.classList.add("is-playing");
@@ -1496,6 +1497,7 @@
         /* PLAYER */
 
         const player = new Vimeo.Player(iframe);
+        player.ready().then(() => player.disableTextTrack()).catch(() => {});
 
         const playButton = controls.querySelector(".play-toggle");
         const soundButton = controls.querySelector(".sound-toggle");

@@ -164,7 +164,7 @@
 
         <iframe
           id="studioHeroPlayer"
-          src="https://player.vimeo.com/video/1249446082?h=d4dd13baf8&background=1&autoplay=1&loop=1&muted=1&autopause=0&controls=0&title=0&byline=0&portrait=0&transparent=0&dnt=1&playsinline=1"
+          src="https://player.vimeo.com/video/1249446082?h=d4dd13baf8&background=1&autoplay=0&loop=1&muted=1&autopause=0&controls=0&title=0&byline=0&portrait=0&transparent=0&dnt=1&playsinline=1"
           title="A Doll's House Pictures"
           allow="autoplay; fullscreen; picture-in-picture"
           allowfullscreen
@@ -259,7 +259,7 @@
         <iframe
           class="hero-video"
           id="featuredProjectPlayer"
-          src="https://player.vimeo.com/video/1238761837?h=7458b6102d&background=1&autoplay=1&loop=1&muted=1&autopause=0&controls=0&title=0&byline=0&portrait=0&transparent=0&dnt=1&playsinline=1"
+          data-src="https://player.vimeo.com/video/1238761837?h=7458b6102d&background=1&autoplay=0&loop=1&muted=1&autopause=0&controls=0&title=0&byline=0&portrait=0&transparent=0&dnt=1&playsinline=1"
           title="Stissing House — Featured Project"
           allow="autoplay; fullscreen; picture-in-picture"
           allowfullscreen
@@ -268,7 +268,7 @@
 
         <div
           class="hero-poster"
-          style="background-image:url('images/stissingindex.jpg');"
+          style="background-image:url('images/optimized/stissingindex.jpg');"
           aria-hidden="true">
         </div>
 
@@ -477,10 +477,11 @@ window.addEventListener("DOMContentLoaded", () => {
      Random starting position
   ========================================= */
 
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const studioContainer = document.getElementById("studioHeroImage");
   const studioIframe = document.getElementById("studioHeroPlayer");
 
-  if (studioContainer && studioIframe) {
+  if (studioContainer && studioIframe && !reduceMotion) {
     const studioPlayer = new Vimeo.Player(studioIframe);
 
     studioPlayer.on("playing", () => {
@@ -492,6 +493,7 @@ window.addEventListener("DOMContentLoaded", () => {
     });
 
     studioPlayer.ready()
+      .then(() => studioPlayer.disableTextTrack().catch(() => {}))
       .then(() => studioPlayer.setMuted(true))
       .then(() => studioPlayer.getDuration())
       .then(duration => {
@@ -517,8 +519,13 @@ window.addEventListener("DOMContentLoaded", () => {
   const featuredContainer = document.getElementById("heroImage");
   const featuredIframe = document.getElementById("featuredProjectPlayer");
 
-  if (featuredContainer && featuredIframe) {
-    const featuredPlayer = new Vimeo.Player(featuredIframe);
+  if (featuredContainer && featuredIframe && !reduceMotion) {
+    const startFeaturedVideo = () => {
+      if (!featuredIframe.hasAttribute("src")) {
+        featuredIframe.setAttribute("src", featuredIframe.dataset.src);
+      }
+
+      const featuredPlayer = new Vimeo.Player(featuredIframe);
 
     featuredPlayer.on("playing", () => {
       featuredContainer.classList.add("is-playing");
@@ -528,12 +535,25 @@ window.addEventListener("DOMContentLoaded", () => {
       console.warn("Featured project video error:", error);
     });
 
-    featuredPlayer.ready()
+      featuredPlayer.ready()
+      .then(() => featuredPlayer.disableTextTrack().catch(() => {}))
       .then(() => featuredPlayer.setMuted(true))
       .then(() => featuredPlayer.play())
-      .catch(error => {
-        console.warn("Featured project video initialization:", error);
-      });
+        .catch(error => {
+          console.warn("Featured project video initialization:", error);
+        });
+    };
+
+    if ("IntersectionObserver" in window) {
+      const featuredObserver = new IntersectionObserver(entries => {
+        if (!entries.some(entry => entry.isIntersecting)) return;
+        featuredObserver.disconnect();
+        startFeaturedVideo();
+      }, { rootMargin: "300px 0px" });
+      featuredObserver.observe(featuredContainer);
+    } else {
+      startFeaturedVideo();
+    }
   }
 
 });

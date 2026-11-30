@@ -15,12 +15,12 @@
   <meta property="og:title" content="Stissing House — A Doll's House Pictures">
   <meta property="og:description" content="Films and photographs made for Stissing House in Pine Plains, New York.">
   <meta property="og:url" content="https://www.adollshousepictures.com/stissinghouse.html">
-  <meta property="og:image" content="https://www.adollshousepictures.com/images/thumbnails/stissinghouse_craftfeast.jpg">
+  <meta property="og:image" content="https://www.adollshousepictures.com/images/optimized/thumbnails/stissinghouse_craftfeast.jpg">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Stissing House — A Doll's House Pictures">
   <meta name="twitter:description" content="Films and photographs made for Stissing House in Pine Plains, New York.">
-  <meta name="twitter:image" content="https://www.adollshousepictures.com/images/thumbnails/stissinghouse_craftfeast.jpg">
+  <meta name="twitter:image" content="https://www.adollshousepictures.com/images/optimized/thumbnails/stissinghouse_craftfeast.jpg">
 
   <link rel="preconnect" href="https://player.vimeo.com">
   <link rel="preconnect" href="https://i.vimeocdn.com">
@@ -1031,7 +1031,7 @@
           data-vimeo="1238429867"
           data-hash="751a20e1bf"
           data-title="Stissing House — The Table"
-          data-poster="images/thumbnails/stissinghousecraftfeast.jpg">
+          data-poster="images/optimized/thumbnails/stissinghousecraftfeast.jpg">
         </div>
 
         <div class="caption">
@@ -1061,7 +1061,7 @@
             data-vimeo="1238353177"
             data-hash="95dda1076c"
             data-title="Craft Feast — Film 01"
-            data-poster="images/thumbnails/stissinghousecraftfeast1.jpg"
+            data-poster="images/optimized/thumbnails/stissinghousecraftfeast1.jpg"
             data-autoplay="true"
             data-controls="hover">
           </div>
@@ -1080,7 +1080,7 @@
             data-vimeo="1238355345"
             data-hash="204b5872f8"
             data-title="Craft Feast — Film 02"
-            data-poster="images/thumbnails/stissinghousecraftfeast2.jpg"
+            data-poster="images/optimized/thumbnails/stissinghousecraftfeast2.jpg"
             data-autoplay="true"
             data-controls="hover">
           </div>
@@ -1099,7 +1099,7 @@
             data-vimeo="1238354768"
             data-hash="3c849b1a53"
             data-title="Craft Feast — Film 03"
-            data-poster="images/thumbnails/stissinghousecraftfeast3.jpg"
+            data-poster="images/optimized/thumbnails/stissinghousecraftfeast3.jpg"
             data-autoplay="true"
             data-controls="hover">
           </div>
@@ -1708,6 +1708,7 @@
         /* VIMEO PLAYER */
 
         const player = new Vimeo.Player(iframe);
+        player.ready().then(() => player.disableTextTrack()).catch(() => {});
 
         const playButton = controls.querySelector(".play-toggle");
         const soundButton = controls.querySelector(".sound-toggle");
@@ -1970,6 +1971,7 @@
       if (heroVideo && heroIframe) {
 
         const heroPlayer = new Vimeo.Player(heroIframe);
+        heroPlayer.ready().then(() => heroPlayer.disableTextTrack()).catch(() => {});
 
         let heroRevealed = false;
 

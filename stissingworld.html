@@ -872,6 +872,7 @@
       frame.appendChild(ui);
 
       const player = new Vimeo.Player(iframe);
+      player.ready().then(() => player.disableTextTrack()).catch(() => {});
       const playButton = ui.querySelector(".play-toggle");
       const progress = ui.querySelector(".player-progress");
       const played = ui.querySelector(".player-played");

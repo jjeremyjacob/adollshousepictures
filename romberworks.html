@@ -15,12 +15,12 @@
 <meta property="og:title" content="Romber Works — A Doll's House Pictures">
 <meta property="og:description" content="A portrait of a craftsman, his materials, and the enduring practice of making things well.">
 <meta property="og:url" content="https://www.adollshousepictures.com/romberworks.html">
-<meta property="og:image" content="https://www.adollshousepictures.com/images/thumbnails/romberworks.jpg">
+<meta property="og:image" content="https://www.adollshousepictures.com/images/optimized/thumbnails/romberworks.jpg">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Romber Works — A Doll's House Pictures">
 <meta name="twitter:description" content="A portrait of a craftsman, his materials, and the enduring practice of making things well.">
-<meta name="twitter:image" content="https://www.adollshousepictures.com/images/thumbnails/romberworks.jpg">
+<meta name="twitter:image" content="https://www.adollshousepictures.com/images/optimized/thumbnails/romberworks.jpg">
 
 <link rel="preconnect" href="https://player.vimeo.com">
 <link rel="preconnect" href="https://i.vimeocdn.com">
@@ -119,7 +119,7 @@ body.menu-open { overflow:hidden }
   position:absolute;
   z-index:2;
   inset:0;
-  background-image:url('images/romberworkshero.jpg');
+  background-image:url('images/optimized/romberworkshero.jpg');
   background-size:cover;
   background-position:center center;
   background-repeat:no-repeat;
@@ -1254,6 +1254,7 @@ body.menu-open { overflow:hidden }
 
   if (heroFrame && heroIframe && window.Vimeo) {
     const heroPlayer = new Vimeo.Player(heroIframe);
+    heroPlayer.ready().then(() => heroPlayer.disableTextTrack()).catch(() => {});
 
     heroPlayer.on("playing", () => {
       heroFrame.classList.add("is-playing");
@@ -1391,6 +1392,7 @@ body.menu-open { overflow:hidden }
     frame.appendChild(controls);
 
     const player = new Vimeo.Player(iframe);
+    player.ready().then(() => player.disableTextTrack()).catch(() => {});
 
     const playButton = controls.querySelector(".play-toggle");
     const soundButton = controls.querySelector(".sound-toggle");
