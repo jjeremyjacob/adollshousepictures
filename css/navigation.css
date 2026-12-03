@@ -1,4 +1,3 @@
-
 /* ============================================================
    A DOLL'S HOUSE PICTURES
    SHARED SITE NAVIGATION
@@ -10,21 +9,30 @@
   --nav-ink: #090909;
   --nav-muted: rgba(232, 228, 220, .48);
   --nav-line: rgba(232, 228, 220, .16);
+
+  /* Independent of individual page layout variables */
+  --nav-gutter: clamp(20px, 4vw, 64px);
 }
 
 
 /* ============================================================
-   SECTION 01 — NAVIGATION HEADER
+   01 — NAVIGATION HEADER
 ============================================================ */
 
+.site-nav-header,
+.site-nav-header * {
+  box-sizing: border-box;
+}
+
 .site-nav-header {
-  height: 74px;
-  padding: 0 var(--gutter, clamp(20px, 5vw, 78px));
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
   position: relative;
   z-index: 30;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  width: 100%;
+  height: 74px;
+  padding: 0 var(--nav-gutter);
   overflow: visible;
   background: var(--nav-ink);
   border-bottom: 1px solid var(--nav-line);
@@ -32,32 +40,71 @@
 }
 
 .site-nav-wordmark {
-  width: max-content;
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  width: max-content;
+  max-width: 280px;
+  height: 54px;
+  margin: 0;
+  padding: 0;
   color: var(--nav-paper);
   text-decoration: none;
-  font: 500 18px/.9 "Cormorant Garamond", Georgia, serif;
-  letter-spacing: -.035em;
+  transition: opacity .3s ease;
+}
+
+.site-nav-wordmark img {
+  display: block;
+  flex: 0 0 auto;
+  width: auto;
+  max-width: 90px;
+  height: 42px;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+.site-nav-wordmark-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1;
 }
 
 .site-nav-wordmark-main {
   display: block;
+  color: inherit;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: -.065em;
+  line-height: .85;
 }
 
 .site-nav-wordmark-sub {
+  display: block;
   margin-top: 5px;
-  color: rgba(232, 228, 220, .5);
-  font: 400 9px/1.3 "DM Mono", monospace;
-  letter-spacing: .16em;
+  padding-left: 2px;
+  color: rgba(232, 228, 220, .62);
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+  font-weight: 400;
+  letter-spacing: .34em;
+  line-height: 1;
   text-transform: uppercase;
 }
 
+.site-nav-wordmark:hover {
+  opacity: .68;
+}
+
 .site-nav-center {
-  color: rgba(232, 228, 220, .48);
-  text-align: center;
+  color: var(--nav-muted);
   font: 9px/1.4 "DM Mono", monospace;
   letter-spacing: .08em;
+  text-align: center;
   text-transform: uppercase;
 }
 
@@ -67,8 +114,8 @@
 
 .site-nav-desktop {
   display: flex;
-  justify-content: flex-end;
   align-items: center;
+  justify-content: flex-end;
   gap: clamp(12px, 2vw, 30px);
   overflow: visible;
   font: 9px/1.4 "DM Mono", monospace;
@@ -101,23 +148,23 @@
 
 
 /* ============================================================
-   SECTION 02 — EDITORIAL DROPDOWN
+   02 — EDITORIAL DROPDOWN
 ============================================================ */
 
 .site-nav-dropdown {
   position: static;
-  height: 100%;
   display: flex;
   align-items: center;
+  height: 100%;
 }
 
 .site-nav-dropdown-trigger {
   position: relative;
   z-index: 2;
-  height: 100%;
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  height: 100%;
   padding: 0;
   border: 0;
   background: transparent;
@@ -134,9 +181,6 @@
 .site-nav-dropdown.is-open .site-nav-dropdown-trigger {
   color: var(--nav-paper);
 }
-
-
-/* Caret */
 
 .site-nav-caret {
   display: inline-block;
@@ -155,17 +199,17 @@
 
 
 /* ============================================================
-   SECTION 03 — DROPDOWN PANEL
+   03 — DROPDOWN PANEL
 ============================================================ */
 
 .site-nav-dropdown-menu {
   position: absolute;
   top: 100%;
-  right: var(--gutter, clamp(20px, 5vw, 78px));
+  right: var(--nav-gutter);
   z-index: 50;
+  display: block;
   width: min(390px, calc(100vw - 40px));
   padding: 0;
-  display: block;
   background: #111110;
   border: 1px solid rgba(232, 228, 220, .13);
   border-top: 0;
@@ -173,8 +217,8 @@
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transform-origin: top center;
   transform: translateY(-3px) scaleY(.985);
+  transform-origin: top center;
   clip-path: inset(0 0 100% 0);
   transition:
     opacity .4s ease,
@@ -197,17 +241,17 @@
 }
 
 .site-nav-dropdown-menu::before {
-  content: "";
   position: absolute;
   top: -14px;
-  left: 0;
   right: 0;
+  left: 0;
   height: 14px;
+  content: "";
 }
 
 
 /* ============================================================
-   SECTION 04 — DROPDOWN INNER LAYOUT
+   04 — DROPDOWN INNER LAYOUT
 ============================================================ */
 
 .site-nav-dropdown-inner {
@@ -216,8 +260,8 @@
 
 .site-nav-dropdown-heading {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 20px;
   padding-bottom: 17px;
   margin-bottom: 5px;
@@ -228,22 +272,17 @@
   text-transform: uppercase;
 }
 
-
-/* ============================================================
-   SECTION 05 — DROPDOWN LINKS
-============================================================ */
-
 .site-nav-dropdown-links {
   display: flex;
   flex-direction: column;
 }
 
 .site-nav-dropdown-links a {
-  min-height: 40px;
   display: grid;
-  grid-template-columns: 27px 1fr 16px;
+  grid-template-columns: 27px minmax(0, 1fr) 16px;
   align-items: center;
   gap: 12px;
+  min-height: 40px;
   border-bottom: 1px solid rgba(232, 228, 220, .09);
   color: rgba(232, 228, 220, .76);
   text-decoration: none;
@@ -298,7 +337,7 @@
 
 
 /* ============================================================
-   SECTION 06 — DROPDOWN FOOTER
+   05 — DROPDOWN FOOTER AND REVEAL
 ============================================================ */
 
 .site-nav-dropdown-footer {
@@ -309,11 +348,6 @@
   font: 7px/1.5 "DM Mono", monospace;
   letter-spacing: .13em;
 }
-
-
-/* ============================================================
-   SECTION 07 — EDITORIAL CONTENT REVEAL
-============================================================ */
 
 .site-nav-dropdown-heading,
 .site-nav-dropdown-links a,
@@ -329,37 +363,14 @@
   transition-delay: .04s;
 }
 
-.site-nav-dropdown-links a:nth-child(1) {
-  transition-delay: .10s;
-}
-
-.site-nav-dropdown-links a:nth-child(2) {
-  transition-delay: .15s;
-}
-
-.site-nav-dropdown-links a:nth-child(3) {
-  transition-delay: .20s;
-}
-
-.site-nav-dropdown-links a:nth-child(4) {
-  transition-delay: .25s;
-}
-
-.site-nav-dropdown-links a:nth-child(5) {
-  transition-delay: .30s;
-}
-
-.site-nav-dropdown-links a:nth-child(6) {
-  transition-delay: .35s;
-}
-
-.site-nav-dropdown-links a:nth-child(7) {
-  transition-delay: .40s;
-}
-
-.site-nav-dropdown-links a:nth-child(8) {
-  transition-delay: .45s;
-}
+.site-nav-dropdown-links a:nth-child(1) { transition-delay: .10s; }
+.site-nav-dropdown-links a:nth-child(2) { transition-delay: .15s; }
+.site-nav-dropdown-links a:nth-child(3) { transition-delay: .20s; }
+.site-nav-dropdown-links a:nth-child(4) { transition-delay: .25s; }
+.site-nav-dropdown-links a:nth-child(5) { transition-delay: .30s; }
+.site-nav-dropdown-links a:nth-child(6) { transition-delay: .35s; }
+.site-nav-dropdown-links a:nth-child(7) { transition-delay: .40s; }
+.site-nav-dropdown-links a:nth-child(8) { transition-delay: .45s; }
 
 .site-nav-dropdown-footer {
   transition-delay: .48s;
@@ -380,7 +391,7 @@
 
 
 /* ============================================================
-   SECTION 08 — ABOUT / CONTACT TRIGGERS
+   06 — ABOUT / CONTACT TRIGGERS
 ============================================================ */
 
 .site-nav-contact-trigger,
@@ -392,10 +403,10 @@
   border: 0;
   background: transparent;
   color: rgba(232, 228, 220, .65);
+  cursor: pointer;
   font: inherit;
   letter-spacing: inherit;
   text-transform: inherit;
-  cursor: pointer;
   white-space: nowrap;
   transition: color .25s ease;
 }
@@ -418,18 +429,18 @@
 
 
 /* ============================================================
-   SECTION 09 — MOBILE MENU BUTTON
+   07 — MOBILE MENU BUTTON
 ============================================================ */
 
 .site-nav-menu-button {
   display: none;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
   width: 38px;
   height: 38px;
   padding: 9px 5px;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-end;
-  gap: 6px;
   border: 0;
   background: none;
   color: var(--nav-paper);
@@ -454,13 +465,13 @@
 
 
 /* ============================================================
-   SECTION 10 — MOBILE DRAWER
+   08 — MOBILE DRAWER
 ============================================================ */
 
 .site-nav-backdrop {
   position: fixed;
-  z-index: 39;
   inset: 0;
+  z-index: 39;
   background: rgba(0, 0, 0, .68);
   opacity: 0;
   visibility: hidden;
@@ -474,14 +485,14 @@
 
 .site-nav-drawer {
   position: fixed;
-  z-index: 40;
   top: 0;
   right: 0;
   bottom: 0;
-  width: min(420px, 88vw);
-  padding: 25px var(--gutter, 24px);
+  z-index: 40;
   display: flex;
   flex-direction: column;
+  width: min(420px, 88vw);
+  padding: 25px var(--nav-gutter);
   overflow-y: auto;
   background: var(--nav-ink);
   color: var(--nav-paper);
@@ -495,8 +506,8 @@
 
 .site-nav-drawer-head {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   padding-bottom: 22px;
   border-bottom: 1px solid var(--nav-line);
   color: rgba(232, 228, 220, .55);
@@ -524,19 +535,19 @@
 .site-nav-mobile > a,
 .site-nav-mobile-contact,
 .site-nav-mobile-about {
-  width: 100%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  width: 100%;
   padding: 16px 0;
   border: 0;
   border-bottom: 1px solid var(--nav-line);
   background: transparent;
   color: var(--nav-paper);
+  cursor: pointer;
   font: 400 30px/1.05 "Cormorant Garamond", Georgia, serif;
   text-align: left;
   text-decoration: none;
-  cursor: pointer;
 }
 
 .site-nav-mobile > a span,
@@ -563,8 +574,8 @@
 
 .site-nav-mobile-group a {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   padding: 8px 0;
   color: var(--nav-paper);
   font: 400 21px/1.2 "Cormorant Garamond", Georgia, serif;
@@ -603,14 +614,12 @@
 
 
 /* ============================================================
-   SECTION 11 — NAVIGATION RESPONSIVE
+   09 — NAVIGATION RESPONSIVE
 ============================================================ */
-
-/* Tablet and smaller desktop */
 
 @media (max-width: 1100px) {
   .site-nav-header {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto;
   }
 
   .site-nav-center {
@@ -621,19 +630,26 @@
     gap: clamp(10px, 1.5vw, 19px);
   }
 
-  .site-nav-dropdown {
-    display: flex;
+  .site-nav-wordmark {
+    height: 50px;
+    gap: 10px;
+  }
+
+  .site-nav-wordmark img {
+    height: 38px;
+  }
+
+  .site-nav-wordmark-main {
+    font-size: 23px;
   }
 }
 
-/* Mobile */
-
 @media (max-width: 700px) {
   .site-nav-header {
+    grid-template-columns: minmax(0, 1fr) auto;
     height: 66px;
     padding-right: 20px;
     padding-left: 20px;
-    grid-template-columns: 1fr auto;
   }
 
   .site-nav-desktop {
@@ -643,11 +659,36 @@
   .site-nav-menu-button {
     display: flex;
   }
+
+  .site-nav-wordmark {
+    height: 46px;
+    max-width: 220px;
+    gap: 8px;
+  }
+
+  .site-nav-wordmark img {
+    max-width: 70px;
+    height: 34px;
+  }
+
+  .site-nav-wordmark-main {
+    font-size: 21px;
+  }
+
+  .site-nav-wordmark-sub {
+    font-size: 7px;
+    letter-spacing: .32em;
+  }
+
+  .site-nav-drawer {
+    padding-right: 22px;
+    padding-left: 22px;
+  }
 }
 
 
 /* ============================================================
-   SECTION 12 — BODY SCROLL LOCK
+   10 — BODY SCROLL LOCK
 ============================================================ */
 
 body.site-nav-open,
@@ -658,7 +699,7 @@ body.site-about-open {
 
 
 /* ============================================================
-   SECTION 13 — SHARED LIGHTBOX FOUNDATION
+   11 — SHARED LIGHTBOX FOUNDATION
 ============================================================ */
 
 .site-contact-lightbox,
@@ -687,13 +728,13 @@ body.site-about-open {
 .site-contact-panel,
 .site-about-panel {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   width: 100%;
   height: 100%;
   min-height: 0;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   overflow: hidden;
   background: #000;
   color: var(--nav-paper);
@@ -716,17 +757,17 @@ body.site-about-open {
   top: clamp(22px, 3vw, 44px);
   right: clamp(22px, 4vw, 64px);
   z-index: 10;
-  width: 38px;
-  height: 38px;
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 38px;
+  height: 38px;
   border: 1px solid rgba(232, 228, 220, .35);
   border-radius: 50%;
   background: transparent;
   color: var(--nav-paper);
-  font: 300 22px/1 "Manrope", sans-serif;
   cursor: pointer;
+  font: 300 22px/1 "Manrope", sans-serif;
   transition:
     color .25s ease,
     background .25s ease,
@@ -736,34 +777,34 @@ body.site-about-open {
 
 .site-contact-close:hover,
 .site-about-close:hover {
-  color: #000;
-  background: var(--nav-paper);
   border-color: var(--nav-paper);
+  background: var(--nav-paper);
+  color: #000;
   transform: rotate(90deg);
 }
 
 
 /* ============================================================
-   SECTION 14 — CONTACT LIGHTBOX
+   12 — CONTACT LIGHTBOX
 ============================================================ */
 
 .site-contact-content {
-  width: 100%;
-  min-height: 100vh;
-  padding: 90px 5vw 75px;
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(300px, .75fr);
   align-items: center;
   gap: clamp(50px, 8vw, 130px);
+  width: 100%;
+  min-height: 100vh;
+  padding: 90px 5vw 75px;
 }
 
 .site-contact-media {
   position: relative;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
   max-height: none;
   overflow: hidden;
+  aspect-ratio: 16 / 9;
   background: transparent;
 }
 
@@ -778,12 +819,12 @@ body.site-about-open {
 }
 
 .site-contact-copy {
-  width: min(440px, 100%);
-  min-width: 0;
-  justify-self: start;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  width: min(440px, 100%);
+  min-width: 0;
+  justify-self: start;
 }
 
 .site-contact-category {
@@ -815,21 +856,21 @@ body.site-about-open {
 }
 
 .site-contact-links {
-  width: 100%;
-  margin-top: 42px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 11px;
+  width: 100%;
+  margin-top: 42px;
 }
 
 .site-contact-email,
 .site-contact-instagram {
-  width: fit-content;
-  max-width: 100%;
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  width: fit-content;
+  max-width: 100%;
   color: var(--nav-paper);
   font: 400 12px/1.7 "Manrope", sans-serif;
   text-decoration: none;
@@ -859,12 +900,12 @@ body.site-about-open {
 }
 
 .site-contact-details {
-  width: 100%;
-  margin-top: 48px;
-  padding-top: 18px;
   display: grid;
   grid-template-columns: 1fr 1.3fr;
   gap: 24px;
+  width: 100%;
+  margin-top: 48px;
+  padding-top: 18px;
   border-top: 1px solid rgba(232, 228, 220, .18);
 }
 
@@ -889,16 +930,16 @@ body.site-about-open {
 
 .site-contact-footer,
 .site-about-footer {
-  width: 100%;
-  padding: 16px 5vw 22px;
   position: absolute;
   right: 0;
   bottom: 0;
   left: 0;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 20px;
+  width: 100%;
+  padding: 16px 5vw 22px;
   color: rgba(232, 228, 220, .35);
   font: 8px/1.5 "DM Mono", monospace;
   letter-spacing: .1em;
@@ -907,7 +948,7 @@ body.site-about-open {
 
 
 /* ============================================================
-   SECTION 15 — ABOUT LIGHTBOX
+   13 — ABOUT LIGHTBOX
 ============================================================ */
 
 .site-about-panel {
@@ -917,14 +958,14 @@ body.site-about-open {
 }
 
 .site-about-content {
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  padding: 65px 7vw 72px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: 20px;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 65px 7vw 72px;
   overflow: hidden;
 }
 
@@ -938,21 +979,21 @@ body.site-about-open {
 }
 
 .site-about-hero {
-  width: 100%;
-  flex: 0 0 auto;
   display: grid;
   grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
   align-items: center;
   gap: clamp(38px, 7vw, 105px);
+  flex: 0 0 auto;
+  width: 100%;
 }
 
 .site-about-media {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 9;
   height: auto;
   max-height: none;
   overflow: hidden;
+  aspect-ratio: 16 / 9;
   background: transparent;
 }
 
@@ -967,11 +1008,11 @@ body.site-about-open {
 }
 
 .site-about-headline {
-  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
+  min-width: 0;
 }
 
 .site-about-title {
@@ -986,13 +1027,13 @@ body.site-about-open {
 }
 
 .site-about-marquee {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
   width: 100%;
   margin: 0;
   padding: 7px 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 14px;
   border-top: 1px solid rgba(232, 228, 220, .2);
   border-bottom: 1px solid rgba(232, 228, 220, .2);
   color: rgba(232, 228, 220, .48);
@@ -1006,25 +1047,25 @@ body.site-about-open {
 
 
 /* ============================================================
-   SECTION 16 — ABOUT COPY / EDITORIAL SECTIONS
+   14 — ABOUT COPY AND EDITORIAL SECTIONS
 ============================================================ */
 
 .site-about-copy {
-  width: 100%;
-  flex: 1 1 auto;
-  min-height: 0;
   display: flex;
   flex-direction: column;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
   overflow: hidden;
 }
 
 .site-about-sections {
-  width: 100%;
-  flex: 1 1 auto;
-  min-height: 0;
-  padding: 0 18px 0 0;
   display: flex;
   flex-direction: column;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  padding: 0 18px 0 0;
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -1046,12 +1087,12 @@ body.site-about-open {
 }
 
 .site-about-section {
-  width: 100%;
-  flex: 0 0 auto;
   display: grid;
   grid-template-columns: minmax(110px, .32fr) minmax(0, 1fr);
   align-items: start;
   gap: clamp(35px, 7vw, 105px);
+  flex: 0 0 auto;
+  width: 100%;
   padding: 27px 0;
   border-bottom: 1px solid rgba(232, 228, 220, .19);
 }
@@ -1116,27 +1157,27 @@ body.site-about-open {
 
 
 /* ============================================================
-   SECTION 17 — ABOUT LINKS
+   15 — ABOUT LINKS
 ============================================================ */
 
 .site-about-links {
-  grid-column: 1 / -1;
-  width: 100%;
-  margin-top: 5px;
-  padding-top: 17px;
   display: flex;
   flex-direction: row;
   align-items: center;
+  grid-column: 1 / -1;
   gap: 30px;
+  width: 100%;
+  margin-top: 5px;
+  padding-top: 17px;
   border-top: 1px solid rgba(232, 228, 220, .18);
 }
 
 .site-about-links a {
-  width: fit-content;
-  max-width: 100%;
   display: inline-flex;
   align-items: center;
   gap: 9px;
+  width: fit-content;
+  max-width: 100%;
   color: var(--nav-paper);
   font: 400 11px/1.7 "Manrope", sans-serif;
   text-decoration: none;
@@ -1159,7 +1200,7 @@ body.site-about-open {
 
 
 /* ============================================================
-   SECTION 18 — TABLET
+   16 — TABLET
 ============================================================ */
 
 @media (max-width: 1000px) {
@@ -1173,8 +1214,8 @@ body.site-about-open {
   }
 
   .site-about-content {
-    padding: 76px 6vw 68px;
     gap: 9px;
+    padding: 76px 6vw 68px;
   }
 
   .site-about-hero {
@@ -1196,27 +1237,27 @@ body.site-about-open {
   }
 
   .site-about-footer {
-    padding-left: 6vw;
     padding-right: 6vw;
+    padding-left: 6vw;
   }
 }
 
 
 /* ============================================================
-   SECTION 19 — MOBILE
+   17 — MOBILE
 ============================================================ */
 
 @media (max-width: 700px) {
 
-  /* CONTACT */
+  /* Contact */
 
   .site-contact-content {
-    min-height: 100dvh;
-    padding: 85px 22px 90px;
     display: flex;
     flex-direction: column;
     align-items: stretch;
     gap: 30px;
+    min-height: 100dvh;
+    padding: 85px 22px 90px;
   }
 
   .site-contact-copy {
@@ -1236,22 +1277,23 @@ body.site-about-open {
     padding: 16px 22px 22px;
   }
 
-  /* ABOUT LIGHTBOX */
+
+  /* About lightbox */
 
   .site-about-lightbox {
     align-items: flex-start;
     justify-content: flex-start;
-    overflow-y: auto;
     overflow-x: hidden;
+    overflow-y: auto;
     -webkit-overflow-scrolling: touch;
   }
 
   .site-about-panel {
+    justify-content: flex-start;
     width: 100%;
     height: auto;
     min-height: 100dvh;
     overflow: visible;
-    justify-content: flex-start;
   }
 
   .site-about-close {
@@ -1261,14 +1303,14 @@ body.site-about-open {
   }
 
   .site-about-content {
-    width: 100%;
-    height: auto;
-    min-height: 100dvh;
-    padding: 76px 22px 35px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     gap: 24px;
+    width: 100%;
+    height: auto;
+    min-height: 100dvh;
+    padding: 76px 22px 35px;
     overflow: visible;
   }
 
@@ -1278,12 +1320,12 @@ body.site-about-open {
   }
 
   .site-about-hero {
-    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: stretch;
     gap: 20px;
     flex: 0 0 auto;
+    width: 100%;
   }
 
   .site-about-media {
@@ -1307,31 +1349,31 @@ body.site-about-open {
   }
 
   .site-about-copy {
-    width: 100%;
-    flex: 0 0 auto;
-    min-height: 0;
     display: flex;
     flex-direction: column;
     gap: 19px;
+    flex: 0 0 auto;
+    width: 100%;
+    min-height: 0;
     overflow: visible;
   }
 
   .site-about-sections {
-    width: 100%;
-    flex: 0 0 auto;
-    min-height: 0;
-    padding: 0;
     display: flex;
     flex-direction: column;
+    flex: 0 0 auto;
+    width: 100%;
+    min-height: 0;
+    padding: 0;
     overflow: visible;
   }
 
   .site-about-section {
-    width: 100%;
     display: grid;
     grid-template-columns: 82px minmax(0, 1fr);
     align-items: start;
     gap: 16px;
+    width: 100%;
     padding: 20px 0;
   }
 
@@ -1363,35 +1405,34 @@ body.site-about-open {
   }
 
   .site-about-links {
-    flex: 0 0 auto;
-    width: 100%;
-    margin-top: 5px;
-    padding-top: 17px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
+    flex: 0 0 auto;
+    width: 100%;
+    margin-top: 5px;
+    padding-top: 17px;
   }
 
   .site-about-footer {
     position: relative;
-    left: auto;
     right: auto;
     bottom: auto;
+    left: auto;
+    flex: 0 0 auto;
     width: 100%;
     margin-top: 10px;
     padding: 18px 22px 25px;
-    flex: 0 0 auto;
   }
 }
 
 
 /* ============================================================
-   SECTION 20 — SMALL MOBILE
+   18 — SMALL MOBILE
 ============================================================ */
 
 @media (max-width: 380px) {
-
   .site-contact-content,
   .site-about-content {
     padding-right: 18px;
@@ -1435,11 +1476,10 @@ body.site-about-open {
 
 
 /* ============================================================
-   SECTION 21 — REDUCED MOTION
+   19 — REDUCED MOTION
 ============================================================ */
 
 @media (prefers-reduced-motion: reduce) {
-
   .site-nav-dropdown-menu,
   .site-nav-dropdown-links a,
   .site-nav-dropdown-title,
@@ -1463,7 +1503,8 @@ body.site-about-open {
   .site-contact-email span,
   .site-contact-instagram span,
   .site-about-links a,
-  .site-about-links a span {
+  .site-about-links a span,
+  .site-nav-wordmark {
     transition: none !important;
   }
 
