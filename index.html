@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,7 +18,6 @@
 <link rel="icon" type="image/webp" href="images/adhp.webp">
 <link rel="apple-touch-icon" href="images/adhp.webp">
 
-<!-- SOCIAL SHARING -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="A Doll's House Pictures">
 <meta property="og:title" content="A Doll's House Pictures — Creative Studio by Jeremy Jacob">
@@ -27,10 +27,9 @@
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="A Doll's House Pictures — Creative Studio by Jeremy Jacob">
-<meta name="twitter:description" content="An independent creative studio working across film, photography, motion, design, and visual storytelling.">
+<meta name="twitter:description" content="An independent creative studio working across film, photography, motion, and design.">
 <meta name="twitter:image" content="https://www.adollshousepictures.com/images/og-image.jpg">
 
-<!-- STRUCTURED DATA -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,96 +53,20 @@
 }
 </script>
 
-<!-- VIMEO CONNECTIONS -->
 <link rel="preconnect" href="https://player.vimeo.com">
 <link rel="preconnect" href="https://i.vimeocdn.com">
 <link rel="preconnect" href="https://f.vimeocdn.com">
 <link rel="dns-prefetch" href="//player.vimeo.com">
 
-<!-- PRELOAD HOMEPAGE HERO POSTER -->
-<link
-  rel="preload"
-  as="image"
-  href="images/og-image.jpg"
-  fetchpriority="high">
+<link rel="preload" as="image" href="images/og-image.jpg" fetchpriority="high">
 
-<!-- FONTS -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Mono:wght@400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-<!-- STYLESHEETS -->
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="css/navigation.css">
-
-<!-- =====================================================
-     HERO POSTER / VIDEO TRANSITIONS
-====================================================== -->
-
-<style>
-
-/* SHARED HERO VIDEO CONTAINERS */
-
-.studio-hero-image,
-.hero-image {
-  position:relative;
-  overflow:hidden;
-  background:#10100f;
-}
-
-/* HOMEPAGE HERO CONTAINER */
-
-.studio-hero-image {
-  position:absolute;
-  inset:0;
-  isolation:isolate;
-}
-
-/* VIDEO IFRAMES */
-
-.studio-hero-image iframe,
-.hero-image .hero-video {
-  position:absolute;
-  z-index:1;
-  inset:0;
-  width:100%;
-  height:100%;
-  border:0;
-  background:#10100f;
-}
-
-/* POSTER IMAGE */
-
-.hero-poster {
-  position:absolute;
-  z-index:2;
-  inset:0;
-  background-size:cover;
-  background-position:center;
-  background-repeat:no-repeat;
-  opacity:1;
-  transition:opacity .45s ease;
-  pointer-events:none;
-}
-
-/* REMOVE POSTER ONLY AFTER ACTUAL PLAYBACK */
-
-.studio-hero-image.is-playing .hero-poster,
-.hero-image.is-playing .hero-poster {
-  opacity:0;
-}
-
-/* REDUCED MOTION */
-
-@media(prefers-reduced-motion:reduce) {
-  .hero-poster {
-    transition:none;
-  }
-}
-
-</style>
-
 </head>
 
 <body>
@@ -154,9 +77,7 @@
 
   <main>
 
-    <!-- =====================================================
-         01 — HOMEPAGE HERO
-    ====================================================== -->
+    <!-- 01 — HOMEPAGE HERO -->
 
     <section class="hero studio-hero" id="homeHero" aria-label="A Doll's House Pictures">
 
@@ -171,69 +92,78 @@
           loading="eager">
         </iframe>
 
-        <div
-          class="hero-poster"
-          style="background-image:url('images/og-image.jpg');"
-          aria-hidden="true">
-        </div>
+        <!-- The cover image remains visible until Vimeo is playing -->
+
+        <div class="hero-poster" aria-hidden="true"></div>
 
       </div>
 
       <div class="hero-shade"></div>
 
-      <div class="hero-topline">
-        <span>NEW YORK / HUDSON VALLEY</span>
-        <span id="heroYear">2026</span>
+      <!-- Editorial cover design -->
+
+      <div class="hero-cover" aria-hidden="true">
+
+        <div class="cover-top">
+          <span class="cover-edition">INDEPENDENT CREATIVE STUDIO</span>
+          <span class="cover-issue">ADHP <b>001</b> / MMXXVI</span>
+        </div>
+
+        <div class="cover-side cover-side-left">
+          <span>FILM</span>
+          <i></i>
+          <span>IMAGE</span>
+          <i></i>
+          <span>IDEAS</span>
+        </div>
+
+        <div class="cover-side cover-side-right">
+          <span>NEW YORK</span>
+          <span>HUDSON VALLEY</span>
+        </div>
+
+        <div class="cover-feature cover-feature-top">
+          <span class="cover-feature-number">01</span>
+          <span>MADE TO<br>BE SEEN.</span>
+        </div>
+
+        <div class="cover-star">✳</div>
+
+        <div class="cover-bottom">
+          <span>ART DIRECTION / MOVING IMAGE / PHOTOGRAPHY</span>
+          <span>AN INDEPENDENT POINT OF VIEW <b>↗</b></span>
+        </div>
+
+        <div class="cover-accent-mark"></div>
+
       </div>
+
+      <!-- Main title -->
 
       <div class="hero-copy">
 
-        <div class="eyebrow" id="heroCategory">
-          AN INDEPENDENT CREATIVE STUDIO
-        </div>
-
-
-<h1 class="hero-title" id="heroTitle">
-  <span class="hero-title-main">
-    <span class="mobile-title">A<br>Doll's<br>House</span>
-    <span class="desktop-title">A<br>Doll's<br>House</span>
-  </span>
-  <span class="hero-title-sub">PICTURES</span>
-</h1>
-
-
-        <div class="hero-bottom" id="heroDescription">
-
-          <p class="hero-statement">
-            We are drawn to the stories beneath the surface, the unexpected
-            connections, the images that linger, and the moments that reveal
-            something larger.
-          </p>
-
-          <p class="hero-description">
-            Working across film, photography, motion, and design, we develop
-            ideas from first instinct to final image. Our practice moves between
-            observation and invention, the intimate and the expansive, the
-            carefully composed and the beautifully unplanned. Always searching
-            for a fresh perspective, a compelling detail, or a way of seeing
-            things differently.
-          </p>
-
-        </div>
+        <h1 class="hero-title" id="heroTitle">
+          <span class="hero-title-main">
+            <span>A</span>
+            <span>Doll's</span>
+            <span>House</span>
+          </span>
+          <span class="hero-title-sub">PICTURES</span>
+        </h1>
 
       </div>
 
-      <a class="hero-scroll" href="#intro-band" aria-label="Scroll to introduction">
-        <span>Discover</span>
-        <span aria-hidden="true">↓</span>
-      </a>
+      <!-- Small editorial signature after the cover dissolves -->
+
+      <div class="hero-afterword" aria-hidden="true">
+        <span>A DOLL'S HOUSE PICTURES</span>
+        <span>INDEPENDENT BY DESIGN <b>↗</b></span>
+      </div>
 
     </section>
 
 
-    <!-- =====================================================
-         02 — INTRODUCTION
-    ====================================================== -->
+    <!-- 02 — INTRODUCTION -->
 
     <section class="intro-band" id="intro-band">
 
@@ -247,10 +177,7 @@
     </section>
 
 
-    <!-- =====================================================
-         03 — FEATURED PROJECT
-         POSTER REMAINS UNTIL VIMEO PLAYBACK BEGINS
-    ====================================================== -->
+    <!-- 03 — FEATURED PROJECT -->
 
     <section class="featuredproject" id="featuredProject" aria-label="Featured project">
 
@@ -293,9 +220,9 @@
             Film and visual storytelling for Clare de Boer's Stissing House in Pine Plains, New York.
           </p>
 
-         <a class="hero-open" href="stissinghouse.html">
-  Explore project <span aria-hidden="true">↗</span>
-</a>
+          <a class="hero-open" href="stissinghouse.html">
+            Explore project <span aria-hidden="true">↗</span>
+          </a>
 
         </div>
 
@@ -309,9 +236,7 @@
     </section>
 
 
-    <!-- =====================================================
-         04 — SELECTED WORK
-    ====================================================== -->
+    <!-- 04 — SELECTED WORK -->
 
     <section class="work-section" id="work">
 
@@ -367,9 +292,7 @@
     </section>
 
 
-    <!-- =====================================================
-         05 — STUDIO NOTE
-    ====================================================== -->
+    <!-- 05 — STUDIO NOTE -->
 
     <section class="studio-note" id="about">
 
@@ -390,9 +313,7 @@
   </main>
 
 
-  <!-- =====================================================
-       06 — FOOTER
-  ====================================================== -->
+  <!-- 06 — FOOTER -->
 
   <footer class="site-footer">
 
@@ -415,9 +336,7 @@
 </div>
 
 
-<!-- =====================================================
-     07 — PROJECT DETAIL VIEW
-====================================================== -->
+<!-- 07 — PROJECT DETAIL VIEW -->
 
 <div class="detail-view" id="detailView" aria-hidden="true">
 
@@ -452,40 +371,51 @@
 </div>
 
 
-<!-- =====================================================
-     08 — SCRIPTS
-====================================================== -->
+<!-- 08 — SCRIPTS -->
 
 <script src="https://player.vimeo.com/api/player.js" defer></script>
 <script src="script.js" defer></script>
 <script src="js/navigation.js" defer></script>
 
-
-
-
 <script>
 window.addEventListener("DOMContentLoaded", () => {
   "use strict";
 
-  if (!window.Vimeo || !window.Vimeo.Player) {
-    console.warn("Vimeo Player API did not load.");
-    return;
-  }
-
-  /* =========================================
-     01 — HOMEPAGE HERO
-     Random starting position
-  ========================================= */
-
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* HOMEPAGE HERO */
+
   const studioContainer = document.getElementById("studioHeroImage");
   const studioIframe = document.getElementById("studioHeroPlayer");
+  const homeHero = document.getElementById("homeHero");
 
-  if (studioContainer && studioIframe && !reduceMotion) {
+  if (
+    studioContainer &&
+    studioIframe &&
+    homeHero &&
+    !reduceMotion &&
+    window.Vimeo &&
+    window.Vimeo.Player
+  ) {
     const studioPlayer = new Vimeo.Player(studioIframe);
+    let titleTimerStarted = false;
 
     studioPlayer.on("playing", () => {
+
+      /* Fade the poster and cover design only after playback begins */
+
       studioContainer.classList.add("is-playing");
+      homeHero.classList.add("is-playing");
+
+      /* Let the moving image establish itself before the title settles */
+
+      if (!titleTimerStarted) {
+        titleTimerStarted = true;
+
+        window.setTimeout(() => {
+          homeHero.classList.add("is-settled");
+        }, 1800);
+      }
     });
 
     studioPlayer.on("error", error => {
@@ -511,34 +441,39 @@ window.addEventListener("DOMContentLoaded", () => {
   }
 
 
-  /* =========================================
-     02 — FEATURED PROJECT
-     Stissing House background video
-  ========================================= */
+  /* FEATURED PROJECT — STISSING HOUSE */
 
   const featuredContainer = document.getElementById("heroImage");
   const featuredIframe = document.getElementById("featuredProjectPlayer");
 
-  if (featuredContainer && featuredIframe && !reduceMotion) {
+  if (
+    featuredContainer &&
+    featuredIframe &&
+    !reduceMotion &&
+    window.Vimeo &&
+    window.Vimeo.Player
+  ) {
+
     const startFeaturedVideo = () => {
+
       if (!featuredIframe.hasAttribute("src")) {
         featuredIframe.setAttribute("src", featuredIframe.dataset.src);
       }
 
       const featuredPlayer = new Vimeo.Player(featuredIframe);
 
-    featuredPlayer.on("playing", () => {
-      featuredContainer.classList.add("is-playing");
-    });
+      featuredPlayer.on("playing", () => {
+        featuredContainer.classList.add("is-playing");
+      });
 
-    featuredPlayer.on("error", error => {
-      console.warn("Featured project video error:", error);
-    });
+      featuredPlayer.on("error", error => {
+        console.warn("Featured project video error:", error);
+      });
 
       featuredPlayer.ready()
-      .then(() => featuredPlayer.disableTextTrack().catch(() => {}))
-      .then(() => featuredPlayer.setMuted(true))
-      .then(() => featuredPlayer.play())
+        .then(() => featuredPlayer.disableTextTrack().catch(() => {}))
+        .then(() => featuredPlayer.setMuted(true))
+        .then(() => featuredPlayer.play())
         .catch(error => {
           console.warn("Featured project video initialization:", error);
         });
@@ -547,10 +482,14 @@ window.addEventListener("DOMContentLoaded", () => {
     if ("IntersectionObserver" in window) {
       const featuredObserver = new IntersectionObserver(entries => {
         if (!entries.some(entry => entry.isIntersecting)) return;
+
         featuredObserver.disconnect();
         startFeaturedVideo();
+
       }, { rootMargin: "300px 0px" });
+
       featuredObserver.observe(featuredContainer);
+
     } else {
       startFeaturedVideo();
     }
@@ -558,7 +497,6 @@ window.addEventListener("DOMContentLoaded", () => {
 
 });
 </script>
-
 
 </body>
 </html>
