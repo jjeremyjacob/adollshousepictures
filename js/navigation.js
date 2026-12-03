@@ -11,7 +11,21 @@
   const mount = document.getElementById("site-navigation");
   if (!mount) return;
 
-  const configUrl = new URL("./data/navigation.json", document.baseURI);
+  /* ==========================================================
+     SHARED FILE PATHS
+
+     navigation.js:  /js/navigation.js
+     navigation.css: /css/navigation.css
+     navigation.json: /data/navigation.json
+     logo:            /images/adhp.webp
+  ========================================================== */
+
+  const scriptUrl = document.currentScript?.src
+    ? new URL(document.currentScript.src)
+    : new URL("./js/navigation.js", document.baseURI);
+
+  const siteRoot = new URL("../", scriptUrl);
+  const configUrl = new URL("data/navigation.json", siteRoot);
 
   const escapeHTML = value =>
     String(value ?? "").replace(/[&<>"']/g, char => ({
@@ -304,6 +318,15 @@
     const aboutVideoSrc = createVideoUrl(about.video);
     const contactVideoSrc = createVideoUrl(contact.video);
 
+    /* Resolve logo from the site root */
+
+    const logoSrc = brand.logo
+      ? new URL(
+          String(brand.logo).replace(/^\/+/, ""),
+          siteRoot
+        ).href
+      : "";
+
     const marqueeItems =
       about.marquee || ["FILM", "PHOTOGRAPHY", "MOTION", "DESIGN"];
 
@@ -313,14 +336,24 @@
         <a
           class="site-nav-wordmark"
           href="/"
-          aria-label="${escapeHTML(brand.name || "Home")} home">
+          aria-label="${escapeHTML(brand.name || "A Doll's House Pictures")} home">
 
-          <span class="site-nav-wordmark-main">
-            ${escapeHTML(brand.name)}
-          </span>
+          ${logoSrc ? `
+            <img
+              src="${escapeHTML(logoSrc)}"
+              alt=""
+              loading="eager"
+              decoding="async">
+          ` : ""}
 
-          <span class="site-nav-wordmark-sub">
-            ${escapeHTML(brand.subname)}
+          <span class="site-nav-wordmark-text">
+            <span class="site-nav-wordmark-main">
+              ${escapeHTML(brand.name)}
+            </span>
+
+            <span class="site-nav-wordmark-sub">
+              ${escapeHTML(brand.subname)}
+            </span>
           </span>
 
         </a>
