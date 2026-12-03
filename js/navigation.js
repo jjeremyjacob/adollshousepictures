@@ -16,7 +16,7 @@
   favicon.rel = "icon";
   favicon.type = "image/adhp.webp";
   favicon.href = new URL(
-    "images/adhp1.webp",
+    "images/adhp.webp",
     new URL("../", document.currentScript?.src || document.baseURI)
   ).href;
 
