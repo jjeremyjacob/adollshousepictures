@@ -8,6 +8,20 @@
 (() => {
   "use strict";
 
+    /* ==========================================================
+     SITEWIDE FAVICON
+  ========================================================== */
+
+  const favicon = document.createElement("link");
+  favicon.rel = "icon";
+  favicon.type = "image/adhp.webp";
+  favicon.href = new URL(
+    "images/adhp1.webp",
+    new URL("../", document.currentScript?.src || document.baseURI)
+  ).href;
+
+  document.head.appendChild(favicon);
+
   const mount = document.getElementById("site-navigation");
   if (!mount) return;
 
@@ -17,7 +31,7 @@
      navigation.js:  /js/navigation.js
      navigation.css: /css/navigation.css
      navigation.json: /data/navigation.json
-     logo:            /images/adhp.webp
+     logo:            /images/adhp1.webp
   ========================================================== */
 
   const scriptUrl = document.currentScript?.src
