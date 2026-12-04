@@ -284,7 +284,7 @@
   gap: 12px;
   min-height: 40px;
   border-bottom: 1px solid rgba(232, 228, 220, .09);
-  color: rgba(232, 228, 220, .76);
+  color: rgba(221, 232, 220, 0.76);
   text-decoration: none;
   transition: color .3s ease;
 }
@@ -294,13 +294,13 @@
 }
 
 .site-nav-dropdown-number {
-  color: rgba(232, 228, 220, .34);
+  color: rgba(244, 206, 130, 0.34);
   font: 8px/1 "DM Mono", monospace;
   letter-spacing: .04em;
 }
 
 .site-nav-dropdown-title {
-  font: 400 14px/1.4 "Cormorant Garamond", Georgia, serif;
+  font: 600 14px/1.4 "Cormorant Garamond", Georgia, serif;
   letter-spacing: 0;
   text-transform: none;
   transition: transform .4s cubic-bezier(.22, 1, .36, 1);
