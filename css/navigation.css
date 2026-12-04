@@ -6,8 +6,8 @@
 
 :root {
   --nav-paper: #e8e4dc;
-  --nav-ink: #090909;
-  --nav-muted: rgba(232, 228, 220, .48);
+  --nav-ink: #1c2000;
+  --nav-muted: rgb(217, 199, 162);
   --nav-line: rgba(232, 228, 220, .16);
 
   /* Independent of individual page layout variables */
