@@ -82,6 +82,36 @@ const projects = [
 },
 
 {
+    title: "Dance and Stuff",
+    category: "Photography",
+    type: "carousel",
+    images: [
+        "images/dns_1.jpg",
+        "images/dns_2.jpg",
+        "images/dns_3.jpg",
+        "images/dns_4.jpg",
+        "images/dns_5.jpg",
+        "images/dns_6.jpg",
+        "images/dns_7.jpg",
+        "images/dns_8.jpg",
+        "images/dns_9.jpg",
+        "images/dns_10.jpg",
+        "images/dns_11.jpg",
+        "images/dns_12.jpg",
+        "images/dns_13.jpg",
+        "images/dns_14.jpg",
+        "images/dns_15.jpg",
+        "images/dns_16.jpg",
+        "images/dns_17.jpg"
+    ],
+    thumbnail: "images/dns_1.jpg",
+    description: "",
+    credits: [
+        { role: "Creative Direction", names: ["Jeremy Jacob"] }
+    ]
+},
+
+{
     title: "Talbott & Arding",
     category: "Social Film",
     type: "vimeo",

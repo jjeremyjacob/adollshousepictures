@@ -11,7 +11,7 @@
 ============================================================ */
 
 :root {
-  --bg: #10100f;
+  --bg: #292900;
   --panel: #191918;
   --panel-raised: #222220;
 
@@ -20,11 +20,11 @@
   --muted: #96938a;
 
   --logo: #5e5f5f;
-  --logo-light: #858888;
-  --accent: #ed674c;
-  --accent-soft: #c5a58b;
+  --logo-light: #37aeac;
+  --accent: #f25333;
+  --accent-soft: #e9a872;
 
-  --line: rgba(238, 234, 226, .17);
+  --line: rgba(247, 224, 177, 0.17);
   --line-strong: rgba(238, 234, 226, .32);
   --soft: rgba(238, 234, 226, .055);
 
