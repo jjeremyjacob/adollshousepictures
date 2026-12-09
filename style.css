@@ -931,14 +931,14 @@ img {
   bottom: 38px;
   left: auto;
 }
-
-
 /* ============================================================
    07 — INTRODUCTION BAND
 ============================================================ */
 
 .intro-band {
   position: relative;
+  isolation: isolate;
+  overflow: hidden;
   min-height: 440px;
   display: flex;
   justify-content: space-between;
@@ -946,6 +946,21 @@ img {
   gap: 30px;
   padding: clamp(115px, 15vw, 205px) var(--gutter);
   border-bottom: 1px solid var(--line);
+  background-color: var(--bg);
+}
+
+.intro-band::after {
+  content: "";
+  position: absolute;
+  inset: -100%;
+  background-image: url("images/bgpattern1.webp");
+  background-repeat: repeat;
+  background-position: center center;
+  background-size: 50px auto;
+  opacity: 0.2;
+  transform: rotate(40deg);
+  z-index: -1;
+  pointer-events: none;
 }
 
 .intro-band::before {
@@ -958,7 +973,9 @@ img {
   background: var(--logo);
 }
 
+
 .intro-band p {
+  position: relative;
   max-width: 1050px;
   margin: 0;
   font: 400 clamp(36px, 5.6vw, 78px)/1.02 var(--serif);
@@ -971,12 +988,12 @@ img {
 }
 
 .intro-index {
+  position: relative;
   flex-shrink: 0;
   color: var(--logo-light);
   font: 9px var(--mono);
   letter-spacing: .08em;
 }
-
 
 /* ============================================================
    08 — SELECTED WORK
