@@ -1286,7 +1286,7 @@ img {
   border: 1px solid var(--line-strong);
   background: transparent;
   color: var(--ink);
-  font: 9px var(--mono);
+  font: 10px var(--mono);
   letter-spacing: .1em;
   text-transform: uppercase;
   cursor: pointer;
@@ -1299,7 +1299,7 @@ img {
 
 .work-more-button span {
   color: var(--logo-light);
-  font-size: 15px;
+  font-size: 10px;
   transition: transform .25s ease;
 }
 
