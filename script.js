@@ -869,10 +869,19 @@ function buildHero() {
    PORTFOLIO CARDS
 ============================================================ */
 
+const PORTFOLIO_PAGE_SIZE = 8;
+
 let cardPreviewTimer = null;
 let pendingPreviewCard = null;
 let activePreviewCard = null;
 let activePreviewFrame = null;
+
+let portfolioCardRecords = [];
+let activePortfolioFilter = "all";
+let visiblePortfolioCount = PORTFOLIO_PAGE_SIZE;
+let scrollRevealObserver = null;
+
+const viewMoreButton = $("#viewMoreWork");
 
 function stopCardPreview(card = activePreviewCard) {
     if (!card) return;
@@ -893,6 +902,7 @@ function stopCardPreview(card = activePreviewCard) {
 function startCardPreview(card, project) {
     const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
     const video = project.type === "vimeo"
         ? { vimeo: project.vimeo, hash: project.hash }
         : project.type === "triple-vimeo"
@@ -906,56 +916,82 @@ function startCardPreview(card, project) {
     stopCardPreview();
 
     pendingPreviewCard = card;
+
     cardPreviewTimer = window.setTimeout(() => {
         pendingPreviewCard = null;
+
         if (!card.matches(":hover") && !card.matches(":focus")) return;
 
         const hash = video.hash
             ? `?h=${encodeURIComponent(video.hash)}&`
             : "?";
+
         const iframe = document.createElement("iframe");
-        const isVertical = project.format === "vertical" || project.type === "triple-vimeo";
+
+        const isVertical =
+            project.format === "vertical" ||
+            project.type === "triple-vimeo";
+
         iframe.className = `card-video-preview${isVertical ? " is-vertical" : ""}`;
-        iframe.src = `https://player.vimeo.com/video/${encodeURIComponent(video.vimeo)}${hash}background=1&autoplay=0&loop=1&muted=1&autopause=1&controls=0&title=0&byline=0&portrait=0&playsinline=1&dnt=1`;
+
+        iframe.src =
+            `https://player.vimeo.com/video/${encodeURIComponent(video.vimeo)}${hash}` +
+            "background=1&autoplay=0&loop=1&muted=1&autopause=1&controls=0&title=0&byline=0&portrait=0&playsinline=1&dnt=1";
+
         iframe.title = `${project.title} video preview`;
         iframe.setAttribute("aria-hidden", "true");
         iframe.tabIndex = -1;
         iframe.allow = "autoplay";
 
         const media = card.querySelector(".card-media");
+
         if (!media) return;
 
         media.append(iframe);
         card.classList.add("is-previewing");
+
         activePreviewCard = card;
         activePreviewFrame = iframe;
 
         const player = new Vimeo.Player(iframe);
+
         player.on("playing", () => {
             if (iframe.isConnected && activePreviewFrame === iframe) {
                 iframe.classList.add("is-playing");
             }
         });
+
         player.ready()
             .then(() => player.disableTextTrack().catch(() => {}))
             .then(() => player.setMuted(true))
             .then(() => iframe.isConnected ? player.play() : undefined)
             .catch(() => {});
+
     }, 240);
 }
 
 function renderResponsiveImage(source, alt, options = {}) {
     const safeSource = escapeHTML(source);
-    const relative = source.replace(/^images\/optimized\//, "").replace(/^images\//, "");
+
+    const relative = source
+        .replace(/^images\/optimized\//, "")
+        .replace(/^images\//, "");
+
     const mobileSource = `images/optimized/mobile/${relative}`;
+
     const responsiveSource = source.startsWith("images/")
         ? `<source media="(max-width: 700px)" srcset="${escapeHTML(mobileSource)}">`
         : "";
+
     const className = options.className
         ? ` class="${escapeHTML(options.className)}"`
         : "";
+
     const loading = options.loading || "lazy";
-    const draggable = options.draggable === false ? ' draggable="false"' : "";
+
+    const draggable = options.draggable === false
+        ? ' draggable="false"'
+        : "";
 
     return `
         <picture class="responsive-picture">
@@ -971,6 +1007,7 @@ function renderResponsiveImage(source, alt, options = {}) {
 
 function createCard(project, index, number) {
     const card = document.createElement("button");
+
     const thumb = getThumbnail(project);
 
     const isPortrait =
@@ -1034,12 +1071,99 @@ function createCard(project, index, number) {
             startCardPreview(card, project);
         }
     });
+
     card.addEventListener("pointerleave", () => stopCardPreview(card));
     card.addEventListener("focus", () => startCardPreview(card, project));
     card.addEventListener("blur", () => stopCardPreview(card));
 
     return card;
 }
+
+
+/* ============================================================
+   PORTFOLIO PAGINATION
+============================================================ */
+
+function getFilteredPortfolioRecords() {
+    return portfolioCardRecords.filter(record => {
+        return activePortfolioFilter === "all" ||
+            record.group === activePortfolioFilter;
+    });
+}
+
+function renderPortfolioCards() {
+    if (!projectGrid) return;
+
+    const filteredRecords = getFilteredPortfolioRecords();
+
+    const visibleRecords = filteredRecords.slice(
+        0,
+        visiblePortfolioCount
+    );
+
+    const fragment = document.createDocumentFragment();
+
+    visibleRecords.forEach(record => {
+        fragment.appendChild(record.card);
+    });
+
+    projectGrid.replaceChildren(fragment);
+
+    if (viewMoreButton) {
+        const hasMore = visibleRecords.length < filteredRecords.length;
+
+        viewMoreButton.hidden = !hasMore;
+
+        if (hasMore) {
+            const remaining = filteredRecords.length - visibleRecords.length;
+
+            viewMoreButton.innerHTML =
+                `View more work <span aria-hidden="true">↓</span>` +
+                `<span class="work-more-count">(${remaining} remaining)</span>`;
+        }
+    }
+
+    const workTotal = $("#workTotal");
+
+    if (workTotal) {
+        if (filteredRecords.length === 0) {
+            workTotal.textContent = "No projects";
+        } else if (visibleRecords.length < filteredRecords.length) {
+            workTotal.textContent =
+                `Showing ${pad(visibleRecords.length)} of ${pad(filteredRecords.length)} projects`;
+        } else {
+            workTotal.textContent =
+                activePortfolioFilter === "all"
+                    ? `${pad(filteredRecords.length)} projects`
+                    : `${pad(filteredRecords.length)} / ${pad(portfolioProjects.length)} projects`;
+        }
+    }
+
+    if (scrollRevealObserver) {
+        $$(".project-card", projectGrid).forEach(card => {
+            card.classList.add("scroll-reveal");
+            scrollRevealObserver.observe(card);
+        });
+    }
+}
+
+function showMorePortfolioCards() {
+    const filteredRecords = getFilteredPortfolioRecords();
+
+    if (visiblePortfolioCount >= filteredRecords.length) return;
+
+    visiblePortfolioCount = Math.min(
+        visiblePortfolioCount + PORTFOLIO_PAGE_SIZE,
+        filteredRecords.length
+    );
+
+    renderPortfolioCards();
+}
+
+
+/* ============================================================
+   BUILD PORTFOLIO + COMPLETE DRAWER ARCHIVE
+============================================================ */
 
 function buildPortfolio() {
     if (!projectGrid) {
@@ -1048,6 +1172,7 @@ function buildPortfolio() {
     }
 
     projectGrid.innerHTML = "";
+    portfolioCardRecords = [];
 
     if (drawerList) {
         drawerList.innerHTML = "";
@@ -1056,10 +1181,16 @@ function buildPortfolio() {
     portfolioProjects.forEach((project, number) => {
         const index = projects.indexOf(project);
 
-        projectGrid.appendChild(
-            createCard(project, index, number + 1)
-        );
+        const card = createCard(project, index, number + 1);
 
+        portfolioCardRecords.push({
+            project,
+            index,
+            group: projectGroup(project),
+            card
+        });
+
+        // The drawer always contains every project.
         if (drawerList) {
             const item = document.createElement("button");
 
@@ -1083,13 +1214,14 @@ function buildPortfolio() {
 
     const count = `${pad(portfolioProjects.length)} projects`;
 
-    const workTotal = $("#workTotal");
     const navCount = $("#navCount");
     const drawerProjectCount = $("#drawerProjectCount");
 
-    if (workTotal) workTotal.textContent = count;
     if (navCount) navCount.textContent = pad(portfolioProjects.length);
-    if (drawerProjectCount) drawerProjectCount.textContent = pad(portfolioProjects.length);
+
+    if (drawerProjectCount) {
+        drawerProjectCount.textContent = pad(portfolioProjects.length);
+    }
 
     const groupCounts = {
         Film: 0,
@@ -1116,7 +1248,21 @@ function buildPortfolio() {
             countElement.textContent = pad(total);
         }
     });
+
+    activePortfolioFilter = "all";
+    visiblePortfolioCount = PORTFOLIO_PAGE_SIZE;
+
+    renderPortfolioCards();
+
+    if (viewMoreButton) {
+        viewMoreButton.addEventListener("click", showMorePortfolioCards);
+    }
 }
+
+
+/* ============================================================
+   SCROLL REVEALS
+============================================================ */
 
 function initializeScrollReveals() {
     if (
@@ -1135,20 +1281,51 @@ function initializeScrollReveals() {
 
     elements.forEach((element, index) => {
         element.classList.add("scroll-reveal");
+
         if (element.matches(".project-card")) {
-            element.style.setProperty("--reveal-delay", `${(index % 4) * 45}ms`);
+            element.style.setProperty(
+                "--reveal-delay",
+                `${(index % 4) * 45}ms`
+            );
         }
     });
 
-    const observer = new IntersectionObserver(entries => {
+    scrollRevealObserver = new IntersectionObserver(entries => {
         entries.forEach(entry => {
             if (!entry.isIntersecting) return;
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-        });
-    }, { threshold: 0.12, rootMargin: "0px 0px -4% 0px" });
 
-    elements.forEach(element => observer.observe(element));
+            entry.target.classList.add("is-visible");
+            scrollRevealObserver.unobserve(entry.target);
+        });
+    }, {
+        threshold: 0.12,
+        rootMargin: "0px 0px -4% 0px"
+    });
+
+    elements.forEach(element => {
+        scrollRevealObserver.observe(element);
+    });
+}
+
+
+/* ============================================================
+   CATEGORY FILTERS
+============================================================ */
+
+function applyFilter(filter) {
+    activePortfolioFilter = filter;
+    visiblePortfolioCount = PORTFOLIO_PAGE_SIZE;
+
+    // Filtering applies to the complete archive, not only
+    // the cards currently visible on the page.
+    renderPortfolioCards();
+
+    $$(".filter-option", $("#categoryBrowser")).forEach(button => {
+        const active = button.dataset.filter === filter;
+
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", String(active));
+    });
 }
 
 

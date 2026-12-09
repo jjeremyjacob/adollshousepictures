@@ -1,4 +1,3 @@
-
 /* ============================================================
    A DOLL'S HOUSE PICTURES
    MASTER STYLESHEET
@@ -11,20 +10,20 @@
 ============================================================ */
 
 :root {
-  --bg: #292900;
+  --bg: #171f14;
   --panel: #191918;
   --panel-raised: #222220;
 
   --ink: #eeeae2;
-  --paper: #e8e4dc;
+  --paper: #eeeae2;
   --muted: #96938a;
 
   --logo: #5e5f5f;
   --logo-light: #37aeac;
-  --accent: #f25333;
+  --accent: #ed674c;
   --accent-soft: #e9a872;
 
-  --line: rgba(247, 224, 177, 0.17);
+  --line: rgba(238, 234, 226, .13);
   --line-strong: rgba(238, 234, 226, .32);
   --soft: rgba(238, 234, 226, .055);
 
@@ -940,16 +939,17 @@ img {
 
 .intro-band {
   position: relative;
+  min-height: 440px;
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
   gap: 30px;
-  padding: clamp(100px, 14vw, 190px) var(--gutter);
+  padding: clamp(115px, 15vw, 205px) var(--gutter);
   border-bottom: 1px solid var(--line);
 }
 
 .intro-band::before {
-  content: " ";
+  content: "";
   position: absolute;
   top: 0;
   left: var(--gutter);
@@ -1097,7 +1097,8 @@ img {
 .project-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 48px 18px;
+  gap: clamp(42px, 5vw, 68px) 18px;
+  align-items: start;
 }
 
 .project-card {
@@ -1265,6 +1266,64 @@ img {
   content: "—";
   margin-right: 7px;
   color: var(--logo-light);
+}
+
+/* View more pagination */
+
+.work-more-wrap {
+  display: flex;
+  justify-content: center;
+  padding-top: clamp(45px, 6vw, 75px);
+}
+
+.work-more-button {
+  min-height: 48px;
+  padding: 0 25px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+  font: 9px var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    color .25s ease,
+    border-color .25s ease,
+    background .25s ease,
+    transform .25s ease;
+}
+
+.work-more-button span {
+  color: var(--logo-light);
+  font-size: 15px;
+  transition: transform .25s ease;
+}
+
+.work-more-button:hover {
+  border-color: var(--accent);
+  background: rgba(237, 103, 76, .06);
+  color: var(--accent);
+}
+
+.work-more-button:hover span {
+  transform: translateY(3px);
+}
+
+.work-more-button:active {
+  transform: translateY(1px);
+}
+
+.work-more-button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+.work-more-button[hidden] {
+  display: none !important;
 }
 
 
@@ -2656,11 +2715,13 @@ body.detail-open .topbar.nav-hidden {
   /* Intro */
 
   .intro-band {
+    min-height: 400px;
     flex-direction: column;
+    justify-content: flex-end;
     align-items: flex-start;
-    gap: 24px;
-    padding-top: 95px;
-    padding-bottom: 95px;
+    gap: 30px;
+    padding-top: 125px;
+    padding-bottom: 65px;
   }
 
   .intro-band p {
@@ -2720,8 +2781,10 @@ body.detail-open .topbar.nav-hidden {
   /* Grid */
 
   .project-grid {
+    display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px 10px;
+    gap: 38px 12px;
+    align-items: start;
   }
 
   .card-media {
@@ -2762,6 +2825,15 @@ body.detail-open .topbar.nav-hidden {
     width: 29px;
     height: 29px;
     font-size: 11px;
+  }
+
+  .work-more-wrap {
+    padding-top: 42px;
+  }
+
+  .work-more-button {
+    width: 100%;
+    max-width: 280px;
   }
 
   /* Studio note */
