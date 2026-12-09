@@ -67,46 +67,7 @@
      NAVIGATION LINK RENDERING
   ========================================================== */
 
-  const renderActionButton = (link, mobile = false) => {
-    if (link.action === "contact") {
-      return mobile
-        ? `
-          <button class="site-nav-mobile-contact" type="button">
-            ${escapeHTML(link.label)}
-            <span>↗</span>
-          </button>
-        `
-        : `
-          <button class="site-nav-contact-trigger" type="button">
-            ${escapeHTML(link.label)}
-            <span class="site-nav-contact-arrow">↗</span>
-          </button>
-        `;
-    }
-
-    if (link.action === "about") {
-      return mobile
-        ? `
-          <button class="site-nav-mobile-about" type="button">
-            ${escapeHTML(link.label)}
-            <span>↗</span>
-          </button>
-        `
-        : `
-          <button class="site-nav-about-trigger" type="button">
-            ${escapeHTML(link.label)}
-            <span class="site-nav-about-arrow">↗</span>
-          </button>
-        `;
-    }
-
-    return "";
-  };
-
-
   const renderLink = link => {
-    if (link.action) return renderActionButton(link);
-
     return `
       <a
         href="${escapeHTML(link.url)}"
@@ -218,8 +179,6 @@
       `;
     }
 
-    if (link.action) return renderActionButton(link, true);
-
     return `
       <a
         href="${escapeHTML(link.url)}"
@@ -232,93 +191,6 @@
 
 
   /* ==========================================================
-     VIMEO URL
-  ========================================================== */
-
-  const createVideoUrl = video => {
-    if (!video?.id) return "";
-
-    const params = new URLSearchParams({
-      ...(video.hash ? { h: video.hash } : {}),
-      background: "1",
-      autoplay: "1",
-      loop: "1",
-      muted: "1",
-      autopause: "0",
-      controls: "0",
-      title: "0",
-      byline: "0",
-      portrait: "0",
-      transparent: "0",
-      playsinline: "1"
-    });
-
-    return `https://player.vimeo.com/video/${encodeURIComponent(video.id)}?${params}`;
-  };
-
-
-  /* ==========================================================
-     ABOUT SECTION RENDERING
-  ========================================================== */
-
-  const renderAboutSection = (section, index) => {
-    const number = section.number || String(index + 1).padStart(2, "0");
-
-    return `
-      <section class="site-about-section">
-
-        <div class="site-about-section-heading">
-          <span>${escapeHTML(number)}</span>
-          <span>${escapeHTML(section.label || "")}</span>
-        </div>
-
-        <div class="site-about-section-copy">
-
-          ${section.headline ? `
-            <h3 class="site-about-section-title">
-              ${escapeHTML(section.headline)}
-            </h3>
-          ` : ""}
-
-          ${section.paragraph ? `
-            <p>${escapeHTML(section.paragraph)}</p>
-          ` : ""}
-
-        </div>
-
-      </section>
-    `;
-  };
-
-
-  const renderAboutSections = about => {
-    if (Array.isArray(about.sections) && about.sections.length) {
-      return about.sections
-        .map(renderAboutSection)
-        .join("");
-    }
-
-    return `
-      <section class="site-about-section">
-        <div class="site-about-section-heading">
-          <span>01</span>
-          <span>WHO WE ARE</span>
-        </div>
-        <div class="site-about-section-copy">
-          <p>
-            A Doll’s House Pictures is an independent creative studio
-            founded by Jeremy Jacob, working across film, motion,
-            photography, and design. The studio creates image-driven
-            work shaped by storytelling, atmosphere, and a considered
-            visual language.
-          </p>
-        </div>
-      </section>
-    `;
-  };
-
-
-  /* ==========================================================
      NAVIGATION HTML
   ========================================================== */
 
@@ -326,12 +198,6 @@
     const brand = config.brand || {};
     const links = config.links || [];
     const footer = config.footer || {};
-    const about = config.about || {};
-    const contact = config.contact || {};
-
-    const aboutVideoSrc = createVideoUrl(about.video);
-    const contactVideoSrc = createVideoUrl(contact.video);
-
     /* Resolve logo from the site root */
 
     const logoSrc = brand.logo
@@ -340,9 +206,6 @@
           siteRoot
         ).href
       : "";
-
-    const marqueeItems =
-      about.marquee || ["FILM", "PHOTOGRAPHY", "MOTION", "DESIGN"];
 
     mount.innerHTML = `
       <header class="site-nav-header">
@@ -420,189 +283,10 @@
 
       </aside>
 
-      <!-- ABOUT LIGHTBOX -->
 
-      <div class="site-about-lightbox" aria-hidden="true">
-
-        <section
-          class="site-about-panel"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="site-about-title"
-          tabindex="-1">
-
-          <button
-            class="site-about-close"
-            type="button"
-            aria-label="Close About window">×</button>
-
-          <div class="site-about-content">
-
-            <div class="site-about-category">
-              ${escapeHTML(about.category || "THE STUDIO")}
-            </div>
-
-            <div class="site-about-hero">
-
-              <div class="site-about-media">
-                ${aboutVideoSrc ? `
-                  <iframe
-                    src="${escapeHTML(aboutVideoSrc)}"
-                    allow="autoplay; fullscreen; picture-in-picture"
-                    title="${escapeHTML(about.video.title || "A Doll's House Pictures — Studio")}"
-                    loading="eager">
-                  </iframe>
-                ` : ""}
-              </div>
-
-              <div class="site-about-headline">
-
-                <h2 id="site-about-title" class="site-about-title">
-                  ${escapeHTML(about.headline || "We develop ideas. Shape identities. Craft stories.")}
-                </h2>
-
-              </div>
-
-            </div>
-
-            <div
-              class="site-about-marquee"
-              aria-label="Film, Photography, Motion, Design">
-
-              ${marqueeItems.map(item => `
-                <span>${escapeHTML(item)}</span>
-              `).join("")}
-
-            </div>
-
-            <div class="site-about-copy">
-
-              <div class="site-about-sections">
-                ${renderAboutSections(about)}
-              </div>
-
-              <div class="site-about-links">
-
-                <a
-                  href="${escapeHTML(about.instagramUrl || "https://www.instagram.com/adollshousepictures/")}"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  ${escapeHTML(about.instagram || "@adollshousepictures")}
-                  <span>↗</span>
-                </a>
-
-                <a
-                  href="${escapeHTML(about.emailUrl || "mailto:adollshousepictures@gmail.com")}">
-                  ${escapeHTML(about.email || "adollshousepictures@gmail.com")}
-                  <span>↗</span>
-                </a>
-
-              </div>
-
-            </div>
-
-          </div>
-
-          <div class="site-about-footer">
-            <span>${escapeHTML(about.footerLeft || "A Doll's House Pictures")}</span>
-            <span>${escapeHTML(about.footerRight || "New York / Hudson Valley")}</span>
-          </div>
-
-        </section>
-
-      </div>
-
-      <!-- CONTACT LIGHTBOX -->
-
-      <div class="site-contact-lightbox" aria-hidden="true">
-
-        <div
-          class="site-contact-panel"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="site-contact-title"
-          tabindex="-1">
-
-          <button
-            class="site-contact-close"
-            type="button"
-            aria-label="Close contact window">×</button>
-
-          <div class="site-contact-content">
-
-            <div class="site-contact-media">
-              ${contactVideoSrc ? `
-                <iframe
-                  src="${escapeHTML(contactVideoSrc)}"
-                  allow="autoplay; fullscreen; picture-in-picture"
-                  title="${escapeHTML(contact.video.title || "A Doll's House Pictures — Studio")}"
-                  loading="eager">
-                </iframe>
-              ` : ""}
-            </div>
-
-            <div class="site-contact-copy">
-
-              <div class="site-contact-category">
-                ${escapeHTML(contact.category || "CONTACT")}
-              </div>
-
-              <h2 id="site-contact-title" class="site-contact-title">
-                ${escapeHTML(contact.headline || "Let's talk.").replace(/\.$/, "")}<span>.</span>
-              </h2>
-
-              <div class="site-contact-description">
-                ${escapeHTML(contact.description || "Have a project in mind, or simply want to start a conversation? We'd like to hear from you.")}
-              </div>
-
-              <div class="site-contact-links">
-
-                <a
-                  class="site-contact-email"
-                  href="${escapeHTML(contact.emailUrl || "mailto:adollshousepictures@gmail.com")}">
-                  ${escapeHTML(contact.email || "adollshousepictures@gmail.com")}
-                  <span>↗</span>
-                </a>
-
-                <a
-                  class="site-contact-instagram"
-                  href="${escapeHTML(contact.instagramUrl || "https://www.instagram.com/adollshousepictures/")}"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  ${escapeHTML(contact.instagram || "@adollshousepictures")}
-                  <span>↗</span>
-                </a>
-
-              </div>
-
-              <div class="site-contact-details">
-                ${(contact.details || [
-                  { label: "BASED IN", value: "Hudson Valley, New York" },
-                  { label: "WORKING ACROSS", value: "Film, Photography, Motion & Design" }
-                ]).map(item => `
-                  <div>
-                    <span>${escapeHTML(item.label)}</span>
-                    <strong>${escapeHTML(item.value)}</strong>
-                  </div>
-                `).join("")}
-              </div>
-
-            </div>
-
-          </div>
-
-          <div class="site-contact-footer">
-            <span>${escapeHTML(contact.footerLeft || "A Doll's House Pictures")}</span>
-            <span>${escapeHTML(contact.footerRight || "New York / Hudson Valley")}</span>
-          </div>
-
-        </div>
-
-      </div>
     `;
 
     initialize();
-    requestAnimationFrame(syncLightboxNavigation);
   };
 
 
@@ -616,16 +300,6 @@
     const drawer = mount.querySelector(".site-nav-drawer");
     const backdrop = mount.querySelector(".site-nav-backdrop");
     const drawerClose = mount.querySelector(".site-nav-close");
-
-    const aboutLightbox = mount.querySelector(".site-about-lightbox");
-    const aboutPanel = mount.querySelector(".site-about-panel");
-    const aboutClose = mount.querySelector(".site-about-close");
-
-    const contactLightbox = mount.querySelector(".site-contact-lightbox");
-    const contactPanel = mount.querySelector(".site-contact-panel");
-    const contactClose = mount.querySelector(".site-contact-close");
-
-    let previousFocus = null;
 
 
     /* ==========================================================
@@ -762,110 +436,6 @@
 
 
     /* ==========================================================
-       SHARED LIGHTBOX HELPERS
-    ========================================================== */
-
-    const rememberFocus = () => {
-      previousFocus = document.activeElement;
-    };
-
-    const restoreFocus = () => {
-      if (previousFocus && typeof previousFocus.focus === "function") {
-        previousFocus.focus();
-      }
-
-      previousFocus = null;
-    };
-
-    const trapFocus = (event, panel) => {
-      if (event.key !== "Tab") return;
-
-      const focusable = panel.querySelectorAll(
-        'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
-      );
-
-      if (!focusable.length) {
-        event.preventDefault();
-        panel.focus();
-        return;
-      }
-
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first.focus();
-      }
-    };
-
-
-    /* ==========================================================
-       ABOUT LIGHTBOX
-    ========================================================== */
-
-    const closeAbout = (shouldRestoreFocus = true) => {
-      if (!aboutLightbox.classList.contains("is-open")) return;
-
-      aboutLightbox.classList.remove("is-open");
-      aboutLightbox.setAttribute("aria-hidden", "true");
-
-      document.body.classList.remove("site-about-open");
-
-      if (shouldRestoreFocus) restoreFocus();
-    };
-
-    const openAbout = () => {
-      rememberFocus();
-
-      closeDrawer();
-      closeDropdowns();
-      closeContact(false);
-
-      aboutLightbox.classList.add("is-open");
-      aboutLightbox.setAttribute("aria-hidden", "false");
-
-      document.body.classList.add("site-about-open");
-
-      requestAnimationFrame(() => aboutClose.focus());
-    };
-
-
-    /* ==========================================================
-       CONTACT LIGHTBOX
-    ========================================================== */
-
-    const closeContact = (shouldRestoreFocus = true) => {
-      if (!contactLightbox.classList.contains("is-open")) return;
-
-      contactLightbox.classList.remove("is-open");
-      contactLightbox.setAttribute("aria-hidden", "true");
-
-      document.body.classList.remove("site-contact-open");
-
-      if (shouldRestoreFocus) restoreFocus();
-    };
-
-    const openContact = () => {
-      rememberFocus();
-
-      closeDrawer();
-      closeDropdowns();
-      closeAbout(false);
-
-      contactLightbox.classList.add("is-open");
-      contactLightbox.setAttribute("aria-hidden", "false");
-
-      document.body.classList.add("site-contact-open");
-
-      requestAnimationFrame(() => contactClose.focus());
-    };
-
-
-    /* ==========================================================
        DROPDOWN BUTTONS — HOVER / CLICK / KEYBOARD
     ========================================================== */
 
@@ -913,32 +483,6 @@
 
 
     /* ==========================================================
-       CONTACT BUTTONS
-    ========================================================== */
-
-    mount.querySelectorAll(
-      ".site-nav-contact-trigger, .site-nav-mobile-contact"
-    ).forEach(button => {
-      button.addEventListener("click", openContact);
-    });
-
-
-    /* ==========================================================
-       ABOUT BUTTONS
-    ========================================================== */
-
-    mount.querySelectorAll(
-      ".site-nav-about-trigger, .site-nav-mobile-about"
-    ).forEach(button => {
-      button.addEventListener("click", openAbout);
-    });
-
-    document
-      .getElementById("studioAboutButton")
-      ?.addEventListener("click", openAbout);
-
-
-    /* ==========================================================
        GENERAL BUTTONS
     ========================================================== */
 
@@ -946,25 +490,6 @@
     drawerClose.addEventListener("click", closeDrawer);
     backdrop.addEventListener("click", closeDrawer);
 
-    aboutClose.addEventListener("click", () => closeAbout());
-    contactClose.addEventListener("click", () => closeContact());
-
-
-    /* ==========================================================
-       LIGHTBOX BACKDROPS
-    ========================================================== */
-
-    aboutLightbox.addEventListener("click", event => {
-      if (event.target === aboutLightbox) {
-        closeAbout();
-      }
-    });
-
-    contactLightbox.addEventListener("click", event => {
-      if (event.target === contactLightbox) {
-        closeContact();
-      }
-    });
 
 
     /* ==========================================================
@@ -987,59 +512,8 @@
     });
 
 
-    /* ==========================================================
-       KEYBOARD ACCESSIBILITY
-    ========================================================== */
-
-    document.addEventListener("keydown", event => {
-
-      if (aboutLightbox.classList.contains("is-open")) {
-        if (event.key === "Escape") {
-          closeAbout();
-          return;
-        }
-
-        trapFocus(event, aboutPanel);
-        return;
-      }
-
-      if (contactLightbox.classList.contains("is-open")) {
-        if (event.key === "Escape") {
-          closeContact();
-          return;
-        }
-
-        trapFocus(event, contactPanel);
-        return;
-      }
-
-      if (event.key === "Escape") {
-        closeDropdowns();
-        closeDrawer();
-      }
-
-    });
 
   };
-
-
-  /* ==========================================================
-     LIGHTBOX NAVIGATION HEIGHT SYNCHRONIZATION
-  ========================================================== */
-
-  function syncLightboxNavigation() {
-    const siteNavigation = document.querySelector("#site-navigation");
-    const header = siteNavigation?.querySelector(".site-nav-header");
-
-    if (!header) return;
-
-    const height = header.getBoundingClientRect().height;
-
-    document.documentElement.style.setProperty(
-      "--actual-site-nav-height",
-      `${height}px`
-    );
-  }
 
 
   /* ==========================================================
@@ -1066,22 +540,5 @@
     });
 
 
-  /* ==========================================================
-     RESIZE / LOAD / DOM OBSERVER
-  ========================================================== */
-
-  window.addEventListener("resize", syncLightboxNavigation);
-  window.addEventListener("load", syncLightboxNavigation);
-
-  const navigationObserver = new MutationObserver(() => {
-    requestAnimationFrame(syncLightboxNavigation);
-  });
-
-  navigationObserver.observe(mount, {
-    childList: true,
-    subtree: true
-  });
-
-  requestAnimationFrame(syncLightboxNavigation);
 
 })();
