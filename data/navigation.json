@@ -10,7 +10,11 @@
     {
       "label": "Projects",
       "children": [
+        
         {
+          "label": "Dance and Stuff",
+          "url": "/danceandstuff.html"
+        },{
           "label": "Fisher Center at Bard",
           "url": "/fishercenter.html"
         },
