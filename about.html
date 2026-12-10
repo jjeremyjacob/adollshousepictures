@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
 <title>About — A Doll's House Pictures</title>
-<meta name="description" content="A Doll's House Pictures is an independent creative studio founded by Jeremy Jacob, working across film, photography, motion, and design.">
+<meta name="description" content="A Doll's House Pictures is an independent creative studio founded by Jeremy Jacob, working across film, photography, motion, creative direction, and design.">
 <meta name="theme-color" content="#10100f">
 
 <link rel="icon" href="images/adhp.webp">
@@ -15,9 +15,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+<!-- PRELOAD LOCAL HERO IMAGE -->
+<link rel="preload" as="image" href="images/broll_1.jpg" fetchpriority="high">
+
 <link rel="stylesheet" href="css/navigation.css">
 
 <style>
+
 /* =========================================================
    01 — DESIGN SYSTEM
 ========================================================= */
@@ -65,6 +69,12 @@ img {
   max-width: 100%;
 }
 
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+
 /* =========================================================
    02 — SHARED NAVIGATION
 ========================================================= */
@@ -74,6 +84,7 @@ img {
   z-index: 1000;
   width: 100%;
 }
+
 
 /* =========================================================
    03 — INTRODUCTION / VIDEO BACKGROUND
@@ -85,28 +96,43 @@ img {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+
   min-height: clamp(590px, 78vh, 900px);
-  padding: clamp(55px, 7vw, 95px) var(--gutter) 45px;
+
+  padding:
+    clamp(55px, 7vw, 95px)
+    var(--gutter)
+    45px;
+
   overflow: hidden;
   background: #171615;
 }
+
+/* Local image displays immediately while Vimeo loads */
 
 .intro-video {
   position: absolute;
   z-index: -3;
   inset: 0;
   overflow: hidden;
-  background: #171615;
+
+  background:
+    #171615
+    url("images/broll_1.jpg")
+    center center / cover no-repeat;
 }
 
 .intro-video iframe {
   position: absolute;
   top: 50%;
   left: 50%;
+
   width: 100%;
   height: 100%;
+
   min-width: 177.78vh;
   min-height: 56.25vw;
+
   transform: translate(-50%, -50%);
   border: 0;
   pointer-events: none;
@@ -116,28 +142,31 @@ img {
   position: absolute;
   z-index: -2;
   inset: 0;
+
   background:
     linear-gradient(
       90deg,
-      rgba(12,11,11,.46) 0%,
-      rgba(12,11,11,.28) 45%,
+      rgba(12,11,11,.48) 0%,
+      rgba(12,11,11,.26) 45%,
       rgba(12,11,11,.58) 100%
     ),
     linear-gradient(
       0deg,
-      rgba(12,11,11,.08) 0%,
-      rgba(12,11,11,.12) 45%,
-      rgba(12,11,11,.12) 100%
+      rgba(12,11,11,.28) 0%,
+      rgba(12,11,11,.08) 55%,
+      rgba(12,11,11,.25) 100%
     );
 }
 
 .intro-topline {
   position: relative;
   z-index: 1;
+
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 24px;
+
   padding-bottom: 18px;
   border-bottom: 1px solid rgba(238,234,226,.35);
 }
@@ -162,6 +191,7 @@ img {
 .intro-location {
   color: rgba(238,234,226,.65);
   text-align: right;
+
   font-family: var(--mono);
   font-size: 9px;
   line-height: 1.6;
@@ -172,22 +202,30 @@ img {
 .intro-main {
   position: relative;
   z-index: 1;
+
   display: grid;
   grid-template-columns: minmax(0, 1.5fr) minmax(230px, .7fr);
+
   gap: clamp(30px, 6vw, 90px);
   align-items: end;
-  padding: clamp(65px, 9vw, 125px) 0 clamp(65px, 9vw, 120px);
+
+  padding:
+    clamp(65px, 9vw, 125px)
+    0
+    clamp(65px, 9vw, 120px);
 }
 
 .intro h1 {
   max-width: 1100px;
   margin: 0;
+
   color: var(--paper);
   font-family: var(--serif);
   font-size: clamp(76px, 12.4vw, 190px);
   font-weight: 400;
   line-height: .76;
   letter-spacing: -.065em;
+
   text-shadow: 0 2px 30px rgba(0,0,0,.12);
 }
 
@@ -202,9 +240,12 @@ img {
 .intro-description {
   max-width: 390px;
   margin: 0 0 5px;
+
   color: rgba(238,234,226,.88);
+
   font-size: clamp(13px, 1.1vw, 15px);
   line-height: 1.9;
+
   text-shadow: 0 1px 15px rgba(0,0,0,.3);
 }
 
@@ -216,16 +257,19 @@ img {
 .intro-bottomline {
   position: relative;
   z-index: 1;
+
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
+
   padding-top: 17px;
   border-top: 1px solid rgba(238,234,226,.35);
 }
 
 .intro-bottomline span {
   color: rgba(238,234,226,.72);
+
   font-family: var(--mono);
   font-size: 9px;
   letter-spacing: .08em;
@@ -244,6 +288,7 @@ img {
   font-size: 15px;
 }
 
+
 /* =========================================================
    04 — DISCIPLINES
 ========================================================= */
@@ -253,6 +298,7 @@ img {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 14px 25px;
+
   padding: 17px var(--gutter);
   border-bottom: 1px solid var(--line);
 }
@@ -262,8 +308,9 @@ img {
   font-size: 9px;
 }
 
+
 /* =========================================================
-   05 — STUDIO INFORMATION
+   05 — THE PRACTICE
 ========================================================= */
 
 .studio-section {
@@ -275,6 +322,7 @@ img {
   grid-template-columns: 1fr 2fr;
   gap: 35px;
   align-items: start;
+
   padding-bottom: clamp(35px, 5vw, 60px);
   border-bottom: 1px solid var(--line);
 }
@@ -287,6 +335,7 @@ img {
 .section-heading h2 {
   max-width: 1000px;
   margin: 0;
+
   font-family: var(--serif);
   font-size: clamp(48px, 7.3vw, 100px);
   line-height: .9;
@@ -297,8 +346,9 @@ img {
 .studio-details {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+
   gap: clamp(25px, 4vw, 65px);
-  padding-top: 28px;
+  padding-top: 35px;
 }
 
 .detail {
@@ -307,7 +357,9 @@ img {
 
 .detail h3 {
   margin: 0 0 15px;
+
   color: var(--muted);
+
   font-family: var(--mono);
   font-size: 10px;
   font-weight: 400;
@@ -318,14 +370,15 @@ img {
 .detail p {
   max-width: 430px;
   margin: 0;
+
   color: #c8c3ba;
   font-size: 12px;
   line-height: 1.95;
 }
 
+
 /* =========================================================
    06 — CLIENT MARQUEE
-   Contained within the page's horizontal margins.
 ========================================================= */
 
 .clients-section {
@@ -338,7 +391,9 @@ img {
   justify-content: space-between;
   align-items: center;
   gap: 20px;
+
   padding: 16px 0;
+
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -361,6 +416,7 @@ img {
 .client-list-track {
   display: flex;
   width: max-content;
+
   animation: client-marquee 98s linear infinite;
   will-change: transform;
 }
@@ -373,9 +429,12 @@ img {
   display: flex;
   align-items: center;
   flex: 0 0 auto;
+
   gap: clamp(25px, 4vw, 55px);
+
   margin: 0;
   padding: 0 clamp(25px, 4vw, 55px) 0 0;
+
   list-style: none;
   white-space: nowrap;
 }
@@ -384,23 +443,25 @@ img {
   display: flex;
   align-items: center;
   gap: clamp(18px, 3vw, 35px);
+
   color: var(--paper);
+
   font-family: var(--serif);
   font-size: clamp(19px, 3.1vw, 41px);
   font-weight: 400;
   line-height: 1;
   letter-spacing: -.045em;
+
   white-space: nowrap;
 }
 
 .client-list-items li::after {
   content: "/";
   color: var(--accent);
+
   font-family: var(--sans);
   font-size: clamp(12px, 1.5vw, 17px);
 }
-
-/* The duplicated lists create a seamless leftward loop. */
 
 @keyframes client-marquee {
   from {
@@ -411,6 +472,7 @@ img {
     transform: translateX(-50%);
   }
 }
+
 
 /* =========================================================
    07 — FOUNDER
@@ -425,7 +487,9 @@ img {
   justify-content: space-between;
   align-items: center;
   gap: 20px;
+
   padding: 16px 0;
+
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -436,6 +500,7 @@ img {
 
 .founder-location {
   color: var(--soft);
+
   font-family: var(--mono);
   font-size: 9px;
   letter-spacing: .06em;
@@ -445,8 +510,10 @@ img {
 .founder-layout {
   display: grid;
   grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+
   gap: clamp(35px, 7vw, 100px);
   align-items: start;
+
   padding-top: clamp(30px, 4vw, 55px);
 }
 
@@ -458,8 +525,10 @@ img {
 .founder-image {
   width: 100%;
   aspect-ratio: 4 / 5;
+
   object-fit: cover;
   object-position: center 35%;
+
   background: var(--panel);
   filter: saturate(.82);
 }
@@ -468,17 +537,20 @@ img {
   display: flex;
   justify-content: space-between;
   gap: 15px;
+
   padding-top: 12px;
   color: var(--soft);
   font-size: 9px;
 }
 
 .founder-copy {
+  min-width: 0;
   padding-top: clamp(0px, 2vw, 25px);
 }
 
 .founder-copy h2 {
   margin: 0 0 clamp(25px, 4vw, 45px);
+
   font-family: var(--serif);
   font-size: clamp(58px, 8vw, 110px);
   line-height: .82;
@@ -488,19 +560,27 @@ img {
 
 .founder-copy p {
   max-width: 590px;
-  margin: 0 0 17px;
+  margin: 0 0 19px;
+
   color: #c8c3ba;
   font-size: 13px;
   line-height: 1.95;
+}
+
+.founder-copy p:last-of-type {
+  margin-bottom: 0;
 }
 
 .founder-contact {
   display: flex;
   flex-wrap: wrap;
   gap: 12px 28px;
-  padding-top: 18px;
-  margin-top: 28px;
+
+  padding-top: 19px;
+  margin-top: 30px;
+
   border-top: 1px solid var(--line);
+
   font-family: var(--mono);
   font-size: 10px;
   letter-spacing: .07em;
@@ -516,6 +596,7 @@ img {
   color: var(--accent);
 }
 
+
 /* =========================================================
    08 — FOOTER
 ========================================================= */
@@ -525,9 +606,13 @@ img {
   justify-content: space-between;
   align-items: center;
   gap: 20px;
+
   padding: 20px var(--gutter) 25px;
+
   border-top: 1px solid var(--line);
+
   color: var(--soft);
+
   font-family: var(--mono);
   font-size: 9px;
   letter-spacing: .08em;
@@ -542,6 +627,7 @@ img {
   color: var(--paper);
 }
 
+
 /* =========================================================
    09 — REVEAL ANIMATION
 ========================================================= */
@@ -549,6 +635,7 @@ img {
 .reveal {
   opacity: 0;
   transform: translateY(16px);
+
   transition:
     opacity .7s ease,
     transform .7s cubic-bezier(.2,.7,.2,1);
@@ -558,6 +645,7 @@ img {
   opacity: 1;
   transform: translateY(0);
 }
+
 
 /* =========================================================
    10 — TABLET
@@ -607,7 +695,9 @@ img {
     grid-template-columns: .85fr 1.15fr;
     gap: 30px;
   }
+
 }
+
 
 /* =========================================================
    11 — MOBILE
@@ -695,6 +785,8 @@ img {
     font-size: 8px;
   }
 
+  /* Practice */
+
   .studio-section {
     padding-top: 75px;
     padding-bottom: 75px;
@@ -760,6 +852,8 @@ img {
     font-size: 22px;
   }
 
+  /* Founder */
+
   .founder-section {
     padding-bottom: 85px;
   }
@@ -779,7 +873,7 @@ img {
 
   .founder-layout {
     grid-template-columns: 1fr;
-    gap: 30px;
+    gap: 32px;
     padding-top: 25px;
   }
 
@@ -808,17 +902,23 @@ img {
   .founder-copy p {
     font-size: 12px;
     line-height: 1.9;
+    margin-bottom: 17px;
   }
 
   .founder-contact {
-    margin-top: 23px;
+    margin-top: 25px;
+    padding-top: 17px;
   }
+
+  /* Footer */
 
   .page-footer {
     align-items: flex-start;
     font-size: 8px;
   }
+
 }
+
 
 /* =========================================================
    12 — ACCESSIBILITY
@@ -839,9 +939,12 @@ img {
   .client-list-track {
     animation: none;
   }
+
 }
+
 </style>
 </head>
+
 
 <body>
 
@@ -853,24 +956,38 @@ img {
 
 <main>
 
-  <!-- INTRODUCTION / VIDEO BACKGROUND -->
+
+  <!-- =====================================================
+       INTRODUCTION
+  ====================================================== -->
 
   <section class="intro">
 
     <div class="intro-video" aria-hidden="true">
+
       <iframe
         src="https://player.vimeo.com/video/853944778?h=21e405ad8a&background=1&autoplay=1&loop=1&muted=1&controls=0&title=0&byline=0&portrait=0&playsinline=1"
         allow="autoplay; fullscreen; picture-in-picture"
         title="A Doll's House Pictures studio film">
       </iframe>
+
     </div>
 
     <div class="intro-overlay"></div>
 
     <div class="intro-topline">
-      <div class="eyebrow">The Studio · Independent Creative Practice</div>
-      <div class="intro-location">New York<br>Hudson Valley</div>
+
+      <div class="eyebrow">
+        The Studio · Independent Creative Practice
+      </div>
+
+      <div class="intro-location">
+        New York<br>
+        Hudson Valley
+      </div>
+
     </div>
+
 
     <div class="intro-main">
 
@@ -880,60 +997,108 @@ img {
       </h1>
 
       <p class="intro-description">
-        An independent creative studio founded by filmmaker and creative director Jeremy Jacob. Working across <em>film, photography, motion, and design</em>, we develop ideas, shape identities, and craft stories.
+        An independent creative studio working across
+        <em>film, photography, motion, and design</em>.
+        We develop ideas, build visual worlds, and produce
+        work at the intersection of art, culture, and commerce.
       </p>
 
     </div>
 
+
     <div class="intro-bottomline">
+
       <span>Independent Creative Studio</span>
-      <span class="intro-scroll">Scroll to explore</span>
+
+      <span class="intro-scroll">
+        Scroll to explore
+      </span>
+
     </div>
 
   </section>
 
 
-  <!-- DISCIPLINES -->
+  <!-- =====================================================
+       DISCIPLINES
+  ====================================================== -->
 
   <div class="disciplines" aria-label="Studio disciplines">
+
     <span class="discipline">Film</span>
     <span class="discipline">Photography</span>
     <span class="discipline">Motion</span>
     <span class="discipline">Creative Direction</span>
     <span class="discipline">Design</span>
+
   </div>
 
 
-  <!-- STUDIO INFORMATION -->
+  <!-- =====================================================
+       THE PRACTICE
+  ====================================================== -->
 
   <section class="studio-section reveal">
 
     <div class="section-heading">
-      <div class="section-index">01 / The Practice</div>
-      <h2>Ideas into images.<br>Images into meaning.</h2>
+
+      <div class="section-index">
+        01 / The Practice
+      </div>
+
+      <h2>
+        Ideas into images.<br>
+        Images into meaning.
+      </h2>
+
     </div>
+
 
     <div class="studio-details">
 
       <article class="detail">
+
         <h3>Who We Are</h3>
+
         <p>
-          A Doll's House Pictures is an independent creative studio founded by filmmaker and creative director Jeremy Jacob. We bring together image-making, storytelling, and design to create thoughtful work with a distinct point of view.
+          An independent creative studio founded by filmmaker
+          and creative director Jeremy Jacob. We bring together
+          artists, makers, and collaborators to develop work
+          with a distinct visual perspective, balancing
+          conceptual exploration with thoughtful execution.
         </p>
+
       </article>
 
+
       <article class="detail">
+
         <h3>What We Do</h3>
+
         <p>
-          We work with brands, artists, and cultural organizations across commercial, editorial, and artist-driven projects. Our practice moves between creative direction, production, campaigns, branded content, experimental film, photography, and design.
+          Creative direction, filmmaking, photography, motion,
+          design, and production. From original concepts and
+          visual identities to campaigns, editorial projects,
+          documentary work, and moving-image commissions,
+          we work across the creative process from development
+          through delivery.
         </p>
+
       </article>
 
+
       <article class="detail">
+
         <h3>Where We Work</h3>
+
         <p>
-          Based in the Hudson Valley and New York City, working everywhere. Our projects move across culture, fashion, performance, and commerce, bringing different disciplines and perspectives into conversation.
+          Working across contemporary art, dance, theater,
+          fashion, hospitality, and culture, we collaborate
+          with artists, institutions, independent organizations,
+          and commercial brands. Based in the Hudson Valley
+          and New York City, working everywhere.
         </p>
+
       </article>
 
     </div>
@@ -941,83 +1106,110 @@ img {
   </section>
 
 
-  <!-- HORIZONTAL CLIENT MARQUEE -->
+  <!-- =====================================================
+       SELECTED CLIENTS & COLLABORATORS
+  ====================================================== -->
 
-<section class="clients-section reveal">
+  <section class="clients-section reveal">
 
-  <div class="clients-top">
-    <span class="small-label">02 / Selected Clients &amp; Collaborators</span>
-    <span class="client-counter">Selected Work</span>
-  </div>
+    <div class="clients-top">
 
-  <div class="client-list-window" aria-label="Selected clients and collaborators">
+      <span class="small-label">
+        02 / Selected Clients &amp; Collaborators
+      </span>
 
-    <div class="client-list-track">
-
-      <!-- ORIGINAL CLIENT LIST -->
-      <ul class="client-list-items">
-        <li>Stissing House</li>
-        <li>Storm King Art Center</li>
-        <li>Nike</li>
-        <li>Bard College</li>
-        <li>J.Crew</li>
-        <li>Madewell</li>
-        <li>Gary Graham</li>
-        <li>Trisha Brown Dance Company</li>
-        <li>Dance and Stuff</li>
-        <li>Mops</li>
-        <li>Romber Works Custom Cabinetry</li>
-        <li>Munner Farm</li>
-        <li>Talbott &amp; Arding</li>
-        <li>ALL ARTS</li>
-        <li>Fisher Center at Bard</li>
-        <li>Van Cleef &amp; Arpels</li>
-        <li>Cole Haan</li>
-        <li>Kaatsbaan Cultural Park</li>
-        <li>Pam Tanowitz Dance</li>
-        <li>American Ballet Theatre</li>
-      </ul>
-
-      <!-- DUPLICATE FOR SEAMLESS LOOP -->
-      <ul class="client-list-items" aria-hidden="true">
-        <li>Stissing House</li>
-        <li>Storm King Art Center</li>
-        <li>Nike</li>
-        <li>Bard College</li>
-        <li>J.Crew</li>
-        <li>Madewell</li>
-        <li>Gary Graham</li>
-        <li>Trisha Brown Dance Company</li>
-        <li>Dance and Stuff</li>
-        <li>Mops</li>
-        <li>Romber Works Custom Cabinetry</li>
-        <li>Munner Farm</li>
-        <li>Talbott &amp; Arding</li>
-        <li>ALL ARTS</li>
-        <li>Fisher Center at Bard</li>
-        <li>Van Cleef &amp; Arpels</li>
-        <li>Cole Haan</li>
-        <li>Kaatsbaan Cultural Park</li>
-        <li>Pam Tanowitz Dance</li>
-        <li>American Ballet Theatre</li>
-      </ul>
+      <span class="client-counter">
+        Selected Work
+      </span>
 
     </div>
-  </div>
-
-</section>
 
 
-  <!-- FOUNDER -->
+    <div class="client-list-window"
+         aria-label="Selected clients and collaborators">
+
+      <div class="client-list-track">
+
+
+        <ul class="client-list-items">
+
+          <li>Stissing House</li>
+          <li>Storm King Art Center</li>
+          <li>Nike</li>
+          <li>Bard College</li>
+          <li>J.Crew</li>
+          <li>Madewell</li>
+          <li>Gary Graham</li>
+          <li>Trisha Brown Dance Company</li>
+          <li>Dance and Stuff</li>
+          <li>Mops</li>
+          <li>Romber Works Custom Cabinetry</li>
+          <li>Munner Farm</li>
+          <li>Talbott &amp; Arding</li>
+          <li>ALL ARTS</li>
+          <li>Fisher Center at Bard</li>
+          <li>Van Cleef &amp; Arpels</li>
+          <li>Cole Haan</li>
+          <li>Kaatsbaan Cultural Park</li>
+          <li>Pam Tanowitz Dance</li>
+          <li>American Ballet Theatre</li>
+
+        </ul>
+
+
+        <ul class="client-list-items" aria-hidden="true">
+
+          <li>Stissing House</li>
+          <li>Storm King Art Center</li>
+          <li>Nike</li>
+          <li>Bard College</li>
+          <li>J.Crew</li>
+          <li>Madewell</li>
+          <li>Gary Graham</li>
+          <li>Trisha Brown Dance Company</li>
+          <li>Dance and Stuff</li>
+          <li>Mops</li>
+          <li>Romber Works Custom Cabinetry</li>
+          <li>Munner Farm</li>
+          <li>Talbott &amp; Arding</li>
+          <li>ALL ARTS</li>
+          <li>Fisher Center at Bard</li>
+          <li>Van Cleef &amp; Arpels</li>
+          <li>Cole Haan</li>
+          <li>Kaatsbaan Cultural Park</li>
+          <li>Pam Tanowitz Dance</li>
+          <li>American Ballet Theatre</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       FOUNDER
+  ====================================================== -->
 
   <section class="founder-section reveal">
 
     <div class="founder-top">
-      <span class="small-label">03 / The Founder</span>
-      <span class="founder-location">Filmmaker · Creative Director</span>
+
+      <span class="small-label">
+        03 / The Founder
+      </span>
+
+      <span class="founder-location">
+        Filmmaker · Creative Director
+      </span>
+
     </div>
 
+
     <div class="founder-layout">
+
 
       <div class="founder-image-wrap">
 
@@ -1028,31 +1220,81 @@ img {
           loading="lazy">
 
         <div class="founder-caption">
+
           <span>Jeremy Jacob</span>
           <span>2026</span>
+
         </div>
 
       </div>
 
+
       <div class="founder-copy">
 
-        <h2>Jeremy<br>Jacob.</h2>
+        <h2>
+          Jeremy<br>
+          Jacob.
+        </h2>
+
 
         <p>
-          Jeremy Jacob is a filmmaker and creative director working across film, photography, motion, and design. His practice brings together visual storytelling, artistic collaboration, and a sustained interest in the ways images shape how we see the world.
+          Jeremy Jacob is a filmmaker, creative director, and
+          multidisciplinary artist working across film,
+          photography, motion, and design. Their practice spans
+          visual storytelling, moving-image production,
+          creative development, and visual identity, bringing
+          together distinct disciplines in the pursuit of a
+          cohesive and considered creative vision. Working
+          across contemporary art, performance, culture, and
+          commerce, they are interested in the relationship
+          between image and identity, the construction of
+          narrative, and the ways visual language shapes how
+          we understand the world around us.
         </p>
 
-        <p>
-          Through A Doll's House Pictures, he develops and produces work with artists, institutions, and brands, moving between commercial commissions and independent creative projects. His work is grounded in an interdisciplinary approach, where image-making, narrative, and visual identity inform one another.
-        </p>
 
         <p>
-          Based in the Hudson Valley and New York City, Jacob works across moving image, still photography, creative direction, and production.
+          Through <i>A Doll's House Pictures</i>, Jacob develops,
+          directs, and produces work in collaboration with
+          artists, performing arts organizations, cultural
+          institutions, and brands. Their experience encompasses
+          dance, theater, independent film, editorial, and
+          commercial production, with a particular investment
+          in the people, ideas, and creative communities that
+          shape contemporary culture. Moving between
+          commissioned assignments and independently conceived
+          projects, they approach each collaboration as an
+          opportunity to develop a distinct visual language
+          and meaningful relationship with its subject.
         </p>
+
+
+        <p>
+          Their work extends from initial concept and creative
+          development through direction, production, and
+          post-production, often bringing together filmmaking,
+          photography, choreography, sound, and graphic design.
+          Equally engaged with the conceptual and practical
+          dimensions of making, Jacob maintains a hands-on
+          approach to the creative process, working across
+          disciplines and scales to carry an idea from its
+          earliest stages through its final realization.
+        </p>
+
 
         <div class="founder-contact">
-          <a href="mailto:adollshousepictures@gmail.com">Email</a>
-          <a href="https://www.instagram.com/adollshousepictures/" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+          <a href="mailto:adollshousepictures@gmail.com">
+            Email
+          </a>
+
+          <a
+            href="https://www.instagram.com/adollshousepictures/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Instagram
+          </a>
+
         </div>
 
       </div>
@@ -1064,56 +1306,88 @@ img {
 </main>
 
 
-<!-- FOOTER -->
+<!-- =====================================================
+     FOOTER
+====================================================== -->
 
 <footer class="page-footer">
+
   <span>© A Doll's House Pictures</span>
-  <a href="index.html">Return to Projects ↗</a>
+
+  <a href="index.html">
+    Return to Projects ↗
+  </a>
+
 </footer>
 
 </div>
 
 
-<!-- SHARED NAVIGATION -->
+<!-- =====================================================
+     SHARED NAVIGATION
+====================================================== -->
 
 <script src="js/navigation.js"></script>
 
 
-<!-- PAGE INTERACTIONS -->
+<!-- =====================================================
+     PAGE INTERACTIONS
+====================================================== -->
 
 <script>
+
 document.addEventListener("DOMContentLoaded", () => {
 
-  /* Reveal sections as they enter the viewport */
+  /* REVEAL SECTIONS */
 
   const revealItems = document.querySelectorAll(".reveal");
 
-  if (!("IntersectionObserver" in window)) {
-    revealItems.forEach(item => item.classList.add("visible"));
-  } else {
+  const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
 
-    const observer = new IntersectionObserver((entries, observer) => {
 
-      entries.forEach(entry => {
+  if (reduceMotion || !("IntersectionObserver" in window)) {
 
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-
-      });
-
-    }, {
-      threshold: 0.12
+    revealItems.forEach(item => {
+      item.classList.add("visible");
     });
 
-    revealItems.forEach(item => observer.observe(item));
+  } else {
+
+    const observer = new IntersectionObserver(
+      (entries, observer) => {
+
+        entries.forEach(entry => {
+
+          if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            observer.unobserve(entry.target);
+
+          }
+
+        });
+
+      },
+      {
+        threshold: 0.12
+      }
+    );
+
+    revealItems.forEach(item => {
+      observer.observe(item);
+    });
+
   }
 
 
-  /* Pause marquee when browser tab is hidden */
+  /* PAUSE MARQUEE WHEN TAB IS HIDDEN */
 
-  const clientTrack = document.querySelector(".client-list-track");
+  const clientTrack = document.querySelector(
+    ".client-list-track"
+  );
 
   document.addEventListener("visibilitychange", () => {
 
@@ -1124,7 +1398,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
   });
 
+
+  /* REDUCED MOTION */
+
+  if (reduceMotion && clientTrack) {
+    clientTrack.style.animation = "none";
+  }
+
 });
+
 </script>
 
 </body>
