@@ -1,0 +1,1438 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17100f">
+
+<title>Pam Tanowitz Dance — A Doll's House Pictures</title>
+<meta name="description" content="Selected films, photography, and promotional campaigns for Pam Tanowitz Dance.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/navigation.css">
+
+<style>
+:root {
+  --bg: #17100f;
+  --bg-1: #201513;
+  --bg-2: #291b1c;
+  --bg-3: #352126;
+  --bg-4: #24201c;
+  --bg-5: #30251f;
+  --paper: #eeeae2;
+  --muted: #b8aaa1;
+  --faint: #95847b;
+  --accent: #ed674c;
+  --line: rgba(238,234,226,.19);
+  --mono: "DM Mono", monospace;
+  --sans: "Manrope", sans-serif;
+  --serif: "Cormorant Garamond", serif;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--paper);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body.drawer-open { overflow: hidden; }
+
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+img, iframe { display: block; max-width: 100%; }
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
+
+.site-shell { overflow: clip; }
+
+.container {
+  width: min(1380px, calc(100% - 100px));
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font: 10px var(--mono);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.section-number {
+  font: 10px var(--mono);
+  color: var(--faint);
+  letter-spacing: .12em;
+}
+
+/* HERO */
+
+.hero {
+  min-height: min(850px, 100svh);
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  isolation: isolate;
+  overflow: hidden;
+  background: #241817;
+}
+
+.hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.hero-media iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  min-width: 177.78vh;
+  min-height: 56.25vw;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 0;
+  pointer-events: none;
+}
+
+.hero-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  transition: opacity 1.5s ease;
+}
+
+.hero-media.ready .hero-poster { opacity: 0; }
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(12,8,8,.62), transparent 80%),
+    linear-gradient(0deg, rgba(12,8,8,.82), transparent 75%);
+}
+
+.hero-content {
+  width: min(1380px, calc(100% - 100px));
+  margin: 0 auto;
+  padding: 180px 0 75px;
+  position: relative;
+}
+
+.hero-kicker {
+  font: 10px var(--mono);
+  letter-spacing: .17em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.78);
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-size: clamp(58px, 11vw, 160px);
+  line-height: .82;
+  letter-spacing: -.09em;
+  font-weight: 500;
+  max-width: 1100px;
+  margin: 0;
+}
+
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  margin-top: 65px;
+}
+
+.hero-description {
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(255,255,255,.8);
+  max-width: 370px;
+}
+
+.hero-meta {
+  text-align: right;
+  font: 10px var(--mono);
+  line-height: 1.9;
+  letter-spacing: .1em;
+  color: rgba(255,255,255,.7);
+  text-transform: uppercase;
+}
+
+/* PROJECT INDEX */
+
+.project-index {
+  background: #1c1413;
+  border-bottom: 1px solid var(--line);
+}
+
+.index-inner {
+  width: min(1380px, calc(100% - 100px));
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding: 23px 0;
+}
+
+.index-label {
+  font: 10px var(--mono);
+  color: var(--faint);
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.index-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 45px);
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.index-links a {
+  font-size: 11px;
+  color: var(--muted);
+  transition: color .2s ease;
+}
+
+.index-links a:hover { color: var(--accent); }
+
+/* INTRO */
+
+.intro {
+  padding: 125px 0 130px;
+  background: var(--bg-1);
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, .82fr);
+  gap: clamp(38px, 7vw, 105px);
+  align-items: center;
+}
+
+.intro-text {
+  max-width: 690px;
+}
+
+.intro-art {
+  width: 100%;
+  overflow: hidden;
+  background: #171312;
+}
+
+.intro-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.intro-title {
+  font: 500 clamp(43px, 6.5vw, 90px)/.95 var(--serif);
+  letter-spacing: -.035em;
+  max-width: 650px;
+  margin: 30px 0 0;
+}
+
+.intro-copy {
+  padding-top: 34px;
+  max-width: 540px;
+}
+
+.intro-copy p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--muted);
+  margin: 0 0 20px;
+}
+
+/* PROJECTS */
+
+.project {
+  position: relative;
+  padding: 115px 0;
+}
+
+.project-david { background: #281b1a; }
+.project-echo { background: #352126; }
+.project-everything { background: #211b20; }
+.project-pastoral { background: #30251f; }
+
+.project-layout {
+   display: grid;
+   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+   gap: clamp(35px, 7vw, 110px);
+   align-items: start;
+}
+
+.project-layout .project-media {
+   grid-column: 1;
+   grid-row: 1;
+   position: sticky;
+   top: clamp(84px, 12vh, 132px);
+   align-self: start;
+   height: fit-content;
+   transform: translate3d(0, 0, 0);
+   backface-visibility: hidden;
+   -webkit-backface-visibility: hidden;
+}
+
+.project-layout .project-info {
+   grid-column: 2;
+   grid-row: 1;
+   min-width: 0;
+}
+
+.project-title {
+  font-size: clamp(42px, 5.5vw, 76px);
+  line-height: .94;
+  letter-spacing: -.075em;
+  font-weight: 500;
+  margin: 19px 0 0;
+}
+
+.project-title.serif {
+  font: 500 clamp(48px, 6vw, 88px)/.88 var(--serif);
+  letter-spacing: -.045em;
+}
+
+.project-subtitle {
+  font: 10px var(--mono);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 22px;
+}
+
+.project-description {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--muted);
+  max-width: 430px;
+  margin: 27px 0 0;
+}
+
+.project-tag {
+  display: block;
+  font: 9px var(--mono);
+  color: var(--faint);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-top: 27px;
+}
+
+.project-index-number {
+  display: block;
+  font: 10px var(--mono);
+  color: var(--faint);
+  letter-spacing: .1em;
+  margin-top: 35px;
+}
+
+/* VIDEO */
+
+.project-media {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #171312;
+  isolation: isolate;
+  aspect-ratio: 16 / 9;
+}
+
+.project-media iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  z-index: 2;
+  background: #111;
+  pointer-events: none;
+}
+
+.project-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 3;
+  pointer-events: none;
+  transition: opacity .5s ease;
+}
+
+.project-media.is-playing .project-poster,
+.project-media.is-ready .project-poster {
+  opacity: 0;
+}
+
+.project-placeholder {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse at 60% 40%, rgba(237,103,76,.15), transparent 55%),
+    linear-gradient(135deg, #42302d, #171312);
+}
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: rgba(0,0,0,.06);
+  border: 0;
+  color: white;
+  transition: background .45s cubic-bezier(.22,.61,.36,1), opacity .45s cubic-bezier(.22,.61,.36,1);
+}
+
+.project-overlay:hover { background: rgba(0,0,0,.06); }
+
+.project-media.is-playing .project-overlay {
+  opacity: 0;
+  pointer-events: auto;
+}
+
+.play-symbol {
+  width: 65px;
+  height: 65px;
+  border: 1px solid rgba(255,255,255,.8);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(0,0,0,.2);
+  backdrop-filter: blur(8px);
+  transition: transform .3s ease, background .3s ease;
+}
+
+.project-overlay:hover .play-symbol {
+  transform: scale(1.1);
+  background: var(--accent);
+}
+
+.play-symbol svg {
+  width: 18px;
+  height: 18px;
+  fill: white;
+  margin-left: 3px;
+}
+
+/* VIDEO CONTROLS */
+
+.project-controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 34px 18px 15px;
+  background: transparent;
+  opacity: 0;
+  transition: opacity .45s cubic-bezier(.22,.61,.36,1);
+  will-change: opacity;
+}
+
+.project-media:hover .project-controls,
+.project-media:focus-within .project-controls,
+.project-media.is-playing .project-controls {
+  opacity: 1;
+}
+
+.control-button {
+  background: transparent;
+  color: white;
+  border: 0;
+  padding: 5px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.control-button svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+
+.control-button:hover { color: var(--accent); }
+
+.progress-track {
+  height: 3px;
+  flex: 1;
+  background: rgba(255,255,255,.35);
+  position: relative;
+  cursor: pointer;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  pointer-events: none;
+}
+
+.video-time {
+  font: 9px var(--mono);
+  color: rgba(255,255,255,.8);
+  white-space: nowrap;
+  min-width: 75px;
+  text-align: right;
+}
+
+/* PROJECT DRAWERS */
+
+.project-details {
+  margin-top: 32px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.drawer-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 17px 0;
+  background: none;
+  border: 0;
+  color: var(--paper);
+  text-align: left;
+  cursor: pointer;
+}
+
+.drawer-toggle span:first-child {
+  font: 9px var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.drawer-toggle .drawer-label {
+  color: var(--muted);
+  margin-left: auto;
+  font: 9px var(--mono);
+}
+
+.drawer-icon {
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  font-size: 16px;
+  line-height: 1;
+  transition: transform .3s ease, background .3s ease;
+}
+
+.project-details.open .drawer-icon {
+  transform: rotate(45deg);
+  background: rgba(237,103,76,.12);
+}
+
+.drawer-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows .4s ease;
+}
+
+.project-details.open .drawer-content {
+  grid-template-rows: 1fr;
+}
+
+.drawer-inner { overflow: hidden; }
+
+.drawer-body {
+  padding: 8px 0 28px;
+}
+
+.drawer-description {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.85;
+  margin-bottom: 25px;
+}
+
+.credits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px 25px;
+}
+
+.credit {
+  display: grid;
+  grid-template-columns: 105px 1fr;
+  gap: 10px;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.credit-label {
+  font: 9px var(--mono);
+  color: var(--faint);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+.credit-value { color: var(--paper); }
+
+/* INTERLUDE — NOW AFTER ALL PROJECTS */
+
+.video-interlude {
+  height: min(680px, 72vw);
+  min-height: 390px;
+  position: relative;
+  overflow: hidden;
+  background: #211518;
+}
+
+.video-interlude iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  min-width: 177.78vh;
+  min-height: 56.25vw;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 0;
+  pointer-events: none;
+}
+
+.video-interlude::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0,0,0,.45), transparent 60%);
+  pointer-events: none;
+}
+
+.interlude-caption {
+  position: absolute;
+  z-index: 2;
+  left: max(50px, calc((100vw - 1380px) / 2));
+  bottom: 36px;
+  font: 10px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .13em;
+  color: rgba(255,255,255,.75);
+}
+
+/* ABOUT */
+
+.about-section {
+  padding: 125px 0;
+  background: #211a1a;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12%;
+}
+
+.about-statement {
+  font: 500 clamp(40px, 6vw, 80px)/.96 var(--serif);
+  letter-spacing: -.04em;
+  max-width: 650px;
+  margin: 20px 0 0;
+}
+
+.about-copy {
+  padding-top: 35px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 470px;
+}
+
+.about-copy p { margin: 0 0 20px; }
+
+/* FOOTER */
+
+.site-footer {
+  background: #17100f;
+  border-top: 1px solid var(--line);
+  padding: 35px 0;
+}
+
+.footer-inner {
+  width: min(1380px, calc(100% - 100px));
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  align-items: center;
+}
+
+.footer-brand {
+  font: 10px var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.footer-note {
+  color: var(--faint);
+  font: 9px var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.footer-top {
+  font: 10px var(--mono);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+.footer-top:hover { color: var(--accent); }
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .container,
+  .hero-content,
+  .index-inner,
+  .footer-inner {
+    width: calc(100% - 48px);
+  }
+
+  .hero { min-height: 780px; }
+
+  .intro-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .intro-copy,
+  .about-copy { padding-top: 24px; }
+
+  .intro-art {
+    width: min(100%, 620px);
+    margin-left: auto;
+  }
+
+  .project { padding: 85px 0; }
+
+  .project-layout {
+    gap: 35px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .project-title { font-size: clamp(38px, 5vw, 56px); }
+
+  .project-title.serif { font-size: clamp(45px, 5.5vw, 65px); }
+
+  .credits { grid-template-columns: 1fr; }
+
+  .credit { grid-template-columns: 115px 1fr; }
+}
+
+@media (max-width: 600px) {
+  .container,
+  .hero-content,
+  .index-inner,
+  .footer-inner {
+    width: calc(100% - 36px);
+  }
+
+  .hero { min-height: 720px; }
+
+  .hero-content { padding-bottom: 38px; }
+
+  .hero h1 {
+    font-size: clamp(54px, 15vw, 92px);
+    line-height: .84;
+  }
+
+  .hero-bottom {
+    display: block;
+    margin-top: 38px;
+  }
+
+  .hero-meta {
+    text-align: left;
+    margin-top: 25px;
+  }
+
+  .index-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .index-links {
+    justify-content: flex-start;
+    gap: 14px 22px;
+  }
+
+  .intro { padding: 75px 0; }
+
+  .intro-title { font-size: 52px; }
+
+  .project { padding: 70px 0; }
+
+  .project-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+  }
+
+  .project-layout .project-media {
+    position: relative;
+    top: auto;
+    order: 1;
+    width: 100%;
+  }
+
+  .project-layout .project-info {
+    order: 2;
+    width: 100%;
+  }
+
+  .project-title { font-size: 53px; }
+
+  .project-title.serif { font-size: 59px; }
+
+  .project-media { aspect-ratio: 16 / 9; }
+
+  .project-description { margin-top: 20px; }
+
+  .project-details { margin-top: 25px; }
+
+  .drawer-label { display: none; }
+
+  .credits { grid-template-columns: 1fr; }
+
+  .credit {
+    grid-template-columns: 105px 1fr;
+  }
+
+  .project-controls {
+    opacity: 1;
+    padding: 28px 10px 10px;
+    gap: 8px;
+  }
+
+  .video-time {
+    font-size: 8px;
+    min-width: 65px;
+  }
+
+  .control-button svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .play-symbol {
+    width: 55px;
+    height: 55px;
+  }
+
+  .video-interlude {
+    min-height: 360px;
+    height: 110vw;
+  }
+
+  .interlude-caption {
+    left: 18px;
+    bottom: 20px;
+  }
+
+  .about-section { padding: 85px 0; }
+
+  .about-statement { font-size: 50px; }
+
+  .footer-inner {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .footer-note { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="site-shell">
+
+<div id="site-navigation"></div>
+
+<header class="hero" id="top">
+  <div class="hero-media" id="heroMedia">
+    <iframe
+      src="https://player.vimeo.com/video/706129153?h=23a481adc7&background=1&autoplay=1&muted=1&loop=1&autopause=0&title=0&byline=0&portrait=0"
+      allow="autoplay; fullscreen; picture-in-picture"
+      title="Pam Tanowitz Dance">
+    </iframe>
+    <img class="hero-poster" src="images/controposto.jpg" alt="">
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-kicker">A Doll's House Pictures / Selected Work</div>
+    <h1>PAM<br>TANOWITZ<br>DANCE</h1>
+    <div class="hero-bottom">
+      <div class="hero-description">
+        Film, photography, and promotional campaigns in collaboration with choreographer Pam Tanowitz and Pam Tanowitz Dance.
+      </div>
+      <div class="hero-meta">
+        Film / Photography<br>
+        Creative Direction / Campaigns
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="project-index" aria-label="Project navigation">
+  <div class="index-inner">
+    <span class="index-label">Selected projects</span>
+    <div class="index-links">
+      <a href="#david">David</a>
+      <a href="#echo">Echo</a>
+      <a href="#everything">Everything Is True</a>
+      <a href="#pastoral">Pastoral</a>
+    </div>
+  </div>
+</nav>
+
+<section class="intro">
+  <div class="container intro-grid">
+    <div class="intro-text">
+      <div class="eyebrow">01 / Collaboration</div>
+      <h2 class="intro-title">Movement, image, and the moving picture.</h2>
+      <div class="intro-copy">
+        <p>
+          An ongoing creative collaboration with choreographer Pam Tanowitz and Pam Tanowitz Dance, spanning dance films, performance documentation, photography, and promotional campaigns.
+        </p>
+        <p>
+          Working across image-making and post-production, these projects explore ways of translating the specificity of live performance into cinematic and photographic forms.
+        </p>
+      </div>
+    </div>
+    <div class="intro-art">
+      <img src="images/ptd_groupjump.gif" alt="Pam Tanowitz Dance ensemble jumping together" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- DAVID — INFORMATION LEFT -->
+
+<section class="project project-david" id="david">
+  <div class="container">
+    <div class="project-layout info-left">
+      <div class="project-info">
+        <div class="eyebrow">02 / Dance film</div>
+        <h2 class="project-title serif">David</h2>
+        <div class="project-subtitle">Pam Tanowitz / David Hallberg</div>
+        <p class="project-description">
+          A dance film featuring David Hallberg, created in collaboration with choreographer Pam Tanowitz and commissioned by American Ballet Theatre.
+        </p>
+        <span class="project-tag">Film / 16:9</span>
+
+        <div class="project-details">
+          <button class="drawer-toggle" type="button" aria-expanded="false">
+            <span>Project information & credits</span>
+            <span class="drawer-label">View production details</span>
+            <span class="drawer-icon">+</span>
+          </button>
+          <div class="drawer-content">
+            <div class="drawer-inner">
+              <div class="drawer-body">
+                <div class="drawer-description">A film by Pam Tanowitz and Jeremy Jacob.</div>
+                <div class="credits">
+                  <div class="credit"><span class="credit-label">A film by</span><span class="credit-value">Pam Tanowitz, Jeremy Jacob</span></div>
+                  <div class="credit"><span class="credit-label">Direction, editing, color, sound & titles</span><span class="credit-value">Jeremy Jacob</span></div>
+                  <div class="credit"><span class="credit-label">Choreography</span><span class="credit-value">Pam Tanowitz</span></div>
+                  <div class="credit"><span class="credit-label">Starring</span><span class="credit-value">David Hallberg</span></div>
+                  <div class="credit"><span class="credit-label">Cinematography</span><span class="credit-value">Daniel Rampulla</span></div>
+                  <div class="credit"><span class="credit-label">Music</span><span class="credit-value">Lawrence Baldwin, Luigi Boccherini</span></div>
+                  <div class="credit"><span class="credit-label">Costume design</span><span class="credit-value">Reid Bartelme, Harriet Jung</span></div>
+                  <div class="credit"><span class="credit-label">Produced by</span><span class="credit-value">Pam Tanowitz Dance, A Doll's House Pictures</span></div>
+                  <div class="credit"><span class="credit-label">Commissioned by</span><span class="credit-value">American Ballet Theatre</span></div>
+                  <div class="credit"><span class="credit-label">Additional support</span><span class="credit-value">Fisher Center at Bard</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-media" data-vimeo="638919399">
+        <div class="project-placeholder"></div>
+        <img class="project-poster" src="images/david_two.jpg" alt="David — Pam Tanowitz Dance">
+        <button class="project-overlay" type="button" aria-label="Play David">
+          <span class="play-symbol"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        </button>
+        <div class="project-controls">
+          <button class="control-button play-control" type="button" aria-label="Play or pause"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <div class="progress-track" role="slider" aria-label="Video progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="progress-fill"></div></div>
+          <span class="video-time">0:00 / 0:00</span>
+          <button class="control-button mute-control" type="button" aria-label="Mute or unmute"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a3.5 3.5 0 0 0-2-3.16v6.32a3.5 3.5 0 0 0 2-3.16zM14.5 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg></button>
+          <button class="control-button fullscreen-control" type="button" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4V4zm10 0h6v6h-2V6h-4V4zM4 14h2v4h4v2H4v-6zm14 0h2v6h-6v-2h4v-4z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ECHO — INFORMATION RIGHT -->
+
+<section class="project project-echo" id="echo">
+  <div class="container">
+    <div class="project-layout info-right">
+      <div class="project-media" data-vimeo="657102461" data-hash="6c9471ddb3">
+        <div class="project-placeholder"></div>
+        <img class="project-poster" src="https://vumbnail.com/657102461.jpg" alt="I Was Waiting for the Echo of a Better Day — Pam Tanowitz Dance">
+        <button class="project-overlay" type="button" aria-label="Play I Was Waiting for the Echo of a Better Day">
+          <span class="play-symbol"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        </button>
+        <div class="project-controls">
+          <button class="control-button play-control" type="button" aria-label="Play or pause"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <div class="progress-track" role="slider" aria-label="Video progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="progress-fill"></div></div>
+          <span class="video-time">0:00 / 0:00</span>
+          <button class="control-button mute-control" type="button" aria-label="Mute or unmute"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a3.5 3.5 0 0 0-2-3.16v6.32a3.5 3.5 0 0 0 2-3.16zM14.5 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg></button>
+          <button class="control-button fullscreen-control" type="button" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4V4zm10 0h6v6h-2V6h-4V4zM4 14h2v4h4v2H4v-6zm14 0h2v6h-6v-2h4v-4z"/></svg></button>
+        </div>
+      </div>
+
+      <div class="project-info">
+        <div class="eyebrow">03 / Dance film</div>
+        <h2 class="project-title serif">I Was Waiting for the Echo of a Better Day</h2>
+        <div class="project-subtitle">Pam Tanowitz Dance</div>
+        <p class="project-description">
+          A film by Jeremy Jacob featuring the dancers of Pam Tanowitz Dance, with choreography by Pam Tanowitz and music by Jessie Montgomery and Big Dog Little Dog.
+        </p>
+        <span class="project-tag">Film / 16:9</span>
+
+        <div class="project-details">
+          <button class="drawer-toggle" type="button" aria-expanded="false">
+            <span>Credits & production</span>
+            <span class="drawer-label">View production details</span>
+            <span class="drawer-icon">+</span>
+          </button>
+          <div class="drawer-content">
+            <div class="drawer-inner">
+              <div class="drawer-body">
+                <div class="drawer-description">Directed, edited, and finished by Jeremy Jacob. Produced in collaboration with the Fisher Center at Bard.</div>
+                <div class="credits">
+                  <div class="credit"><span class="credit-label">Direction, editing, color, sound & titles</span><span class="credit-value">Jeremy Jacob</span></div>
+                  <div class="credit"><span class="credit-label">Choreography</span><span class="credit-value">Pam Tanowitz</span></div>
+                  <div class="credit"><span class="credit-label">Cinematography</span><span class="credit-value">Daniel Rampulla</span></div>
+                  <div class="credit"><span class="credit-label">Music</span><span class="credit-value">Jessie Montgomery, Big Dog Little Dog</span></div>
+                  <div class="credit"><span class="credit-label">Featuring</span><span class="credit-value">Jason Collins, Brittany Engel-Adams, Christine Flores, Zachary Gonder, Lindsey Jones, Victor Lozano, Maile Okamura, Melissa Toogood</span></div>
+                  <div class="credit"><span class="credit-label">Costume design</span><span class="credit-value">Reid Bartelme, Harriet Jung</span></div>
+                  <div class="credit"><span class="credit-label">Music design & mixing</span><span class="credit-value">Garth MacAleavey</span></div>
+                  <div class="credit"><span class="credit-label">Recording engineering</span><span class="credit-value">Danny Blume</span></div>
+                  <div class="credit"><span class="credit-label">Music arrangements</span><span class="credit-value">Eleanore Oppenheim</span></div>
+                  <div class="credit"><span class="credit-label">Produced by</span><span class="credit-value">Caleb Hammons, Jeremy Jacob</span></div>
+                  <div class="credit"><span class="credit-label">Executive producer</span><span class="credit-value">Gideon Lester</span></div>
+                  <div class="credit"><span class="credit-label">Production</span><span class="credit-value">Fisher Center at Bard, A Doll's House Pictures</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVERYTHING IS TRUE — INFORMATION LEFT -->
+
+<section class="project project-everything" id="everything">
+  <div class="container">
+    <div class="project-layout info-left">
+      <div class="project-info">
+        <div class="eyebrow">04 / Performance & research</div>
+        <h2 class="project-title serif">Everything<br>Is True</h2>
+        <div class="project-subtitle">Pam Tanowitz / Fisher Center at Bard</div>
+        <p class="project-description">
+          A project emerging from Pam Tanowitz's research into Jewish folk dance, lineage, and the traditions surrounding the Song of Songs.
+        </p>
+        <span class="project-tag">Film / 16:9</span>
+
+        <div class="project-details">
+          <button class="drawer-toggle" type="button" aria-expanded="false">
+            <span>Project context</span>
+            <span class="drawer-label">View project information</span>
+            <span class="drawer-icon">+</span>
+          </button>
+          <div class="drawer-content">
+            <div class="drawer-inner">
+              <div class="drawer-body">
+                <div class="drawer-description">
+                  The project culminated Pam Tanowitz's 2020 Research Fellowship at the New York Public Library for the Performing Arts. Its research and development considered Jewish folk dance, its origins and traditions, and its relationship to Jewish lineage.
+                  <br><br>
+                  The work was presented in the context of Dance and Immigration: A Symposium Beyond Boundaries, January 29, 2021.
+                </div>
+                <div class="credits">
+                  <div class="credit"><span class="credit-label">Choreography</span><span class="credit-value">Pam Tanowitz</span></div>
+                  <div class="credit"><span class="credit-label">Film direction</span><span class="credit-value">Jeremy Jacob</span></div>
+                  <div class="credit"><span class="credit-label">Context</span><span class="credit-value">Dance and Immigration: A Symposium Beyond Boundaries</span></div>
+                  <div class="credit"><span class="credit-label">Presented by</span><span class="credit-value">Fisher Center at Bard</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-media" data-vimeo="505198635" data-hash="4154a0c2f2">
+        <div class="project-placeholder"></div>
+        <img class="project-poster" src="images/everythingistrue.jpg" alt="everything is true — Pam Tanowitz Dance">
+        <button class="project-overlay" type="button" aria-label="Play everything is true">
+          <span class="play-symbol"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        </button>
+        <div class="project-controls">
+          <button class="control-button play-control" type="button" aria-label="Play or pause"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <div class="progress-track" role="slider" aria-label="Video progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="progress-fill"></div></div>
+          <span class="video-time">0:00 / 0:00</span>
+          <button class="control-button mute-control" type="button" aria-label="Mute or unmute"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a3.5 3.5 0 0 0-2-3.16v6.32a3.5 3.5 0 0 0 2-3.16zM14.5 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg></button>
+          <button class="control-button fullscreen-control" type="button" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4V4zm10 0h6v6h-2V6h-4V4zM4 14h2v4h4v2H4v-6zm14 0h2v6h-6v-2h4v-4z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PASTORAL — INFORMATION RIGHT -->
+
+<section class="project project-pastoral" id="pastoral">
+  <div class="container">
+    <div class="project-layout info-right">
+      <div class="project-media" data-vimeo="1077279366" data-hash="ad0af898cb">
+        <img class="project-poster" src="images/optimized/thumbnails/pastoral.jpg" alt="Pastoral — Pam Tanowitz Dance">
+        <button class="project-overlay" type="button" aria-label="Play Pastoral">
+          <span class="play-symbol"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        </button>
+        <div class="project-controls">
+          <button class="control-button play-control" type="button" aria-label="Play or pause"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <div class="progress-track" role="slider" aria-label="Video progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="progress-fill"></div></div>
+          <span class="video-time">0:00 / 0:00</span>
+          <button class="control-button mute-control" type="button" aria-label="Mute or unmute"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a3.5 3.5 0 0 0-2-3.16v6.32a3.5 3.5 0 0 0 2-3.16zM14.5 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg></button>
+          <button class="control-button fullscreen-control" type="button" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4V4zm10 0h6v6h-2V6h-4V4zM4 14h2v4h4v2H4v-6zm14 0h2v6h-6v-2h4v-4z"/></svg></button>
+        </div>
+      </div>
+
+      <div class="project-info">
+        <div class="eyebrow">05 / Promotional campaign</div>
+        <h2 class="project-title serif">Pastoral</h2>
+        <div class="project-subtitle">Pam Tanowitz / Fisher Center at Bard</div>
+        <p class="project-description">
+          A visual campaign for Pam Tanowitz's Pastoral, bringing together photography, editing, and titles to create a distinct visual identity for the production.
+        </p>
+        <span class="project-tag">Photography / Film / Campaign</span>
+
+        <div class="project-details">
+          <button class="drawer-toggle" type="button" aria-expanded="false">
+            <span>Campaign credits</span>
+            <span class="drawer-label">View production details</span>
+            <span class="drawer-icon">+</span>
+          </button>
+          <div class="drawer-content">
+            <div class="drawer-inner">
+              <div class="drawer-body">
+                <div class="drawer-description">Campaign direction, photography, editing, and titles by Jeremy Jacob.</div>
+                <div class="credits">
+                  <div class="credit"><span class="credit-label">Campaign direction, photography, editing & titles</span><span class="credit-value">Jeremy Jacob</span></div>
+                  <div class="credit"><span class="credit-label">Choreography</span><span class="credit-value">Pam Tanowitz</span></div>
+                  <div class="credit"><span class="credit-label">Décor design</span><span class="credit-value">Sarah Crowner</span></div>
+                  <div class="credit"><span class="credit-label">Music</span><span class="credit-value">Caroline Shaw</span></div>
+                  <div class="credit"><span class="credit-label">Costume design</span><span class="credit-value">Reid Bartelme</span></div>
+                  <div class="credit"><span class="credit-label">Sound design</span><span class="credit-value">Justin Ellington</span></div>
+                  <div class="credit"><span class="credit-label">Production & lighting design</span><span class="credit-value">Davison Scandrett</span></div>
+                  <div class="credit"><span class="credit-label">Associate production design</span><span class="credit-value">Nicholas Houfek</span></div>
+                  <div class="credit"><span class="credit-label">Associate sound design & audio supervisor</span><span class="credit-value">Stephen Jensen</span></div>
+                  <div class="credit"><span class="credit-label">Technical director & production manager</span><span class="credit-value">Mark Quiles</span></div>
+                  <div class="credit"><span class="credit-label">Stage manager</span><span class="credit-value">Nicole Mitchell Mommen</span></div>
+                  <div class="credit"><span class="credit-label">Rehearsal director</span><span class="credit-value">Maile Okamura</span></div>
+                  <div class="credit"><span class="credit-label">Music supervisor</span><span class="credit-value">Dana Jessen</span></div>
+                  <div class="credit"><span class="credit-label">Producer</span><span class="credit-value">Jason Collins</span></div>
+                  <div class="credit"><span class="credit-label">Presented by</span><span class="credit-value">Fisher Center at Bard</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO INTERLUDE — AFTER LAST PROJECT -->
+
+<section class="video-interlude" aria-label="Dance film interlude">
+  <iframe
+    src="https://player.vimeo.com/video/705676427?h=0d7c883a5b&background=1&autoplay=1&muted=1&loop=1&autopause=0&title=0&byline=0&portrait=0"
+    allow="autoplay; fullscreen; picture-in-picture"
+    title="Pam Tanowitz Dance — Film interlude">
+  </iframe>
+  <div class="interlude-caption">Pam Tanowitz Dance / Moving image</div>
+</section>
+
+<!-- ABOUT THE COLLABORATION -->
+
+<section class="about-section" id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="eyebrow">06 / About the collaboration</div>
+      <h2 class="about-statement">A continuing conversation between choreography and cinema.</h2>
+    </div>
+    <div class="about-copy">
+      <p>
+        Pam Tanowitz is a choreographer whose work engages with the histories and possibilities of dance, music, and visual art. Her practice brings together formal rigor, unexpected structures, and an expansive understanding of movement.
+      </p>
+      <p>
+        A Doll's House Pictures is an independent creative studio founded by Jeremy Jacob, working across film, photography, motion, creative direction, and design.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">A Doll's House Pictures</div>
+    <div class="footer-note">New York / Hudson Valley</div>
+    <a class="footer-top" href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+</div>
+
+<script src="https://player.vimeo.com/api/player.js"></script>
+<script src="js/navigation.js"></script>
+
+<script>
+/* HERO POSTER FADE */
+
+(() => {
+  const hero = document.getElementById("heroMedia");
+  if (!hero) return;
+
+  const iframe = hero.querySelector("iframe");
+
+  iframe.addEventListener("load", () => {
+    setTimeout(() => hero.classList.add("ready"), 1800);
+  });
+})();
+
+/* PROJECT DRAWERS */
+
+document.querySelectorAll(".project-details").forEach((details) => {
+  const toggle = details.querySelector(".drawer-toggle");
+
+  toggle.addEventListener("click", () => {
+    const isOpen = details.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+  });
+});
+
+/* VIMEO */
+
+const vimeoPlayers = new Map();
+
+function formatTime(seconds) {
+  if (!Number.isFinite(seconds)) return "0:00";
+  const mins = Math.floor(seconds / 60);
+  const secs = Math.floor(seconds % 60);
+  return mins + ":" + String(secs).padStart(2, "0");
+}
+
+function createPlayer(media) {
+  if (vimeoPlayers.has(media)) return vimeoPlayers.get(media);
+
+  if (!window.Vimeo || !window.Vimeo.Player) {
+    console.warn("Vimeo Player API has not loaded.");
+    return null;
+  }
+
+  const videoId = media.dataset.vimeo;
+  const hash = media.dataset.hash || "";
+  if (!videoId) return null;
+
+  const iframe = document.createElement("iframe");
+  iframe.src =
+    "https://player.vimeo.com/video/" +
+    encodeURIComponent(videoId) +
+    (hash ? "?h=" + encodeURIComponent(hash) + "&" : "?") +
+    "autoplay=0&controls=0&title=0&byline=0&portrait=0&pip=0&autopause=0&playsinline=1&transparent=0&dnt=1";
+
+  iframe.allow = "autoplay; fullscreen; picture-in-picture";
+  iframe.allowFullscreen = true;
+  iframe.title = "Pam Tanowitz Dance film";
+
+  iframe.setAttribute("allow", "autoplay; fullscreen; picture-in-picture");
+  iframe.setAttribute("data-vimeo-controls", "disabled");
+  media.insertBefore(iframe, media.querySelector(".project-overlay"));
+
+  const player = new Vimeo.Player(iframe);
+  vimeoPlayers.set(media, player);
+
+  const playButton = media.querySelector(".play-control");
+  const progress = media.querySelector(".progress-track");
+  const progressFill = media.querySelector(".progress-fill");
+  const timeDisplay = media.querySelector(".video-time");
+  const muteButton = media.querySelector(".mute-control");
+  const fullscreenButton = media.querySelector(".fullscreen-control");
+
+  player.ready().then(() => {
+    media.classList.add("is-ready");
+  });
+
+  player.on("play", () => {
+    media.classList.add("is-playing");
+    if (playButton) {
+      playButton.innerHTML = '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
+    }
+
+    vimeoPlayers.forEach((otherPlayer, otherMedia) => {
+      if (otherMedia !== media) otherPlayer.pause().catch(() => {});
+    });
+  });
+
+  player.on("pause", () => {
+    media.classList.remove("is-playing");
+    if (playButton) {
+      playButton.innerHTML = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>';
+    }
+  });
+
+  player.on("ended", () => {
+    media.classList.remove("is-playing");
+  });
+
+  player.on("timeupdate", (data) => {
+    const percent = data.duration ? (data.seconds / data.duration) * 100 : 0;
+
+    if (progressFill) progressFill.style.width = percent + "%";
+
+    if (progress) {
+      progress.setAttribute("aria-valuenow", String(Math.round(percent)));
+    }
+
+    if (timeDisplay) {
+      timeDisplay.textContent =
+        formatTime(data.seconds) + " / " + formatTime(data.duration);
+    }
+  });
+
+  if (progress) {
+    const seek = (event) => {
+      const rect = progress.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
+
+      player.getDuration().then((duration) => {
+        player.setCurrentTime(duration * ratio).catch(() => {});
+      });
+    };
+
+    progress.addEventListener("click", seek);
+
+    progress.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+        event.preventDefault();
+
+        player.getCurrentTime().then((current) => {
+          player.getDuration().then((duration) => {
+            const direction = event.key === "ArrowRight" ? 5 : -5;
+            player.setCurrentTime(
+              Math.max(0, Math.min(duration, current + direction))
+            ).catch(() => {});
+          });
+        });
+      }
+    });
+  }
+
+  if (muteButton) {
+    muteButton.addEventListener("click", () => {
+      player.getMuted().then((muted) => {
+        player.setMuted(!muted).catch(() => {});
+        muteButton.style.color = muted ? "white" : "var(--accent)";
+      });
+    });
+  }
+
+  if (fullscreenButton) {
+    fullscreenButton.addEventListener("click", () => {
+      player.requestFullscreen().catch(() => {
+        if (iframe.requestFullscreen) iframe.requestFullscreen().catch(() => {});
+      });
+    });
+  }
+
+  return player;
+}
+
+/* FIRST-CLICK PLAYBACK */
+
+document.querySelectorAll(".project-media[data-vimeo]").forEach((media) => {
+  const overlay = media.querySelector(".project-overlay");
+  const playButton = media.querySelector(".play-control");
+
+  const startPlayback = () => {
+    let player = vimeoPlayers.get(media);
+
+    if (!player) {
+      player = createPlayer(media);
+      if (player) player.play().catch(() => {});
+    } else {
+      player.getPaused().then((paused) => {
+        if (paused) player.play().catch(() => {});
+        else player.pause().catch(() => {});
+      });
+    }
+  };
+
+  if (overlay) overlay.addEventListener("click", startPlayback);
+  if (playButton) playButton.addEventListener("click", startPlayback);
+});
+</script>
+
+</body>
+</html>
