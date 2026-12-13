@@ -394,6 +394,33 @@ window.addEventListener("DOMContentLoaded", () => {
   const studioIframe = document.getElementById("studioHeroPlayer");
   const homeHero = document.getElementById("homeHero");
 
+/* HOMEPAGE HERO — SLOW PNG DISSOLVE */
+const heroGraphic = document.querySelector(
+  "#heroTitle .hero-title-graphic"
+);
+
+let titleAnimationStarted = false;
+
+function animateHeroTitle() {
+  if (!heroGraphic || titleAnimationStarted) return;
+
+  titleAnimationStarted = true;
+
+  heroGraphic.animate(
+    [
+      { opacity: 1, filter: "blur(0px)" },
+      { opacity: 0.85, filter: "blur(2px)", offset: 0.35 },
+      { opacity: 0.4, filter: "blur(7px)", offset: 0.7 },
+      { opacity: 0, filter: "blur(14px)" }
+    ],
+    {
+      duration: 4000,
+      easing: "ease-in-out",
+      fill: "forwards"
+    }
+  );
+}
+
   if (
     studioContainer &&
     studioIframe &&
@@ -412,6 +439,8 @@ window.addEventListener("DOMContentLoaded", () => {
       studioContainer.classList.add("is-playing");
       homeHero.classList.add("is-playing");
 
+      animateHeroTitle();
+      
       /* Let the moving image establish itself before the title settles */
 
       if (!titleTimerStarted) {

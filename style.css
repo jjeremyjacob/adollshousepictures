@@ -760,12 +760,7 @@ img {
   padding: 0;
   color: #f2eee6;
   text-align: center;
-  transform: translate(-50%, -50%) scale(1);
-  transform-origin: center center;
-  transition:
-    transform var(--transition-time) var(--transition-ease),
-    opacity var(--transition-time) ease;
-  will-change: transform;
+  transform: translate(-50%, -50%);
 }
 
 .studio-hero .hero-title-graphic {
@@ -777,15 +772,6 @@ img {
   object-fit: contain;
 }
 
-.studio-hero.is-playing .hero-title {
-  transform: translate(-50%, -50%) scale(.39);
-  opacity: .96;
-}
-
-.studio-hero.is-settled .hero-title {
-  transform: translate(-50%, -50%) scale(.39);
-  opacity: .96;
-}
 
 /* Afterword */
 
@@ -2309,10 +2295,6 @@ body.detail-open .topbar.nav-hidden {
     width: min(73.8vw, 990px);
   }
 
-  .studio-hero.is-playing .hero-title,
-  .studio-hero.is-settled .hero-title {
-    transform: translate(-50%, -50%) scale(.40);
-  }
 
   .cover-feature-top {
     right: 12%;
@@ -2411,10 +2393,7 @@ body.detail-open .topbar.nav-hidden {
     max-height: 38vh;
   }
 
-  .studio-hero.is-playing .hero-title,
-  .studio-hero.is-settled .hero-title {
-    transform: translate(-50%, -50%) scale(.45);
-  }
+ 
 
   .cover-top {
     top: 19px;
@@ -2886,10 +2865,6 @@ body.detail-open .topbar.nav-hidden {
     transition: none !important;
   }
 
-  .studio-hero.is-playing .hero-title,
-  .studio-hero.is-settled .hero-title {
-    transform: translate(-50%, -50%) scale(.39);
-  }
 
   body:not(.detail-open) .topbar {
     transition: none;
@@ -2900,7 +2875,6 @@ body.detail-open .topbar.nav-hidden {
     transition: none;
   }
 }
-
 
 /* ============================================================
    END — A DOLL'S HOUSE PICTURES
