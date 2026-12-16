@@ -33,8 +33,8 @@ const projects = [
     format: "vertical",
     description: "",
     credits: [
-            { role: "Creative Direction, Photography, Editing and Sound Design by", names: ["Jeremy Jacob"] },
-    { role: "Choreographed and Performed by", names: ["Jack Ferver"] },
+        { role: "Creative Direction, Photography, Editing and Sound Design by", names: ["Jeremy Jacob"] },
+        { role: "Choreographed and Performed by", names: ["Jack Ferver"] }
     ]
 },
 
@@ -378,8 +378,7 @@ const projects = [
         "images/optimized/MDWL_34.jpg"
     ],
     description: "",
-                thumbnail: "images/optimized/thumbnails/MDWL_1.jpg",
-
+    thumbnail: "images/optimized/thumbnails/MDWL_1.jpg",
     credits: [
         { role: "Prop Styling & Set Design", names: ["Jeremy Jacob"] }
     ]
@@ -404,18 +403,17 @@ const projects = [
     category: "Short Film",
     type: "vimeo",
     vimeo: "1226948282",
-        hash: "520804b73a",
+    hash: "520804b73a",
     format: "wide",
     description: "Works & Process at the Guggenheim",
-            thumbnail: "images/optimized/thumbnails/goodnight.jpg",
-
+    thumbnail: "images/optimized/thumbnails/goodnight.jpg",
     credits: [
-    { role: "A Film by", names: ["Jeremy Jacob"] },
-    { role: "Created by", names: ["Jack Ferver", "Jeremy Jacob"] },
-    { role: "Written, Choreographed, and Performed by", names: ["Jack Ferver"] },
-    { role: "Commissioned by", names: ["Works & Process at the Guggenheim"] },
-    { role: "Co-Presented by", names: ["New York Live Arts"] }
-]
+        { role: "A Film by", names: ["Jeremy Jacob"] },
+        { role: "Created by", names: ["Jack Ferver", "Jeremy Jacob"] },
+        { role: "Written, Choreographed, and Performed by", names: ["Jack Ferver"] },
+        { role: "Commissioned by", names: ["Works & Process at the Guggenheim"] },
+        { role: "Co-Presented by", names: ["New York Live Arts"] }
+    ]
 },
 
 {
@@ -424,8 +422,7 @@ const projects = [
     type: "vimeo",
     vimeo: "816869534",
     format: "vertical",
-        thumbnail: "images/optimized/thumbnails/garygraham.jpg",
-
+    thumbnail: "images/optimized/thumbnails/garygraham.jpg",
     description: "",
     credits: []
 },
@@ -437,11 +434,10 @@ const projects = [
     vimeo: "1110256553",
     hash: "6b6b1e879b",
     format: "vertical",
-            thumbnail: "images/optimized/thumbnails/stissinghouse_fishpie.jpg",
-
+    thumbnail: "images/optimized/thumbnails/stissinghouse_fishpie.jpg",
     description: "A series of short-form stories created for Stissing House in Pine Plains, New York.",
     credits: [
-                { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
+        { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
         { role: "Creative Direction", names: ["Katie Pierce", "Stissing House"] }
     ]
 },
@@ -453,16 +449,16 @@ const projects = [
     vimeo: "1226957906",
     format: "wide",
     description: "Dance Film",
-   credits: [
-    { role: "Director", names: ["Jeremy Jacob"] },
-    { role: "Director of Photography", names: ["Daniel Rampulla"] },
-    { role: "Choreography", names: ["Abby Zbikowski"] },
-    { role: "Dramaturgy", names: ["Momar Ndiaye"] },
-    { role: "Performers", names: ["Alex Gossen", "Kashia Kancey", "Fiona Lundie", "Jennifer Meckley", "Benjamin Roach", "Jinsei Sato"] },
-    { role: "Original Music", names: ["Raphael Xavier"] },
-    { role: "Commissioned by", names: ["Dance Umbrella"] },
-    { role: "Production", names: ["A Doll's House Pictures"] }
-]
+    credits: [
+        { role: "Director", names: ["Jeremy Jacob"] },
+        { role: "Director of Photography", names: ["Daniel Rampulla"] },
+        { role: "Choreography", names: ["Abby Zbikowski"] },
+        { role: "Dramaturgy", names: ["Momar Ndiaye"] },
+        { role: "Performers", names: ["Alex Gossen", "Kashia Kancey", "Fiona Lundie", "Jennifer Meckley", "Benjamin Roach", "Jinsei Sato"] },
+        { role: "Original Music", names: ["Raphael Xavier"] },
+        { role: "Commissioned by", names: ["Dance Umbrella"] },
+        { role: "Production", names: ["A Doll's House Pictures"] }
+    ]
 },
 
 {
@@ -471,7 +467,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1052327824",
     format: "wide",
-        thumbnail: "images/optimized/thumbnails/romberworks_hamlet.jpg",
+    thumbnail: "images/optimized/thumbnails/romberworks_hamlet.jpg",
     description: "Custom Cabinetry project behind-the-scenes for Romber Works in Clermont, New York.",
     credits: [
         { role: "Creative Direction & Creator", names: ["Jeremy Jacob", "A Doll's House Pictures"] }
@@ -484,8 +480,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1227036896",
     format: "vertical",
-        thumbnail: "images/optimized/thumbnails/colehaan2.jpg",
-
+    thumbnail: "images/optimized/thumbnails/colehaan2.jpg",
     description: "Cole Haan - His & Hers",
     credits: []
 },
@@ -497,11 +492,10 @@ const projects = [
     vimeo: "1135779851",
     hash: "ce3e333307",
     format: "vertical",
-        thumbnail: "images/optimized/thumbnails/stissinghouse_duck.jpg",
-
+    thumbnail: "images/optimized/thumbnails/stissinghouse_duck.jpg",
     description: "A series of short-form stories created for Stissing House in Pine Plains, New York.",
     credits: [
-                { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
+        { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
         { role: "Creative Direction", names: ["Katie Pierce", "Stissing House"] }
     ]
 },
@@ -512,19 +506,19 @@ const projects = [
     type: "vimeo",
     vimeo: "875550517",
     format: "wide",
-        thumbnail: "images/optimized/thumbnails/rodelinda.jpg",
+    thumbnail: "images/optimized/thumbnails/rodelinda.jpg",
     description: "Hudson Hall",
     credits: [
-    { role: "Direction & Production", names: ["R.B. Schlather"] },
-    { role: "Cast", names: ["Keely Futterer", "Sun-Ly Pierce", "Karim Sulayman", "Teresa Buchholz", "Douglas Williams", "Brennan Hall"] },
-    { role: "Associate Designer", names: ["Jiaying Zhang"] },
-    { role: "Lighting Design", names: ["Masha Tsimring"] },
-    { role: "Dramaturgy", names: ["Joseph Cermatori"] },
-    { role: "Hair & Makeup", names: ["Matia Emsellem"] },
-    { role: "Assistant Director", names: ["Emily Cuk"] },
-    { role: "Musical Preparation", names: ["David Sytkowski"] },
-    { role: "Presented by", names: ["Hudson Hall"] }
-]
+        { role: "Direction & Production", names: ["R.B. Schlather"] },
+        { role: "Cast", names: ["Keely Futterer", "Sun-Ly Pierce", "Karim Sulayman", "Teresa Buchholz", "Douglas Williams", "Brennan Hall"] },
+        { role: "Associate Designer", names: ["Jiaying Zhang"] },
+        { role: "Lighting Design", names: ["Masha Tsimring"] },
+        { role: "Dramaturgy", names: ["Joseph Cermatori"] },
+        { role: "Hair & Makeup", names: ["Matia Emsellem"] },
+        { role: "Assistant Director", names: ["Emily Cuk"] },
+        { role: "Musical Preparation", names: ["David Sytkowski"] },
+        { role: "Presented by", names: ["Hudson Hall"] }
+    ]
 },
 
 {
@@ -535,7 +529,7 @@ const projects = [
     format: "vertical",
     description: "A series of short-form stories created for Stissing House in Pine Plains, New York.",
     credits: [
-                { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
+        { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
         { role: "Creative Direction", names: ["Katie Pierce", "Stissing House"] }
     ]
 },
@@ -561,7 +555,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1227003478",
     format: "wide",
-        thumbnail: "images/optimized/thumbnails/anna.jpg",
+    thumbnail: "images/optimized/thumbnails/anna.jpg",
     description: "",
     credits: [
         { role: "Directed, Edited, Music, and Produced by", names: ["Jeremy Jacob"] },
@@ -577,26 +571,25 @@ const projects = [
     vimeo: "1077279366",
     hash: "ad0af898cb",
     format: "wide",
-        thumbnail: "images/optimized/thumbnails/pastoral.jpg",
-
+    thumbnail: "images/optimized/thumbnails/pastoral.jpg",
     description: "Fisher Center at Bard",
     credits: [
-    { role: "Campaign Direction, Photography, Editing, and Titles by", names: ["Jeremy Jacob"] },
-    { role: "Choreography", names: ["Pam Tanowitz"] },
-    { role: "Décor Design", names: ["Sarah Crowner"] },
-    { role: "Music", names: ["Caroline Shaw"] },
-    { role: "Costume Design", names: ["Reid Bartelme"] },
-    { role: "Sound Design", names: ["Justin Ellington"] },
-    { role: "Production & Lighting Design", names: ["Davison Scandrett"] },
-    { role: "Associate Production Design", names: ["Nicholas Houfek"] },
-    { role: "Associate Sound Design & Audio Supervisor", names: ["Stephen Jensen"] },
-    { role: "Technical Director & Production Manager", names: ["Mark Quiles"] },
-    { role: "Stage Manager", names: ["Nicole Mitchell Mommen"] },
-    { role: "Rehearsal Director", names: ["Maile Okamura"] },
-    { role: "Music Supervisor", names: ["Dana Jessen"] },
-    { role: "Producer", names: ["Jason Collins"] },
-    { role: "Presented by", names: ["Fisher Center at Bard"] }
-]
+        { role: "Campaign Direction, Photography, Editing, and Titles by", names: ["Jeremy Jacob"] },
+        { role: "Choreography", names: ["Pam Tanowitz"] },
+        { role: "Décor Design", names: ["Sarah Crowner"] },
+        { role: "Music", names: ["Caroline Shaw"] },
+        { role: "Costume Design", names: ["Reid Bartelme"] },
+        { role: "Sound Design", names: ["Justin Ellington"] },
+        { role: "Production & Lighting Design", names: ["Davison Scandrett"] },
+        { role: "Associate Production Design", names: ["Nicholas Houfek"] },
+        { role: "Associate Sound Design & Audio Supervisor", names: ["Stephen Jensen"] },
+        { role: "Technical Director & Production Manager", names: ["Mark Quiles"] },
+        { role: "Stage Manager", names: ["Nicole Mitchell Mommen"] },
+        { role: "Rehearsal Director", names: ["Maile Okamura"] },
+        { role: "Music Supervisor", names: ["Dana Jessen"] },
+        { role: "Producer", names: ["Jason Collins"] },
+        { role: "Presented by", names: ["Fisher Center at Bard"] }
+    ]
 },
 
 {
@@ -627,8 +620,7 @@ const projects = [
     type: "vimeo",
     vimeo: "1227036894",
     format: "vertical",
-        thumbnail: "images/optimized/thumbnails/colehaan_dog.jpg",
-
+    thumbnail: "images/optimized/thumbnails/colehaan_dog.jpg",
     description: "Cole Haan - Puppy Love",
     credits: []
 },
@@ -665,11 +657,10 @@ const projects = [
     vimeo: "1226973263",
     hash: "ab87885cfa",
     format: "vertical",
-        thumbnail: "images/optimized/thumbnails/stissinghouse_squash.jpg",
-
+    thumbnail: "images/optimized/thumbnails/stissinghouse_squash.jpg",
     description: "A series of short-form stories created for Stissing House in Pine Plains, New York.",
     credits: [
-                { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
+        { role: "Direction, Photography, & Editing", names: ["Jeremy Jacob"] },
         { role: "Creative Direction", names: ["Katie Pierce", "Stissing House"] }
     ]
 }
@@ -681,8 +672,11 @@ const projects = [
    SITE STATE + DOM
 ============================================================ */
 
-const $ = (selector, root = document) => root?.querySelector(selector);
-const $$ = (selector, root = document) => root ? [...root.querySelectorAll(selector)] : [];
+const $ = (selector, root = document) =>
+    root?.querySelector(selector);
+
+const $$ = (selector, root = document) =>
+    root ? [...root.querySelectorAll(selector)] : [];
 
 const portfolioProjects = projects;
 
@@ -692,6 +686,7 @@ let activePlayers = [];
 let activeProjectTransition = null;
 let transitionVideoPlaying = false;
 let projectTransitionToken = 0;
+
 let carouselIndex = 0;
 let carouselTouchX = 0;
 let carouselTouchY = 0;
@@ -726,19 +721,14 @@ function pad(number) {
 function formatTime(seconds) {
     if (!Number.isFinite(seconds)) return "00:00";
 
-    const n = Math.max(0, Math.floor(seconds));
+    const value = Math.max(0, Math.floor(seconds));
 
-    return `${pad(Math.floor(n / 60))}:${pad(n % 60)}`;
+    return `${pad(Math.floor(value / 60))}:${pad(value % 60)}`;
 }
 
 function getVimeoId(project) {
     if (project.vimeo) return project.vimeo;
-
-    if (project.videos?.length) {
-        return project.videos[0].vimeo;
-    }
-
-    return "";
+    return project.videos?.[0]?.vimeo || "";
 }
 
 function getThumbnail(project) {
@@ -750,19 +740,12 @@ function getThumbnail(project) {
         return `https://vumbnail.com/${encodeURIComponent(id)}.jpg`;
     }
 
-    if (project.images?.length) {
-        return project.images[0];
-    }
-
-    if (project.image) {
-        return project.image;
-    }
-
-    return "";
+    return project.images?.[0] || project.image || "";
 }
 
 function projectGroup(project) {
-    const category = `${project.category || ""} ${project.title || ""}`.toLowerCase();
+    const category =
+        `${project.category || ""} ${project.title || ""}`.toLowerCase();
 
     if (/photograph|photo/.test(category)) return "Photography";
     if (/brand|design|web/.test(category)) return "Design";
@@ -772,27 +755,95 @@ function projectGroup(project) {
     return "Film";
 }
 
+function vimeoEmbedURL(video, options = {}) {
+    if (!video?.vimeo) return "";
+
+    const params = new URLSearchParams();
+
+    if (video.hash) params.set("h", video.hash);
+
+    params.set("transparent", "0");
+    params.set("controls", options.controls === false ? "0" : "1");
+    params.set("title", "0");
+    params.set("byline", "0");
+    params.set("portrait", "0");
+    params.set("dnt", "1");
+    params.set("playsinline", "1");
+
+    if (options.background) params.set("background", "1");
+    if (options.autoplay) params.set("autoplay", "1");
+    if (options.loop) params.set("loop", "1");
+    if (options.muted) params.set("muted", "1");
+
+    return `https://player.vimeo.com/video/${encodeURIComponent(video.vimeo)}?${params}`;
+}
+
+
+/* ============================================================
+   VIMEO API
+============================================================ */
+
+let vimeoApiPromise = null;
+
+function loadVimeoAPI() {
+    if (window.Vimeo?.Player) {
+        return Promise.resolve(true);
+    }
+
+    if (vimeoApiPromise) return vimeoApiPromise;
+
+    vimeoApiPromise = new Promise(resolve => {
+        let script = document.querySelector("script[data-vimeo-api]");
+
+        if (!script) {
+            script = document.createElement("script");
+            script.src = "https://player.vimeo.com/api/player.js";
+            script.async = true;
+            script.dataset.vimeoApi = "true";
+            document.head.appendChild(script);
+        }
+
+        let settled = false;
+
+        const finish = success => {
+            if (settled) return;
+            settled = true;
+            resolve(success && !!window.Vimeo?.Player);
+        };
+
+        script.addEventListener("load", () => finish(true), { once: true });
+        script.addEventListener("error", () => finish(false), { once: true });
+
+        if (window.Vimeo?.Player) {
+            finish(true);
+        }
+
+        // Avoid leaving the initialization promise pending forever.
+        window.setTimeout(() => finish(false), 12000);
+    });
+
+    return vimeoApiPromise;
+}
+
 
 /* ============================================================
    PLAYER MANAGEMENT
 ============================================================ */
 
 function closePlayers() {
-    if (activePlayer) {
-        try {
-            activePlayer.destroy();
-        } catch (_) {}
+    const players = [
+        ...(activePlayer ? [activePlayer] : []),
+        ...activePlayers
+    ];
 
-        activePlayer = null;
-    }
+    activePlayer = null;
+    activePlayers = [];
 
-    activePlayers.forEach(player => {
+    players.forEach(player => {
         try {
             player.destroy();
         } catch (_) {}
     });
-
-    activePlayers = [];
 }
 
 
@@ -809,14 +860,9 @@ function closeDrawer() {
     drawerBackdrop.classList.remove("is-open");
 
     document.body.classList.remove("drawer-open");
-
     drawer.setAttribute("aria-hidden", "true");
 
-    const menuButton = $("#menuButton");
-
-    if (menuButton) {
-        menuButton.setAttribute("aria-expanded", "false");
-    }
+    $("#menuButton")?.setAttribute("aria-expanded", "false");
 }
 
 function openDrawer() {
@@ -828,14 +874,9 @@ function openDrawer() {
     drawerBackdrop.classList.add("is-open");
 
     document.body.classList.add("drawer-open");
-
     drawer.setAttribute("aria-hidden", "false");
 
-    const menuButton = $("#menuButton");
-
-    if (menuButton) {
-        menuButton.setAttribute("aria-expanded", "true");
-    }
+    $("#menuButton")?.setAttribute("aria-expanded", "true");
 }
 
 function updateDrawerActive() {
@@ -847,9 +888,9 @@ function updateDrawerActive() {
     });
 }
 
+
 /* ============================================================
    DYNAMIC HERO
-   Studio identity and editorial introduction.
 ============================================================ */
 
 function buildHero() {
@@ -865,6 +906,7 @@ function buildHero() {
     }
 }
 
+
 /* ============================================================
    PORTFOLIO CARDS
 ============================================================ */
@@ -875,6 +917,7 @@ let cardPreviewTimer = null;
 let pendingPreviewCard = null;
 let activePreviewCard = null;
 let activePreviewFrame = null;
+let activePreviewPlayer = null;
 
 let portfolioCardRecords = [];
 let activePortfolioFilter = "all";
@@ -884,24 +927,44 @@ let scrollRevealObserver = null;
 const viewMoreButton = $("#viewMoreWork");
 
 function stopCardPreview(card = activePreviewCard) {
-    if (!card) return;
-
-    if (card === pendingPreviewCard) {
-        window.clearTimeout(cardPreviewTimer);
+    if (card && card === pendingPreviewCard) {
+        clearTimeout(cardPreviewTimer);
         pendingPreviewCard = null;
     }
 
-    if (card !== activePreviewCard) return;
+    if (!activePreviewCard || (card && card !== activePreviewCard)) {
+        return;
+    }
 
-    activePreviewFrame?.remove();
-    card.classList.remove("is-previewing");
-    activePreviewCard = null;
+    const player = activePreviewPlayer;
+    const frame = activePreviewFrame;
+    const activeCard = activePreviewCard;
+
+    activePreviewPlayer = null;
     activePreviewFrame = null;
+    activePreviewCard = null;
+
+    activeCard.classList.remove("is-previewing");
+
+    frame?.remove();
+
+    if (player) {
+        try {
+            player.destroy();
+        } catch (_) {}
+    }
 }
 
 function startCardPreview(card, project) {
-    const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const canHover = window.matchMedia(
+        "(hover: hover) and (pointer: fine)"
+    ).matches;
+
+    const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (!canHover || reduceMotion || !window.Vimeo?.Player) return;
 
     const video = project.type === "vimeo"
         ? { vimeo: project.vimeo, hash: project.hash }
@@ -909,64 +972,80 @@ function startCardPreview(card, project) {
             ? project.videos?.[0]
             : null;
 
-    if (!canHover || reduceMotion || !video?.vimeo || !window.Vimeo?.Player) return;
+    if (!video?.vimeo) return;
 
-    window.clearTimeout(cardPreviewTimer);
+    clearTimeout(cardPreviewTimer);
     pendingPreviewCard = null;
+
+    if (activePreviewCard === card) return;
+
     stopCardPreview();
 
     pendingPreviewCard = card;
 
-    cardPreviewTimer = window.setTimeout(() => {
+    cardPreviewTimer = window.setTimeout(async () => {
         pendingPreviewCard = null;
 
         if (!card.matches(":hover") && !card.matches(":focus")) return;
 
-        const hash = video.hash
-            ? `?h=${encodeURIComponent(video.hash)}&`
-            : "?";
-
-        const iframe = document.createElement("iframe");
+        const media = $(".card-media", card);
+        if (!media) return;
 
         const isVertical =
             project.format === "vertical" ||
             project.type === "triple-vimeo";
 
-        iframe.className = `card-video-preview${isVertical ? " is-vertical" : ""}`;
+        const iframe = document.createElement("iframe");
 
-        iframe.src =
-            `https://player.vimeo.com/video/${encodeURIComponent(video.vimeo)}${hash}` +
-            "background=1&autoplay=0&loop=1&muted=1&autopause=1&controls=0&title=0&byline=0&portrait=0&playsinline=1&dnt=1";
+        iframe.className =
+            `card-video-preview${isVertical ? " is-vertical" : ""}`;
+
+        iframe.src = vimeoEmbedURL(video, {
+            background: true,
+            muted: true,
+            loop: true,
+            autoplay: true,
+            controls: false
+        });
 
         iframe.title = `${project.title} video preview`;
         iframe.setAttribute("aria-hidden", "true");
         iframe.tabIndex = -1;
-        iframe.allow = "autoplay";
-
-        const media = card.querySelector(".card-media");
-
-        if (!media) return;
+        iframe.allow = "autoplay; fullscreen";
 
         media.append(iframe);
-        card.classList.add("is-previewing");
 
         activePreviewCard = card;
         activePreviewFrame = iframe;
 
-        const player = new Vimeo.Player(iframe);
+        card.classList.add("is-previewing");
 
-        player.on("playing", () => {
-            if (iframe.isConnected && activePreviewFrame === iframe) {
-                iframe.classList.add("is-playing");
+        try {
+            const player = new Vimeo.Player(iframe);
+
+            activePreviewPlayer = player;
+
+            player.on("playing", () => {
+                if (
+                    iframe.isConnected &&
+                    activePreviewFrame === iframe
+                ) {
+                    iframe.classList.add("is-playing");
+                }
+            });
+
+            await player.ready();
+
+            if (
+                !iframe.isConnected ||
+                activePreviewFrame !== iframe
+            ) {
+                player.destroy();
+                return;
             }
-        });
 
-        player.ready()
-            .then(() => player.disableTextTrack().catch(() => {}))
-            .then(() => player.setMuted(true))
-            .then(() => iframe.isConnected ? player.play() : undefined)
-            .catch(() => {});
-
+            await player.play().catch(() => {});
+        } catch (_) {}
     }, 240);
 }
 
@@ -1008,7 +1087,7 @@ function renderResponsiveImage(source, alt, options = {}) {
 function createCard(project, index, number) {
     const card = document.createElement("button");
 
-    const thumb = getThumbnail(project);
+    const thumbnail = getThumbnail(project);
 
     const isPortrait =
         project.format === "vertical" ||
@@ -1044,8 +1123,8 @@ function createCard(project, index, number) {
 
         <div class="card-media">
             ${
-                thumb
-                    ? renderResponsiveImage(thumb, project.title, {
+                thumbnail
+                    ? renderResponsiveImage(thumbnail, project.title, {
                           className: "card-thumbnail",
                           loading: "lazy"
                       })
@@ -1081,7 +1160,7 @@ function createCard(project, index, number) {
 
 
 /* ============================================================
-   PORTFOLIO PAGINATION
+   PORTFOLIO PAGINATION + FILTERING
 ============================================================ */
 
 function getFilteredPortfolioRecords() {
@@ -1115,7 +1194,8 @@ function renderPortfolioCards() {
         viewMoreButton.hidden = !hasMore;
 
         if (hasMore) {
-            const remaining = filteredRecords.length - visibleRecords.length;
+            const remaining =
+                filteredRecords.length - visibleRecords.length;
 
             viewMoreButton.innerHTML =
                 `View more work <span aria-hidden="true">↓</span>` +
@@ -1126,7 +1206,7 @@ function renderPortfolioCards() {
     const workTotal = $("#workTotal");
 
     if (workTotal) {
-        if (filteredRecords.length === 0) {
+        if (!filteredRecords.length) {
             workTotal.textContent = "No projects";
         } else if (visibleRecords.length < filteredRecords.length) {
             workTotal.textContent =
@@ -1160,6 +1240,22 @@ function showMorePortfolioCards() {
     renderPortfolioCards();
 }
 
+function applyFilter(filter) {
+    activePortfolioFilter = filter;
+    visiblePortfolioCount = PORTFOLIO_PAGE_SIZE;
+
+    stopCardPreview();
+
+    renderPortfolioCards();
+
+    $$(".filter-option", $("#categoryBrowser")).forEach(button => {
+        const active = button.dataset.filter === filter;
+
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", String(active));
+    });
+}
+
 
 /* ============================================================
    BUILD PORTFOLIO + COMPLETE DRAWER ARCHIVE
@@ -1167,20 +1263,19 @@ function showMorePortfolioCards() {
 
 function buildPortfolio() {
     if (!projectGrid) {
-        console.error("Portfolio could not initialize: #projectGrid was not found.");
+        console.error(
+            "Portfolio could not initialize: #projectGrid was not found."
+        );
         return;
     }
 
     projectGrid.innerHTML = "";
     portfolioCardRecords = [];
 
-    if (drawerList) {
-        drawerList.innerHTML = "";
-    }
+    if (drawerList) drawerList.innerHTML = "";
 
     portfolioProjects.forEach((project, number) => {
         const index = projects.indexOf(project);
-
         const card = createCard(project, index, number + 1);
 
         portfolioCardRecords.push({
@@ -1190,7 +1285,6 @@ function buildPortfolio() {
             card
         });
 
-        // The drawer always contains every project.
         if (drawerList) {
             const item = document.createElement("button");
 
@@ -1212,16 +1306,13 @@ function buildPortfolio() {
         }
     });
 
-    const count = `${pad(portfolioProjects.length)} projects`;
+    const total = portfolioProjects.length;
 
     const navCount = $("#navCount");
     const drawerProjectCount = $("#drawerProjectCount");
 
-    if (navCount) navCount.textContent = pad(portfolioProjects.length);
-
-    if (drawerProjectCount) {
-        drawerProjectCount.textContent = pad(portfolioProjects.length);
-    }
+    if (navCount) navCount.textContent = pad(total);
+    if (drawerProjectCount) drawerProjectCount.textContent = pad(total);
 
     const groupCounts = {
         Film: 0,
@@ -1237,16 +1328,11 @@ function buildPortfolio() {
 
     const allCount = $("#count-all");
 
-    if (allCount) {
-        allCount.textContent = pad(portfolioProjects.length);
-    }
+    if (allCount) allCount.textContent = pad(total);
 
-    Object.entries(groupCounts).forEach(([group, total]) => {
-        const countElement = $(`#count-${group}`);
-
-        if (countElement) {
-            countElement.textContent = pad(total);
-        }
+    Object.entries(groupCounts).forEach(([group, count]) => {
+        const element = $(`#count-${group}`);
+        if (element) element.textContent = pad(count);
     });
 
     activePortfolioFilter = "all";
@@ -1254,9 +1340,7 @@ function buildPortfolio() {
 
     renderPortfolioCards();
 
-    if (viewMoreButton) {
-        viewMoreButton.addEventListener("click", showMorePortfolioCards);
-    }
+    viewMoreButton?.addEventListener("click", showMorePortfolioCards);
 }
 
 
@@ -1309,67 +1393,6 @@ function initializeScrollReveals() {
 
 
 /* ============================================================
-   CATEGORY FILTERS
-============================================================ */
-
-function applyFilter(filter) {
-    activePortfolioFilter = filter;
-    visiblePortfolioCount = PORTFOLIO_PAGE_SIZE;
-
-    // Filtering applies to the complete archive, not only
-    // the cards currently visible on the page.
-    renderPortfolioCards();
-
-    $$(".filter-option", $("#categoryBrowser")).forEach(button => {
-        const active = button.dataset.filter === filter;
-
-        button.classList.toggle("is-active", active);
-        button.setAttribute("aria-pressed", String(active));
-    });
-}
-
-
-/* ============================================================
-   CATEGORY FILTERS
-============================================================ */
-
-function applyFilter(filter) {
-    const cards = $$(".project-card", projectGrid);
-
-    let visibleCount = 0;
-
-    cards.forEach(card => {
-        const visible =
-            filter === "all" ||
-            card.dataset.group === filter;
-
-        card.hidden = !visible;
-
-        if (!visible) stopCardPreview(card);
-
-        if (visible) {
-            visibleCount += 1;
-        }
-    });
-
-    $$(".filter-option", $("#categoryBrowser")).forEach(button => {
-        const active = button.dataset.filter === filter;
-
-        button.classList.toggle("is-active", active);
-        button.setAttribute("aria-pressed", String(active));
-    });
-
-    const workTotal = $("#workTotal");
-
-    if (workTotal) {
-        workTotal.textContent = filter === "all"
-            ? `${pad(visibleCount)} projects`
-            : `${pad(visibleCount)} / ${pad(cards.length)} projects`;
-    }
-}
-
-
-/* ============================================================
    PROJECT INFORMATION
 ============================================================ */
 
@@ -1418,15 +1441,14 @@ function renderProjectInfo(project) {
 
 
 /* ============================================================
-   VIMEO PLAYER
+   VIMEO MARKUP
 ============================================================ */
 
 function renderVimeoMarkup(project) {
-    const hash = project.hash
-        ? `?h=${encodeURIComponent(project.hash)}&`
-        : "?";
-
-    const id = encodeURIComponent(project.vimeo);
+    const video = {
+        vimeo: project.vimeo,
+        hash: project.hash
+    };
 
     return `
         <div class="vimeo-wrap ${project.format === "vertical" ? "vertical" : ""}">
@@ -1434,7 +1456,7 @@ function renderVimeoMarkup(project) {
 
                 <iframe
                     class="project-vimeo"
-                    src="https://player.vimeo.com/video/${id}${hash}transparent=0&controls=0&title=0&byline=0&portrait=0&dnt=1&playsinline=1"
+                    src="${vimeoEmbedURL(video, { controls: false })}"
                     allow="autoplay; fullscreen; picture-in-picture"
                     allowfullscreen
                     loading="eager"
@@ -1472,115 +1494,18 @@ function renderVimeoMarkup(project) {
     `;
 }
 
-let vimeoApiPromise = null;
-
-function loadVimeoAPI() {
-    if (window.Vimeo && window.Vimeo.Player) {
-        return Promise.resolve(true);
-    }
-
-    if (vimeoApiPromise) {
-        return vimeoApiPromise;
-    }
-
-    vimeoApiPromise = new Promise(resolve => {
-        const existing = document.querySelector('script[data-vimeo-api]');
-
-        const script = existing || document.createElement("script");
-
-        let settled = false;
-
-        const finish = value => {
-            if (settled) return;
-
-            settled = true;
-            resolve(value);
-        };
-
-        script.addEventListener(
-            "load",
-            () => finish(!!(window.Vimeo && window.Vimeo.Player)),
-            { once: true }
-        );
-
-        script.addEventListener(
-            "error",
-            () => finish(false),
-            { once: true }
-        );
-
-        if (!existing) {
-            script.src = "https://player.vimeo.com/api/player.js";
-            script.async = true;
-            script.dataset.vimeoApi = "true";
-
-            document.head.appendChild(script);
-        }
-
-        window.setTimeout(() => {
-            finish(!!(window.Vimeo && window.Vimeo.Player));
-        }, 8000);
-    });
-
-    return vimeoApiPromise;
-}
-
 
 /* ============================================================
-   SINGLE VIMEO INITIALIZATION
+   VIMEO CONTROL BINDINGS
 ============================================================ */
 
-async function initializeSingleVimeo() {
-    const iframe = $(".project-vimeo", projectElement);
-
-    if (!iframe) return;
-
-    const wrapper = iframe.closest(".vimeo-wrap");
-    const transitionToken = projectTransitionToken;
-
-    const apiAvailable = await loadVimeoAPI();
-
-    if (
-        !apiAvailable ||
-        !window.Vimeo ||
-        !window.Vimeo.Player ||
-        !iframe.isConnected
-    ) {
-        iframe.src = iframe.src.replace("controls=0", "controls=1");
-
-        const controls = $(".vimeo-controls", wrapper);
-
-        if (controls) controls.hidden = true;
-
-        clearProjectTransitionPoster(transitionToken);
-
-        return;
-    }
-
-    const player = new Vimeo.Player(iframe);
-
-    activePlayer = player;
-    player.on("playing", () => clearProjectTransitionPoster(transitionToken));
-
+function bindVimeoControls(player, wrapper) {
     const play = $(".vimeo-play", wrapper);
     const overlay = $(".vimeo-click-overlay", wrapper);
     const sound = $(".vimeo-sound", wrapper);
     const full = $(".vimeo-fullscreen", wrapper);
     const progress = $(".vimeo-progress", wrapper);
     const time = $(".vimeo-time", wrapper);
-
-    try {
-        await player.ready();
-        await player.disableTextTrack().catch(() => {});
-    } catch (_) {
-        if (player === activePlayer) {
-            activePlayer = null;
-        }
-
-        return;
-    }
-
-    if (player !== activePlayer || !iframe.isConnected) return;
 
     const showControls = () => {
         wrapper.classList.add("controls-visible");
@@ -1610,7 +1535,9 @@ async function initializeSingleVimeo() {
     overlay?.addEventListener("click", togglePlay);
 
     wrapper.addEventListener("mousemove", showControls);
-    wrapper.addEventListener("touchstart", showControls, { passive: true });
+    wrapper.addEventListener("touchstart", showControls, {
+        passive: true
+    });
 
     player.on("play", () => {
         if (play) play.textContent = "Pause";
@@ -1642,16 +1569,17 @@ async function initializeSingleVimeo() {
     sound?.addEventListener("click", async () => {
         try {
             const volume = await player.getVolume();
+            const nextVolume = volume > 0 ? 0 : 1;
 
-            await player.setVolume(volume > 0 ? 0 : 1);
+            await player.setVolume(nextVolume);
 
-            sound.textContent = volume > 0 ? "Sound off" : "Sound on";
+            sound.textContent = nextVolume > 0 ? "Sound on" : "Sound off";
 
             showControls();
         } catch (_) {}
     });
 
-    progress?.addEventListener("input", async () => {
+    progress?.addEventListener("change", async () => {
         try {
             const duration = await player.getDuration();
 
@@ -1666,10 +1594,63 @@ async function initializeSingleVimeo() {
             await player.requestFullscreen();
         } catch (_) {}
     });
+}
+
+
+/* ============================================================
+   SINGLE VIMEO INITIALIZATION
+============================================================ */
+
+async function initializeSingleVimeo() {
+    const iframe = $(".project-vimeo", projectElement);
+    if (!iframe) return;
+
+    const wrapper = iframe.closest(".vimeo-wrap");
+    const token = projectTransitionToken;
+
+    const apiAvailable = await loadVimeoAPI();
+
+    if (
+        !apiAvailable ||
+        !window.Vimeo?.Player ||
+        !iframe.isConnected ||
+        token !== projectTransitionToken
+    ) {
+        if (iframe.isConnected) {
+            iframe.src = iframe.src.replace("controls=0", "controls=1");
+        }
+
+        const controls = $(".vimeo-controls", wrapper);
+        if (controls) controls.hidden = true;
+
+        clearProjectTransitionPoster(token);
+        return;
+    }
+
+    const player = new Vimeo.Player(iframe);
+    activePlayer = player;
+
+    player.on("playing", () => {
+        clearProjectTransitionPoster(token);
+    });
 
     try {
-        await player.setVolume(0);
-    } catch (_) {}
+        await player.ready();
+
+        if (
+            player !== activePlayer ||
+            !iframe.isConnected ||
+            token !== projectTransitionToken
+        ) return;
+
+        bindVimeoControls(player, wrapper);
+
+        await player.setVolume(0).catch(() => {});
+    } catch (error) {
+        if (player === activePlayer) activePlayer = null;
+
+        console.warn("Vimeo player initialization failed.", error);
+    }
 }
 
 
@@ -1684,54 +1665,48 @@ function renderTriple(project) {
         <div class="project-media">
             <div class="triple-vertical-grid">
 
-                ${videos.map((video, index) => {
-                    const hash = video.hash
-                        ? `?h=${encodeURIComponent(video.hash)}&`
-                        : "?";
+                ${videos.map((video, index) => `
+                    <div class="vimeo-wrap vertical triple-vimeo-wrap">
+                        <div class="vimeo-frame">
 
-                    return `
-                        <div class="vimeo-wrap vertical triple-vimeo-wrap">
-                            <div class="vimeo-frame">
+                            <iframe
+                                class="triple-project-vimeo"
+                                src="${vimeoEmbedURL(video, { controls: false })}"
+                                allow="autoplay; fullscreen; picture-in-picture"
+                                allowfullscreen
+                                loading="${index === 0 ? "eager" : "lazy"}"
+                                title="${escapeHTML(project.title)} — video ${index + 1}">
+                            </iframe>
 
-                                <iframe
-                                    class="triple-project-vimeo"
-                                    src="https://player.vimeo.com/video/${encodeURIComponent(video.vimeo)}${hash}transparent=0&controls=0&title=0&byline=0&portrait=0&dnt=1&playsinline=1"
-                                    allow="autoplay; fullscreen; picture-in-picture"
-                                    allowfullscreen
-                                    loading="lazy"
-                                    title="${escapeHTML(project.title)} — video ${index + 1}">
-                                </iframe>
+                            <button
+                                class="vimeo-click-overlay"
+                                type="button"
+                                aria-label="Play or pause video">
+                            </button>
 
-                                <button
-                                    class="vimeo-click-overlay"
-                                    type="button"
-                                    aria-label="Play or pause video">
-                                </button>
+                            <div class="vimeo-controls">
+                                <button class="vimeo-control vimeo-play" type="button">Play</button>
 
-                                <div class="vimeo-controls">
-                                    <button class="vimeo-control vimeo-play" type="button">Play</button>
+                                <span class="vimeo-time">00:00 / 00:00</span>
 
-                                    <span class="vimeo-time">00:00 / 00:00</span>
-
-                                    <div class="vimeo-progress-wrap">
-                                        <input
-                                            class="vimeo-progress"
-                                            type="range"
-                                            min="0"
-                                            max="100"
-                                            value="0"
-                                            step=".1"
-                                            aria-label="Video progress">
-                                    </div>
-
-                                    <button class="vimeo-control vimeo-sound" type="button">Sound off</button>
-                                    <button class="vimeo-control vimeo-fullscreen" type="button">Full</button>
+                                <div class="vimeo-progress-wrap">
+                                    <input
+                                        class="vimeo-progress"
+                                        type="range"
+                                        min="0"
+                                        max="100"
+                                        value="0"
+                                        step=".1"
+                                        aria-label="Video progress">
                                 </div>
 
+                                <button class="vimeo-control vimeo-sound" type="button">Sound off</button>
+                                <button class="vimeo-control vimeo-fullscreen" type="button">Full</button>
                             </div>
+
                         </div>
-                    `;
-                }).join("")}
+                    </div>
+                `).join("")}
 
             </div>
         </div>
@@ -1740,149 +1715,71 @@ function renderTriple(project) {
 
 async function initializeTripleVimeo() {
     const iframes = $$(".triple-project-vimeo", projectElement);
-    const transitionToken = projectTransitionToken;
-
     if (!iframes.length) return;
 
+    const token = projectTransitionToken;
     const apiAvailable = await loadVimeoAPI();
 
-    if (!apiAvailable || !window.Vimeo || !window.Vimeo.Player) {
+    if (
+        !apiAvailable ||
+        !window.Vimeo?.Player ||
+        token !== projectTransitionToken
+    ) {
         iframes.forEach(iframe => {
             if (iframe.isConnected) {
                 iframe.src = iframe.src.replace("controls=0", "controls=1");
             }
 
             const controls = $(".vimeo-controls", iframe.closest(".triple-vimeo-wrap"));
-
             if (controls) controls.hidden = true;
         });
 
-        clearProjectTransitionPoster(transitionToken);
-
+        clearProjectTransitionPoster(token);
         return;
     }
 
-    for (const iframe of iframes) {
-        if (!iframe.isConnected) continue;
+    // Initialize all three players concurrently rather than
+    // waiting for each player before starting the next.
+    const results = await Promise.allSettled(
+        iframes.map(async iframe => {
+            if (!iframe.isConnected) return null;
 
-        const wrapper = iframe.closest(".triple-vimeo-wrap");
+            const wrapper = iframe.closest(".triple-vimeo-wrap");
+            const player = new Vimeo.Player(iframe);
 
-        const player = new Vimeo.Player(iframe);
+            activePlayers.push(player);
 
-        activePlayers.push(player);
-        player.on("playing", () => clearProjectTransitionPoster(transitionToken));
+            player.on("playing", () => {
+                clearProjectTransitionPoster(token);
+            });
 
-        const play = $(".vimeo-play", wrapper);
-        const overlay = $(".vimeo-click-overlay", wrapper);
-        const sound = $(".vimeo-sound", wrapper);
-        const full = $(".vimeo-fullscreen", wrapper);
-        const progress = $(".vimeo-progress", wrapper);
-        const time = $(".vimeo-time", wrapper);
-
-        const showControls = () => {
-            wrapper.classList.add("controls-visible");
-
-            clearTimeout(wrapper._hideControls);
-
-            wrapper._hideControls = setTimeout(() => {
-                wrapper.classList.remove("controls-visible");
-            }, 2300);
-        };
-
-        const togglePlay = async () => {
-            try {
-                if (await player.getPaused()) {
-                    await player.play();
-                } else {
-                    await player.pause();
-                }
-
-                showControls();
-            } catch (error) {
-                console.warn("Vimeo playback could not start.", error);
-            }
-        };
-
-        try {
             await player.ready();
-            await player.disableTextTrack().catch(() => {});
-        } catch (_) {
-            continue;
+
+            if (
+                !iframe.isConnected ||
+                token !== projectTransitionToken
+            ) {
+                try {
+                    await player.destroy();
+                } catch (_) {}
+
+                activePlayers = activePlayers.filter(item => item !== player);
+                return null;
+            }
+
+            bindVimeoControls(player, wrapper);
+
+            await player.setVolume(0).catch(() => {});
+
+            return player;
+        })
+    );
+
+    results.forEach(result => {
+        if (result.status === "rejected") {
+            console.warn("A triple-video player failed to initialize.", result.reason);
         }
-
-        if (!iframe.isConnected) {
-            try {
-                player.destroy();
-            } catch (_) {}
-
-            continue;
-        }
-
-        play?.addEventListener("click", togglePlay);
-        overlay?.addEventListener("click", togglePlay);
-
-        wrapper.addEventListener("mousemove", showControls);
-        wrapper.addEventListener("touchstart", showControls, { passive: true });
-
-        player.on("play", () => {
-            if (play) play.textContent = "Pause";
-        });
-
-        player.on("pause", () => {
-            if (play) play.textContent = "Play";
-        });
-
-        player.on("timeupdate", data => {
-            if (progress) {
-                progress.value = data.duration
-                    ? data.seconds / data.duration * 100
-                    : 0;
-            }
-
-            if (time) {
-                time.textContent =
-                    `${formatTime(data.seconds)} / ${formatTime(data.duration)}`;
-            }
-        });
-
-        player.on("loaded", data => {
-            if (time) {
-                time.textContent = `00:00 / ${formatTime(data.duration)}`;
-            }
-        });
-
-        sound?.addEventListener("click", async () => {
-            try {
-                const volume = await player.getVolume();
-
-                await player.setVolume(volume > 0 ? 0 : 1);
-
-                sound.textContent = volume > 0 ? "Sound off" : "Sound on";
-
-                showControls();
-            } catch (_) {}
-        });
-
-        progress?.addEventListener("input", async () => {
-            try {
-                const duration = await player.getDuration();
-
-                await player.setCurrentTime(
-                    duration * Number(progress.value) / 100
-                );
-            } catch (_) {}
-        });
-
-        full?.addEventListener("click", async () => {
-            try {
-                await player.requestFullscreen();
-            } catch (_) {}
-        });
-
-        try {
-            await player.setVolume(0);
-        } catch (_) {}
-    }
+    });
 }
 
 
@@ -1902,11 +1799,11 @@ function renderCarousel(project) {
                 <div class="carousel-stage">
 
                     <button
-    class="carousel-arrow carousel-prev"
-    type="button"
-    aria-label="Previous image">
-    <span aria-hidden="true"></span>
-</button>
+                        class="carousel-arrow carousel-prev"
+                        type="button"
+                        aria-label="Previous image">
+                        <span aria-hidden="true"></span>
+                    </button>
 
                     <div class="carousel-image-wrap">
                         ${images.map((image, index) => renderResponsiveImage(
@@ -1920,12 +1817,12 @@ function renderCarousel(project) {
                         )).join("")}
                     </div>
 
-                   <button
-    class="carousel-arrow carousel-next"
-    type="button"
-    aria-label="Next image">
-    <span aria-hidden="true"></span>
-</button>
+                    <button
+                        class="carousel-arrow carousel-next"
+                        type="button"
+                        aria-label="Next image">
+                        <span aria-hidden="true"></span>
+                    </button>
 
                 </div>
 
@@ -1940,11 +1837,9 @@ function renderCarousel(project) {
 
 function setCarousel(index) {
     const carousel = $(".image-carousel", projectElement);
-
     if (!carousel) return;
 
     const images = $$(".carousel-image", carousel);
-
     if (!images.length) return;
 
     carouselIndex = (index + images.length) % images.length;
@@ -1962,7 +1857,6 @@ function setCarousel(index) {
 
 function initializeCarousel() {
     const carousel = $(".image-carousel", projectElement);
-
     if (!carousel) return;
 
     $(".carousel-prev", carousel)?.addEventListener("click", () => {
@@ -1974,7 +1868,6 @@ function initializeCarousel() {
     });
 
     const wrap = $(".carousel-image-wrap", carousel);
-
     if (!wrap) return;
 
     wrap.addEventListener("touchstart", event => {
@@ -2075,23 +1968,38 @@ async function renderProject(project) {
     }
 }
 
+
+/* ============================================================
+   PROJECT TRANSITION
+============================================================ */
+
 function clearProjectTransitionPoster(token = projectTransitionToken) {
     if (token !== projectTransitionToken) return;
 
     transitionVideoPlaying = true;
 
     const poster = activeProjectTransition;
+
     if (!poster?.classList.contains("project-transition-poster")) return;
     if (poster.classList.contains("is-dismissing")) return;
 
     poster.classList.add("is-dismissing");
+
     const fade = poster.animate(
         [{ opacity: 1 }, { opacity: 0 }],
-        { duration: 180, easing: "ease-out", fill: "forwards" }
+        {
+            duration: 180,
+            easing: "ease-out",
+            fill: "forwards"
+        }
     );
 
     fade.onfinish = () => {
-        if (token !== projectTransitionToken || activeProjectTransition !== poster) return;
+        if (
+            token !== projectTransitionToken ||
+            activeProjectTransition !== poster
+        ) return;
+
         poster.remove();
         activeProjectTransition = null;
     };
@@ -2099,35 +2007,46 @@ function clearProjectTransitionPoster(token = projectTransitionToken) {
 
 function clearProjectTransition() {
     projectTransitionToken += 1;
+
     activeProjectTransition?.remove();
     activeProjectTransition = null;
+
     transitionVideoPlaying = false;
 }
 
 function animateProjectCardIntoDetail(card, project) {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) return;
 
     const source = $(".card-media img", card);
     const sourceUrl = source?.currentSrc || source?.src;
+
     if (!sourceUrl) return;
 
     const start = source.getBoundingClientRect();
+
     if (!start.width || !start.height) return;
 
     const flight = document.createElement("div");
+
     flight.className = "project-opening-flight";
     flight.setAttribute("aria-hidden", "true");
+
     flight.style.top = `${start.top}px`;
     flight.style.left = `${start.left}px`;
     flight.style.width = `${start.width}px`;
     flight.style.height = `${start.height}px`;
 
     const image = document.createElement("img");
+
     image.src = sourceUrl;
     image.alt = "";
     image.draggable = false;
+
     flight.append(image);
     document.body.append(flight);
+
     activeProjectTransition = flight;
 
     requestAnimationFrame(() => {
@@ -2137,6 +2056,7 @@ function animateProjectCardIntoDetail(card, project) {
             ".triple-vimeo-wrap, .vimeo-wrap, .carousel-image.active, .project-image, .project-media",
             projectElement
         );
+
         const end = target?.getBoundingClientRect();
 
         if (!target || !end?.width || !end.height) {
@@ -2145,7 +2065,10 @@ function animateProjectCardIntoDetail(card, project) {
             return;
         }
 
-        const isVideo = target.matches(".vimeo-wrap, .triple-vimeo-wrap");
+        const isVideo = target.matches(
+            ".vimeo-wrap, .triple-vimeo-wrap"
+        );
+
         const frames = [
             {
                 top: `${start.top}px`,
@@ -2165,7 +2088,9 @@ function animateProjectCardIntoDetail(card, project) {
             }
         ];
 
-        if (!isVideo) frames.push({ opacity: 0, offset: 1 });
+        if (!isVideo) {
+            frames.push({ opacity: 0, offset: 1 });
+        }
 
         const animation = flight.animate(frames, {
             duration: isVideo ? 560 : 660,
@@ -2187,9 +2112,12 @@ function animateProjectCardIntoDetail(card, project) {
 
             flight.className = "project-transition-poster";
             flight.removeAttribute("style");
+
             target.append(flight);
 
-            if (transitionVideoPlaying) clearProjectTransitionPoster();
+            if (transitionVideoPlaying) {
+                clearProjectTransitionPoster();
+            }
         };
     });
 }
@@ -2204,6 +2132,7 @@ function selectProject(index, sourceCard = null) {
     if (!detailView || !projectElement) return;
 
     currentProjectIndex = index;
+
     clearProjectTransition();
 
     const project = projects[index];
@@ -2213,15 +2142,13 @@ function selectProject(index, sourceCard = null) {
 
     document.body.classList.add("detail-open");
 
-    const displayIndex = index + 1;
-
     const detailCount = $("#detailCount");
     const previousButton = $("#previousProject");
     const nextButton = $("#nextProject");
 
     if (detailCount) {
         detailCount.textContent =
-            `${pad(displayIndex)} / ${pad(portfolioProjects.length)}`;
+            `${pad(index + 1)} / ${pad(portfolioProjects.length)}`;
     }
 
     if (previousButton) previousButton.disabled = false;
@@ -2231,16 +2158,14 @@ function selectProject(index, sourceCard = null) {
 
     renderProject(project);
 
-    if (sourceCard) animateProjectCardIntoDetail(sourceCard, project);
+    if (sourceCard) {
+        animateProjectCardIntoDetail(sourceCard, project);
+    }
 
     detailView.scrollTop = 0;
 
     try {
-        history.replaceState(
-            null,
-            "",
-            `#project-${index + 1}`
-        );
+        history.replaceState(null, "", `#project-${index + 1}`);
     } catch (_) {}
 }
 
@@ -2270,7 +2195,8 @@ function goProject(direction) {
     if (!projects.length) return;
 
     const next =
-        (currentProjectIndex + direction + projects.length) % projects.length;
+        (currentProjectIndex + direction + projects.length) %
+        projects.length;
 
     selectProject(next);
 }
@@ -2293,29 +2219,13 @@ document.addEventListener("click", event => {
 
     } else if (!dropdown.contains(event.target)) {
         dropdown.classList.remove("is-open");
-
         button.setAttribute("aria-expanded", "false");
-    }
-});
-
-document.addEventListener("keydown", event => {
-    if (event.key !== "Escape") return;
-
-    const dropdown = $("#storiesDropdown");
-    const button = $("#storiesDropdownButton");
-
-    if (dropdown && button) {
-        dropdown.classList.remove("is-open");
-        button.setAttribute("aria-expanded", "false");
-        button.blur();
     }
 });
 
 
 /* ============================================================
    SITE EVENTS
-   Delegated navigation events also work if navigation.js
-   inserts the shared navigation after this file loads.
 ============================================================ */
 
 document.addEventListener("click", event => {
@@ -2333,12 +2243,7 @@ document.addEventListener("click", event => {
     if (menuButton) {
         event.preventDefault();
 
-        if (drawerOpen) {
-            closeDrawer();
-        } else {
-            openDrawer();
-        }
-
+        drawerOpen ? closeDrawer() : openDrawer();
         return;
     }
 
@@ -2374,27 +2279,27 @@ document.addEventListener("click", event => {
 
 
 /* ============================================================
-   CATEGORY FILTER EVENTS
-============================================================ */
-
-$$(".filter-option", $("#categoryBrowser")).forEach(button => {
-    button.addEventListener("click", () => {
-        applyFilter(button.dataset.filter);
-    });
-});
-
-
-/* ============================================================
    KEYBOARD NAVIGATION
 ============================================================ */
 
 document.addEventListener("keydown", event => {
     if (event.key === "Escape") {
+        const dropdown = $("#storiesDropdown");
+        const button = $("#storiesDropdownButton");
+
+        if (dropdown && button) {
+            dropdown.classList.remove("is-open");
+            button.setAttribute("aria-expanded", "false");
+            button.blur();
+        }
+
         if (drawerOpen) {
             closeDrawer();
         } else if (detailView?.classList.contains("is-open")) {
             closeDetail();
         }
+
+        return;
     }
 
     if (!detailView?.classList.contains("is-open")) return;
@@ -2410,14 +2315,23 @@ document.addEventListener("keydown", event => {
 
 
 /* ============================================================
+   CATEGORY FILTER EVENTS
+============================================================ */
+
+$$(".filter-option", $("#categoryBrowser")).forEach(button => {
+    button.addEventListener("click", () => {
+        applyFilter(button.dataset.filter || "all");
+    });
+});
+
+
+/* ============================================================
    INITIALIZATION
 ============================================================ */
 
 function initializeSite() {
-    // First section: dynamic studio hero.
     buildHero();
 
-    // Portfolio grid and project archive.
     buildPortfolio();
     initializeScrollReveals();
 
@@ -2437,16 +2351,18 @@ function initializeSite() {
     const hash = location.hash.match(/^#project-(\d+)$/);
 
     if (hash) {
-        const target = projects[Number(hash[1]) - 1];
+        const index = Number(hash[1]) - 1;
 
-        if (target) {
-            selectProject(Number(hash[1]) - 1);
+        if (projects[index]) {
+            selectProject(index);
         }
     }
 }
 
 if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initializeSite);
+    document.addEventListener("DOMContentLoaded", initializeSite, {
+        once: true
+    });
 } else {
     initializeSite();
 }

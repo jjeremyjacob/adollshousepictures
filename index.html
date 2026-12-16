@@ -53,12 +53,21 @@
 }
 </script>
 
+<!-- VIMEO CONNECTION OPTIMIZATION -->
+
 <link rel="preconnect" href="https://player.vimeo.com">
 <link rel="preconnect" href="https://i.vimeocdn.com">
 <link rel="preconnect" href="https://f.vimeocdn.com">
-<link rel="dns-prefetch" href="//player.vimeo.com">
 
-<link rel="preload" as="image" href="images/og-image.jpg" fetchpriority="high">
+<!-- HERO IMAGE PRIORITY -->
+
+<link
+  rel="preload"
+  as="image"
+  href="images/adhpttitle.png"
+  fetchpriority="high">
+
+<!-- FONTS -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,6 +76,7 @@
 
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="css/navigation.css">
+
 </head>
 
 <body>
@@ -85,14 +95,14 @@
 
         <iframe
           id="studioHeroPlayer"
-          src="https://player.vimeo.com/video/1249446082?h=d4dd13baf8&background=1&autoplay=0&loop=1&muted=1&autopause=0&controls=0&title=0&byline=0&portrait=0&transparent=0&dnt=1&playsinline=1"
+          src="https://player.vimeo.com/video/1255979522?h=412677ce95&background=1&autoplay=0&loop=1&muted=1&autopause=0&controls=0&title=0&byline=0&portrait=0&transparent=0&dnt=1&playsinline=1"
           title="A Doll's House Pictures"
           allow="autoplay; fullscreen; picture-in-picture"
           allowfullscreen
           loading="eager">
         </iframe>
 
-        <!-- The cover image remains visible until Vimeo is playing -->
+        <!-- POSTER -->
 
         <div class="hero-poster" aria-hidden="true"></div>
 
@@ -100,7 +110,7 @@
 
       <div class="hero-shade"></div>
 
-      <!-- Editorial cover design -->
+      <!-- EDITORIAL COVER -->
 
       <div class="hero-cover" aria-hidden="true">
 
@@ -127,7 +137,6 @@
           <span>MADE TO<br>BE SEEN.</span>
         </div>
 
-
         <div class="cover-bottom">
           <span>ART DIRECTION / MOVING IMAGE / PHOTOGRAPHY</span>
           <span>AN INDEPENDENT POINT OF VIEW</span>
@@ -137,22 +146,23 @@
 
       </div>
 
-      <!-- Main title -->
+      <!-- MAIN TITLE -->
 
-<div class="hero-copy">
+      <div class="hero-copy">
 
-  <h1 class="hero-title" id="heroTitle">
-    <img
-      class="hero-title-graphic"
-      src="images/adhpttitle.png"
-      alt="A Doll's House Pictures"
-      fetchpriority="high"
-    >
-  </h1>
+        <h1 class="hero-title" id="heroTitle">
 
-</div>
+          <img
+            class="hero-title-graphic"
+            src="images/adhpttitle.png"
+            alt="A Doll's House Pictures"
+            fetchpriority="high">
 
-      <!-- Small editorial signature after the cover dissolves -->
+        </h1>
+
+      </div>
+
+      <!-- AFTERWORD -->
 
       <div class="hero-afterword" aria-hidden="true">
         <span>A DOLL'S HOUSE PICTURES</span>
@@ -289,9 +299,11 @@
       <div class="project-grid" id="projectGrid"></div>
 
       <div class="work-more-wrap">
+
         <button class="work-more-button" id="viewMoreWork" type="button" hidden>
           View more work <span aria-hidden="true">↗</span>
         </button>
+
       </div>
 
     </section>
@@ -383,43 +395,52 @@
 <script src="js/navigation.js" defer></script>
 
 <script>
+
 window.addEventListener("DOMContentLoaded", () => {
+
   "use strict";
 
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
 
-  /* HOMEPAGE HERO */
+
+  /* ==========================================================
+     HOMEPAGE HERO
+  ========================================================== */
 
   const studioContainer = document.getElementById("studioHeroImage");
   const studioIframe = document.getElementById("studioHeroPlayer");
   const homeHero = document.getElementById("homeHero");
 
-/* HOMEPAGE HERO — SLOW PNG DISSOLVE */
-const heroGraphic = document.querySelector(
-  "#heroTitle .hero-title-graphic"
-);
-
-let titleAnimationStarted = false;
-
-function animateHeroTitle() {
-  if (!heroGraphic || titleAnimationStarted) return;
-
-  titleAnimationStarted = true;
-
-  heroGraphic.animate(
-    [
-      { opacity: 1, filter: "blur(0px)" },
-      { opacity: 0.85, filter: "blur(2px)", offset: 0.35 },
-      { opacity: 0.4, filter: "blur(7px)", offset: 0.7 },
-      { opacity: 0, filter: "blur(14px)" }
-    ],
-    {
-      duration: 4000,
-      easing: "ease-in-out",
-      fill: "forwards"
-    }
+  const heroGraphic = document.querySelector(
+    "#heroTitle .hero-title-graphic"
   );
-}
+
+  let titleAnimationStarted = false;
+
+  function animateHeroTitle() {
+
+    if (!heroGraphic || titleAnimationStarted) return;
+
+    titleAnimationStarted = true;
+
+    heroGraphic.animate(
+      [
+        { opacity: 1, filter: "blur(0px)" },
+        { opacity: 0.85, filter: "blur(2px)", offset: 0.35 },
+        { opacity: 0.4, filter: "blur(7px)", offset: 0.7 },
+        { opacity: 0, filter: "blur(14px)" }
+      ],
+      {
+        duration: 4000,
+        easing: "ease-in-out",
+        fill: "forwards"
+      }
+    );
+
+  }
+
 
   if (
     studioContainer &&
@@ -429,53 +450,67 @@ function animateHeroTitle() {
     window.Vimeo &&
     window.Vimeo.Player
   ) {
+
     const studioPlayer = new Vimeo.Player(studioIframe);
+
     let titleTimerStarted = false;
 
     studioPlayer.on("playing", () => {
-
-      /* Fade the poster and cover design only after playback begins */
 
       studioContainer.classList.add("is-playing");
       homeHero.classList.add("is-playing");
 
       animateHeroTitle();
-      
-      /* Let the moving image establish itself before the title settles */
 
       if (!titleTimerStarted) {
+
         titleTimerStarted = true;
 
         window.setTimeout(() => {
           homeHero.classList.add("is-settled");
         }, 1800);
+
       }
+
     });
+
 
     studioPlayer.on("error", error => {
       console.warn("Homepage hero video error:", error);
     });
 
+
+    /* RANDOM START — PRESERVED */
+
     studioPlayer.ready()
-      .then(() => studioPlayer.disableTextTrack().catch(() => {}))
-      .then(() => studioPlayer.setMuted(true))
+
       .then(() => studioPlayer.getDuration())
+
       .then(duration => {
+
         if (!duration || !Number.isFinite(duration)) {
           throw new Error("Unable to determine video duration.");
         }
 
         const randomStart = Math.random() * Math.max(1, duration - 5);
+
         return studioPlayer.setCurrentTime(randomStart);
+
       })
+
       .then(() => studioPlayer.play())
+
       .catch(error => {
         console.warn("Homepage hero initialization:", error);
       });
+
   }
 
 
-  /* FEATURED PROJECT — STISSING HOUSE */
+  /* ==========================================================
+     FEATURED PROJECT — STISSING HOUSE
+     LOAD ONLY WHEN APPROACHING VIEWPORT
+  ========================================================== */
 
   const featuredContainer = document.getElementById("heroImage");
   const featuredIframe = document.getElementById("featuredProjectPlayer");
@@ -488,10 +523,16 @@ function animateHeroTitle() {
     window.Vimeo.Player
   ) {
 
+    let featuredStarted = false;
+
     const startFeaturedVideo = () => {
 
+      if (featuredStarted) return;
+
+      featuredStarted = true;
+
       if (!featuredIframe.hasAttribute("src")) {
-        featuredIframe.setAttribute("src", featuredIframe.dataset.src);
+        featuredIframe.src = featuredIframe.dataset.src;
       }
 
       const featuredPlayer = new Vimeo.Player(featuredIframe);
@@ -505,31 +546,42 @@ function animateHeroTitle() {
       });
 
       featuredPlayer.ready()
-        .then(() => featuredPlayer.disableTextTrack().catch(() => {}))
-        .then(() => featuredPlayer.setMuted(true))
+
         .then(() => featuredPlayer.play())
+
         .catch(error => {
           console.warn("Featured project video initialization:", error);
         });
+
     };
 
+
     if ("IntersectionObserver" in window) {
+
       const featuredObserver = new IntersectionObserver(entries => {
+
         if (!entries.some(entry => entry.isIntersecting)) return;
 
         featuredObserver.disconnect();
+
         startFeaturedVideo();
 
-      }, { rootMargin: "300px 0px" });
+      }, {
+        rootMargin: "500px 0px"
+      });
 
       featuredObserver.observe(featuredContainer);
 
     } else {
+
       startFeaturedVideo();
+
     }
+
   }
 
 });
+
 </script>
 
 </body>
