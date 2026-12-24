@@ -320,6 +320,8 @@ const projects = [
     vimeo: "657102461",
     hash: "6c9471ddb3",
     format: "wide",
+        thumbnail: "images/betterday.jpg",
+
     description: "Fisher Center at Bard",
     credits: [
         { role: "Directed, Edited, Color, Sound Design, and Title Design by", names: ["Jeremy Jacob"] },
