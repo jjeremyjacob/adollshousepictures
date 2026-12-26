@@ -1051,18 +1051,9 @@ function startCardPreview(card, project) {
     }, 240);
 }
 
+
 function renderResponsiveImage(source, alt, options = {}) {
     const safeSource = escapeHTML(source);
-
-    const relative = source
-        .replace(/^images\/optimized\//, "")
-        .replace(/^images\//, "");
-
-    const mobileSource = `images/optimized/mobile/${relative}`;
-
-    const responsiveSource = source.startsWith("images/")
-        ? `<source media="(max-width: 700px)" srcset="${escapeHTML(mobileSource)}">`
-        : "";
 
     const className = options.className
         ? ` class="${escapeHTML(options.className)}"`
@@ -1075,16 +1066,15 @@ function renderResponsiveImage(source, alt, options = {}) {
         : "";
 
     return `
-        <picture class="responsive-picture">
-            ${responsiveSource}
-            <img${className}
-                 src="${safeSource}"
-                 alt="${escapeHTML(alt)}"
-                 loading="${escapeHTML(loading)}"
-                 decoding="async"${draggable}>
-        </picture>
+        <img${className}
+             src="${safeSource}"
+             alt="${escapeHTML(alt)}"
+             loading="${escapeHTML(loading)}"
+             decoding="async"
+             data-original-src="${safeSource}"${draggable}>
     `;
 }
+
 
 function createCard(project, index, number) {
     const card = document.createElement("button");
@@ -1141,6 +1131,39 @@ function createCard(project, index, number) {
             <h3 class="card-title">${escapeHTML(project.title)}</h3>
         </div>
     `;
+
+
+    const thumbnailImage = $(".card-thumbnail", card);
+
+    if (thumbnailImage) {
+        thumbnailImage.addEventListener("error", () => {
+            const original = thumbnailImage.dataset.originalSrc || thumbnailImage.src;
+
+            // Retry the original image once.
+            if (!thumbnailImage.dataset.retried) {
+                thumbnailImage.dataset.retried = "true";
+
+                const separator = original.includes("?") ? "&" : "?";
+                thumbnailImage.src = `${original}${separator}retry=1`;
+                return;
+            }
+
+            // If a local thumbnail fails, try Vimeo's thumbnail.
+            const videoId = getVimeoId(project);
+
+            if (
+                videoId &&
+                !thumbnailImage.dataset.vimeoFallback
+            ) {
+                thumbnailImage.dataset.vimeoFallback = "true";
+                thumbnailImage.src =
+                    `https://vumbnail.com/${encodeURIComponent(videoId)}.jpg`;
+                return;
+            }
+
+            thumbnailImage.classList.add("thumbnail-failed");
+        }, { once: false });
+    }
 
     card.addEventListener("click", () => {
         stopCardPreview(card);
