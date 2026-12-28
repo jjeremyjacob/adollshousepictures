@@ -320,7 +320,7 @@ const projects = [
     vimeo: "657102461",
     hash: "6c9471ddb3",
     format: "wide",
-        thumbnail: "images/betterday.jpg",
+        thumbnail: "images/optimized/thumbnails/betterday.jpg",
 
     description: "Fisher Center at Bard",
     credits: [
